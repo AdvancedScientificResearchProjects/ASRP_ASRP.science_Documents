@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.2
+run_id: run-science-documents-b03
+date: '2026-12-09'
+corner: science-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/inspira-x
+  sha256: null
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b03.yaml
+  sha256: null
+- path: knowledge/findings/inspira-x.yaml
+  sha256: null
+counts:
+  findings: 52
+notes: Writer run; the model is not recorded in `origin`.

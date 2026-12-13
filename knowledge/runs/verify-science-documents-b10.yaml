@@ -1,0 +1,33 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b10
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/reincarnation-interdisciplinary-research
+  sha256: null
+outputs:
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b10.yaml
+  sha256: null
+counts:
+  findings_checked: 20
+  passed: 18
+  failed: 2
+  promoted_core: 9
+documents:
+- path: documents/reincarnation-interdisciplinary-research
+  findings_checked: 20
+  passed: 18
+  failed: 2
+  failed_ids:
+  - f-reinc-refs-ez-water-critical
+  - f-reinc-refs-access-dates
+  promoted_core: 9
+  notes_en: '41/41 quotes stand at locators (5 findings differ only by a line-break hyphen, handled by quote_check). 2 failures
+    are claim-exceeds-quote and stay open. proven set on 7 own-text findings with source self. Reference list pp. 29-34: 152
+    entries [65]-[216] without gaps. Sources part: 152 records, no e-mails, phones, prices or contract terms; court case captions
+    and cited authors are public citations only. Document record is partial (pp. 29-34 only); thesis comes from the abstract.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

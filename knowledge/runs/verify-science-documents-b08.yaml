@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b08
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/reincarnation-interdisciplinary-research
+  sha256: null
+outputs:
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b08.yaml
+  sha256: null
+counts:
+  findings_checked: 130
+  passed: 130
+  failed: 0
+  promoted_core: 12
+documents:
+- path: documents/reincarnation-interdisciplinary-research
+  findings_checked: 130
+  passed: 130
+  failed: 0
+  promoted_core: 12
+  notes_en: 'quote_check 0 errors (210 quotes). Each claim was read against the full text of PDF pp.11-20 (knowledge/files/reincarnation-interdisciplinary-research/ru-pp11-20.txt)
+    and the reference list (pp.29-34). Own-text passes set proven (49, meaning the document says this); study-text stay stated
+    (81). Core: 12 of the 20 rests_on findings (non-hypothesis ones); the three hypothesis_source and other hypothesis rests_on
+    findings stay raw because core extras (falsifiable_by, alternatives, assumptions) are not written. Verifier lowered E1
+    to E0 on 8 hypothesis/opinion findings (checker K21). Observations, not failures: f-reinc-did-alter-dog-case relies on
+    the reference list for the monograph being non-peer-reviewed (stated there, [210]); f-reinc-external-operations-frame
+    is study-text although the frame is the authors own reading of Ring and DIRD #26; several locators sit 1-3 lines before
+    the quoted words (inside the checker window). The text is notably explicit about what it does not claim (disclaimer, analogies-only,
+    no priority between DID readings, no confirmation of ontology by ASRP field data); all Tree-of-Sephirot content is the
+    authors own construction without data. No personal data, prices or contract terms recorded: named people are authors of
+    cited works; the Billy Milligan case subject is not named in findings; Savin and Chernobrov appear only as authors of
+    a public interview and published works.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

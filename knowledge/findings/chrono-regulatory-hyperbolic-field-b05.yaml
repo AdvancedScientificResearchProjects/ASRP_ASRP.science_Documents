@@ -1,0 +1,3329 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-chronob5-hypothesis
+  claim_en: 'The report states one hypothesis for three studies: exposure to the hyperbolic field shifts the tempo of biological
+    processes.'
+  claim_ru: 'Отчёт формулирует одну гипотезу для трёх исследований: воздействие гиперболического поля сдвигает темп биологических
+    процессов.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+    quote: 'test a single hypothesis: that exposure to the hyperbolic field shifts the tempo of biological processes'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-three-asrp-experiments
+  claim_en: The report presents itself as a combination of three independent ASRP experiments.
+  claim_ru: Отчёт представляет себя как объединение трёх независимых экспериментов ASRP.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+    quote: This report brings together three independent ASRP experiments
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-chronoreg-definition
+  claim_en: The report defines chrono-regulation as a local modulation of process tempo in the sample, not an effect on physical
+    time.
+  claim_ru: Отчёт определяет хроно-регуляцию как локальную модуляцию темпа процессов в образце, а не воздействие на физическое
+    время.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:23
+    quote: By chrono-regulation we mean here a local modulation of the tempo of processes occurring in the sample, not an
+      effect on physical time as such
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-channels-software-ids
+  claim_en: The channel names (CH0, CH17, CH19, CH21) are described as software identifiers of the emitter control software,
+    not physical descriptions of the field.
+  claim_ru: Названия каналов (CH0, CH17, CH19, CH21) описаны как программные идентификаторы управляющего ПО излучателя, а
+    не физические описания поля.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+    quote: the channel designations are *software identifiers* of the emitter's control software, not physical descriptions
+      of the field
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-ch19-ch21-labels
+  claim_en: CH19 is labelled by the developer as "acceleration" and CH21 as "deceleration"; the expected direction of each
+    comes from these labels.
+  claim_ru: CH19 помечен разработчиком как «ускорение», CH21 как «замедление»; ожидаемое направление эффекта берётся из этих
+    меток.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+    quote: a channel labelled by the developer as "acceleration"
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+    quote: a channel labelled by the developer as "deceleration"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-ch17-aposteriori
+  claim_en: CH17 had no predicted effect; it is described as the strongest growth enhancer found a posteriori, so the analysis
+    of it is exploratory.
+  claim_ru: Для CH17 эффект не предсказывался; его называют сильнейшим усилителем роста, найденным апостериори, поэтому его
+    анализ — разведочный.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+    quote: its effect a priori unknown and discovered a posteriori
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:153
+    quote: the CH17 channel was discovered a posteriori, so the corresponding part of the analysis is exploratory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-precedent-carried
+  claim_en: The report carries the plasma per-channel direction (CH19 ahead, CH21 behind) over to yeast as a working hypothesis
+    and tests whether it reproduces across plasma, yeast and plants.
+  claim_ru: Отчёт переносит направление эффекта по каналам из плазмы (CH19 вперёд, CH21 назад) на дрожжи как рабочую гипотезу
+    и проверяет, воспроизводится ли оно в плазме, дрожжах и растениях.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:21
+    quote: this directionality is carried over as a working hypothesis into the yeast study
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-prereg-claim
+  claim_en: 'The report says each study was preregistered on OSF before data collection; the reference list qualifies this:
+    the plasma registration is a framework registration only, and the yeast registration was not publicly accessible.'
+  claim_ru: 'Отчёт говорит, что каждое исследование предрегистрировано на OSF до сбора данных; список литературы уточняет:
+    регистрация по плазме — только рамочная, регистрация по дрожжам не была публично доступна.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: osf-chrono-framework-prereg
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:21
+    quote: Each study is preregistered on OSF prior to data collection [1, 2].
+    relation: supports
+  - source: osf-chrono-framework-prereg
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:153
+    quote: this is a *framework* preregistration, not a hypothesis- and analysis-locked protocol of this specific experiment
+    relation: supports
+  - source: osf-prereg-yeast
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:155
+    quote: Not publicly accessible at the time of report preparation (HTTP 401)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-patent-vs-application
+  claim_en: The report calls the emitter "protected by patent" in section 2 but says in the conflict-of-interest section that
+    KZ 2025/1095.1 is an application under examination and that no patent has been granted.
+  claim_ru: В разделе 2 отчёт называет излучатель «защищённым патентом», но в разделе о конфликте интересов говорит, что KZ
+    2025/1095.1 — заявка на экспертизе и что патент не выдан.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-kz-patent-application
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:27
+    quote: protected by patent of the Republic of Kazakhstan KZ 2025/1095.1 [3]
+    relation: supports
+  - source: s-kz-patent-application
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+    quote: no patent has been granted on it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-emitter-proprietary
+  claim_en: The report says the emitter hardware, the physical field parameters and the channel semantics are proprietary
+    and not included; the object of study is the observed responses.
+  claim_ru: Отчёт говорит, что аппаратная часть излучателя, физические параметры поля и семантика каналов закрыты и не включены;
+    предмет рассмотрения — наблюдаемые отклики.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:29
+    quote: The hardware implementation, the physical field parameters, and the channel semantics are proprietary and are not
+      included in the paper
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-rank-not-point
+  claim_en: The plasma result is framed as a rank order of channels (CH19 > control > CH21), not an absolute clot frequency,
+    and label priming is named as the key methodological risk.
+  claim_ru: Результат по плазме подан как порядок каналов (CH19 > контроль > CH21), а не абсолютная частота сгустков; ключевым
+    методическим риском названо влияние метки.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:37
+    quote: should be read specifically as a *rank* statement about the order of channels
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:37
+    quote: The key methodological risk here is label priming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-coagulation-scale
+  claim_en: The report chooses plasma clotting because it gives a monotone, visually readable scale from clear plasma through
+    fibrin and clot to lysis.
+  claim_ru: Отчёт выбирает свёртывание плазмы, потому что оно даёт монотонную, зрительно читаемую шкалу от прозрачной плазмы
+    через фибрин и сгусток до лизиса.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-40
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:33
+    quote: coagulation forms a natural, monotone and visually readable scale of process advancement
+    relation: supports
+  - source: ref-41
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:33
+    quote: '[40, 41]'
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-design
+  claim_en: 'Plasma: blood from seven donors, plasma from four tubes pooled into four samples (two controls at 1.5 m, one
+    CH19, one CH21), about 1 h 12 min exposure, smartphone time-lapse; final dataset of 101 photographs.'
+  claim_ru: 'Плазма: кровь семи доноров, плазма из четырёх пробирок объединена в четыре образца (два контроля на 1,5 м, один
+    CH19, один CH21), экспозиция около 1 ч 12 мин, смартфонная покадровая съёмка; итоговый набор — 101 фотография.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+    quote: Blood from seven donors was centrifuged at 2000 rpm for 5 min; plasma from four tubes was pooled and distributed
+      into four samples
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+    quote: comprises 101 photographs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-single-operator
+  claim_en: The plasma effect was reproduced only by a single operator; no independent multi-laboratory reproduction exists.
+  claim_ru: Эффект по плазме воспроизведён только одним оператором; независимого многолабораторного воспроизведения нет.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+    quote: no independent multi-laboratory reproduction exists yet
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-four-passes
+  claim_en: 'The plasma images were analysed in four passes: unblinded Claude Opus 4.6, a computer-vision/ML pipeline, a blinded
+    multi-provider language-model analysis (164 verdicts, the main evidential base), and specialised vision models.'
+  claim_ru: 'Изображения плазмы анализировали в четыре прохода: Claude Opus 4.6 без ослепления, конвейер компьютерного зрения/ML,
+    ослеплённый мульти-провайдерный анализ языковыми моделями (164 вердикта, основная доказательная база) и специализированные
+    модели зрения.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: The analysis was performed in four methodologically independent passes [4, 5, 6].
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: (164 verdicts)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-cv-tools
+  claim_en: 'The plasma pipeline relied on named tools: SAM-2 segmentation, GLCM texture metrics, SigLIP2, BiomedCLIP, and
+    a linear classifier on DINOv2-large.'
+  claim_ru: 'Конвейер по плазме опирался на названные инструменты: сегментацию SAM-2, текстурные метрики GLCM, SigLIP2, BiomedCLIP
+    и линейный классификатор на DINOv2-large.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: sam2-2024
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: SAM-2 segmentation [9] with OpenCV, GLCM texture metrics [53], and zero-shot stage determination on SigLIP2 [11]
+    relation: supports
+  - source: haralick-1973
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: GLCM texture metrics [53]
+    relation: supports
+  - source: siglip-2023
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: zero-shot stage determination on SigLIP2 [11]
+    relation: supports
+  - source: dinov2-2023
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: a linear classifier on top of DINOv2-large [10]
+    relation: supports
+  - source: biomedclip-2023
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:43
+    quote: BiomedCLIP [52]
+    relation: supports
+  independence:
+    independent_sources: 5
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote [11] points to SigLIP (arXiv 2303.15343) while the text says SigLIP2; the finding and source record follow
+      the report's own reference. Mismatch is the report's.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-unblinded-freq
+  claim_en: In the unblinded Claude Opus 4.6 count (55 photos pooled) clot frequency was 78% for CH19, 65% for control and
+    41% for CH21.
+  claim_ru: При подсчёте Claude Opus 4.6 без ослепления (55 фото вместе) частота сгустков составила 78% для CH19, 65% для
+    контроля и 41% для CH21.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:47
+    quote: By direct unblinded count with Claude Opus 4.6 (pooled, 55 photos), clot frequency was 78% for CH19, 65% for control
+      and 41% for CH21
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-abstract-78-65-41-blinded
+  claim_en: The abstract attributes the 78%/65%/41% clotting frequencies to a blinded multi-method analysis, while the body
+    says they come from an unblinded count.
+  claim_ru: Аннотация связывает частоты 78%/65%/41% с ослеплённым многометодным анализом, тогда как в тексте они получены
+    подсчётом без ослепления.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+    quote: a blinded multi-method analysis yielded a coagulation-advancement order CH19 > control > CH21 (clotting frequency
+      78%, 65% and 41% respectively
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:47
+    quote: By direct unblinded count with Claude Opus 4.6 (pooled, 55 photos), clot frequency was 78% for CH19, 65% for control
+      and 41% for CH21
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-lysis-ch19
+  claim_en: Lysis was seen only under CH19 (one image), yet automated analysis gave CH19 fewer discrete clots (-37%) and smaller
+    clot area (-42%), which the report reads as a coalesced rather than granular mass.
+  claim_ru: Лизис наблюдался только в CH19 (одно изображение), но автоматический анализ дал в CH19 меньше отдельных сгустков
+    (−37%) и меньшую площадь (−42%); отчёт трактует это как слитую, а не зернистую массу.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:47
+    quote: CH19 is the only channel in which lysis was observed
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:47
+    quote: 'fewer discrete clots (5.64 versus 8.92, '
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: claim adds "(one image)"; the text gives IMG_3284 as an example of lysis, not that it is the only image. Rest of
+      the claim (CH19 only channel with lysis; -37% clots, -42% area; coalesced mass) is verbatim-supported.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-gemini
+  claim_en: The best blinded detector, Gemini 2.5 Flash in comparative mode at full resolution, picked CH19 as most coagulated
+    in 11 of 19 sets (57.9%) against a 33.3% chance level, p = 0.027.
+  claim_ru: Лучший ослеплённый детектор, Gemini 2.5 Flash в сравнительном режиме при полном разрешении, выбрал CH19 как наиболее
+    свёрнутый в 11 из 19 наборов (57,9%) при случайном уровне 33,3%, p = 0,027.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: identified CH19 as the most coagulated in 57.9% of cases (11/19) versus 15.8% for CH21 and 26.3% for control
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: gives p = 0.027
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-dinov2
+  claim_en: The DINOv2-large linear classifier chose CH19 in 47.4% (9/19), p = 0.15, not significant; by patient CH19 won
+    in two, and fell to 0% in one.
+  claim_ru: Линейный классификатор на DINOv2-large выбрал CH19 в 47,4% (9/19), p = 0,15, незначимо; по пациентам CH19 выиграл
+    в двух и упал до 0% в одном.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: gave 47.4% (9/19) with 21.1% CH21 and 31.6% control
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: but dropped to zero in P05 (0%)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-gpt5-sonar-mistral
+  claim_en: 'Other language models were mixed: GPT-5 fell to 23.6% (13/55) in blinded comparative mode, Sonar Pro never picked
+    control (the report calls this the strongest demonstration of priming), and Mistral Pixtral stayed above chance without
+    significance.'
+  claim_ru: 'Другие языковые модели дали смешанную картину: GPT-5 упал до 23,6% (13/55) в ослеплённом сравнительном режиме,
+    Sonar Pro ни разу не выбрал контроль (отчёт называет это сильнейшей демонстрацией влияния метки), Mistral Pixtral остался
+    выше случайного без значимости.'
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: fell to 23.6% (13/55)
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: which serves as the strongest demonstration of priming
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: (significance not reached on the small sample)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-clip-chance
+  claim_en: Zero-shot CLIP-type models (BiomedCLIP, SigLIP2) did not distinguish the channels and stayed at or below chance.
+  claim_ru: Zero-shot модели типа CLIP (BiomedCLIP, SigLIP2) не различили каналы и остались на уровне случайного или ниже.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: Zero-shot CLIP models did not distinguish the channels and stayed at or below chance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-segmentation-degrades
+  claim_en: Segmenting the plasma lowered the DINOv2 result from 47.8% to 34.3% (SAM-2 crop), so the report says the signal
+    is partly carried by the tube context.
+  claim_ru: Сегментация плазмы снизила результат DINOv2 с 47,8% до 34,3% (обрезка SAM-2); отчёт заключает, что сигнал отчасти
+    несёт контекст пробирки.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:49
+    quote: the signal is partly carried by the tube context
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-robust-claim
+  claim_en: The report says the plasma order CH19 > control > CH21 is robust to blinding and was reproduced by several independent
+    architectures, with blinding-robust models giving 46-58% against about 33% at chance.
+  claim_ru: Отчёт говорит, что порядок по плазме CH19 > контроль > CH21 устойчив к ослеплению и воспроизведён несколькими
+    независимыми архитектурами; устойчивые модели дают 46–58% при случайном ~33%.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: The order CH19 > Control > CH21 is robust to blinding and was reproduced by several independent architectures
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-robust-vs-one-detector
+  claim_en: The same paragraph says the only statistically significant detector is Gemini, so "reproduced by several independent
+    architectures" and "only one significant detector" stand side by side.
+  claim_ru: Тот же абзац говорит, что единственный статистически значимый детектор — Gemini, так что «воспроизведено несколькими
+    независимыми архитектурами» и «один значимый детектор» стоят рядом.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: was reproduced by several independent architectures
+    relation: supports
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: The only statistically significant detector on the 19 sets is Gemini (p = 0.027)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Passes as a juxtaposition. The report reconciles the two in the same paragraph ("converging but preliminary observation"),
+      so this is a wording tension, not a hard contradiction.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plasma-multiplicity
+  claim_en: The report says p = 0.027 is an uncorrected value among many detectors, modes and resolutions, does not survive
+    multiplicity correction, and is therefore exploratory, not confirmatory.
+  claim_ru: Отчёт говорит, что p = 0,027 — нескорректированное значение среди многих детекторов, режимов и разрешений, не
+    переживает поправку на множественность и потому разведочное, а не подтверждающее.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: p = 0.027 is the only uncorrected value among the many tested detectors
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: We therefore treat it as exploratory (hypothesis-generating) rather than confirmatory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-blinding-necessary
+  claim_en: The report says blinding is a necessary condition because unblinded prompts invert the verdicts through label
+    priming, citing two methodology papers.
+  claim_ru: Отчёт говорит, что ослепление — необходимое условие, потому что промпты без ослепления переворачивают вердикты
+    из-за влияния метки; ссылается на две методические работы.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: holman-2015
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: Blinding here is not a formality but a necessary condition [35, 36]
+    relation: supports
+  - source: ref-36
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: Blinding here is not a formality but a necessary condition [35, 36]
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-ch19-expectation
+  claim_en: For yeast the report says a CH19 cell count equal to control is an expected, not a null, result because its hypothesis
+    is kinetic-morphological, and the decisive test is cell shape.
+  claim_ru: Для дрожжей отчёт говорит, что число клеток в CH19, равное контролю, — ожидаемый, а не нулевой результат, так
+    как гипотеза кинетико-морфологическая, и решающий тест — форма клеток.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:61
+    quote: for CH19 a match of the cell number with the control should be read as an *expected*, not a null, result
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-replication-unit
+  claim_en: The report says the unit of replication in yeast is the experimental cycle, not the microscopy field, so per-field
+    p-values are descriptive only (using fields as independent would be pseudoreplication).
+  claim_ru: Отчёт говорит, что единица репликации у дрожжей — экспериментальный цикл, а не поле микроскопа, поэтому p-значения
+    по полям лишь описательные (иначе псевдорепликация).
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hurlbert-1984
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:63
+    quote: Using individual fields as independent observations would be pseudoreplication [34]
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:61
+    quote: the unit of replication is the experimental cycle, not the individual microscopy field
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-methods
+  claim_en: Yeast density was measured by Cellpose cyto2 counting (100x only, undercounting about 40% in dense fields), segmentation-free
+    occupancy over 972 fields, blind language-model scoring over 920 fields, and per-cell morphometry.
+  claim_ru: Плотность дрожжей измеряли подсчётом Cellpose cyto2 (только 100×, недосчёт около 40% в плотных полях), безсегментационной
+    заполненностью по 972 полям, слепой оценкой языковой моделью по 920 полям и морфометрией клеток.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+    quote: Cellpose cyto2 [8]
+    relation: supports
+  - source: cellpose-2021
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+    quote: systematically undercounting by about 40% in dense fields
+    relation: supports
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+    quote: Blind image scoring by a language model (Claude Opus 4.8 with neutral file names and undisclosed channel) covered
+      920 fields
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-method-agreement
+  claim_en: The yeast methods agreed with each other at 100x (Spearman rho 0.81-0.89) and less at 10x (occupancy vs language
+    model 0.62).
+  claim_ru: Методы для дрожжей согласуются при 100× (Спирмен ρ 0,81–0,89), слабее при 10× (заполненность и языковая модель
+    0,62).
+  type: correlation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+    quote: Method agreement at 100× was Spearman ρ = 0.81–0.89
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-ch17-more-cells
+  claim_en: In cycles 2-3 CH17 gave a mean 205 / median 196 cells per field versus 112/107 for control (+83%), the top rank
+    in every method; the report says its effect was not predicted.
+  claim_ru: В циклах 2–3 CH17 дал в среднем 205 / медиана 196 клеток на поле против 112/107 в контроле (+83%), первое место
+    по всем методам; отчёт отмечает, что эффект не предсказывался.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:71
+    quote: By count at 100× it gave a mean 205 / median 196 versus 112/107 for control, i.e. +83%
+    relation: supports
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:71
+    quote: 'CH17 held rank #1 across all methods and both cycles'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-ch21-fewer-cells
+  claim_en: CH21 gave the lowest density (mean 88 / median 78 at 100x, -21%), rank 4 in all methods and both cycles, consistent
+    with the deceleration prediction.
+  claim_ru: CH21 дал наименьшую плотность (среднее 88 / медиана 78 при 100×, −21%), 4-е место по всем методам и обоим циклам,
+    что согласуется с предсказанием замедления.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:71
+    quote: mean 88 / median 78 at 100× (−21%)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-ch19-neutral-cells
+  claim_en: CH19 matched control in cell number (mean 118 / median 116, +5%), which the report reads as the expected result.
+  claim_ru: CH19 совпал с контролем по числу клеток (среднее 118 / медиана 116, +5%); отчёт читает это как ожидаемый результат.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+    quote: mean 118 / median 116 (+5%)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-ch19-morphology-not-confirmed
+  claim_en: 'The direct test of the CH19 morphological prediction did not confirm it: CH19 cells were 7.6% smaller but all
+    channels were smaller than control, and CH19 cells were rounder rather than more elongated.'
+  claim_ru: 'Прямой тест морфологического предсказания для CH19 его не подтвердил: клетки CH19 меньше на 7,6%, но меньше и
+    во всех каналах, и они скорее круглее, чем вытянутее.'
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+    quote: The direct morphological test, however, did *not* confirm the prediction.
+    relation: supports
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+    quote: this shift is *not* specific to CH19
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-division-untestable
+  claim_en: The report says the division-rate hypothesis cannot be tested on static images and needs time-lapse imaging, OD600
+    doubling time and viability staining.
+  claim_ru: Отчёт говорит, что гипотезу о скорости деления нельзя проверить на статичных снимках; нужны покадровая съёмка,
+    время удвоения по OD600 и окраска жизнеспособности.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+    quote: the division-rate hypothesis is simply untestable on static images
+    relation: supports
+  - source: olivares-marin-2018
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+    quote: OD600 doubling time [42]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-yeast-cycle1-inversion
+  claim_en: Cycle 1 inverts the order (CH21 densest, +74%), imaged under a different protocol; two of three cycles support
+    CH17 up / CH21 down and one contradicts it, so the report asks for at least five cycles.
+  claim_ru: Цикл 1 переворачивает порядок (CH21 самый плотный, +74%) при другом протоколе съёмки; два из трёх циклов поддерживают
+    CH17↑/CH21↓, один противоречит; отчёт требует не менее пяти циклов.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+    quote: An important caveat is cycle 1 (only occupancy available), which actively inverts the order
+    relation: supports
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+    quote: two of three cycles support the order CH17↑/CH21↓, and one contradicts it
+    relation: supports
+  - source: s-asrp-yeast-report
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+    quote: at least five cycles under a unified imaging protocol are required
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-photos-no-weight
+  claim_en: The plant photographs (23 images, 2026-05-02 to 2026-06-10) are said to carry no evidential weight; no germination,
+    height or biomass measurements, protocols or randomisation records were kept for them.
+  claim_ru: Фотографии растений (23 снимка, 2026-05-02 – 2026-06-10) названы не имеющими доказательного веса; измерений всхожести,
+    высоты, биомассы, протоколов и записей рандомизации для них не вели.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:79
+    quote: The photographic material carries no evidential weight
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:87
+    quote: no quantitative measurements (germination, height, biomass), growth-condition protocols, or randomization records
+      were kept
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-confounders-default
+  claim_en: The report says any visible contrast between plant trays is by default explained by uncontrolled confounders,
+    not by field exposure.
+  claim_ru: Отчёт говорит, что любой видимый контраст между лотками с растениями по умолчанию объясняется неконтролируемыми
+    факторами, а не полем.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:83
+    quote: Any visible contrast between trays here is by default explained by uncontrolled confounders, not by field exposure.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-biostimulant-standard
+  claim_en: The report says such exposure should be judged by the standard for biostimulants, where an effect counts only
+    with controlled design and quantitative endpoints.
+  claim_ru: 'Отчёт говорит, что такое воздействие следует оценивать по стандарту для биостимуляторов: эффект признаётся только
+    при контролируемом дизайне и количественных конечных точках.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: du-jardin-2015
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:83
+    quote: where an effect is recognized only under a controlled design and quantitative endpoints [43]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-mould-comparison
+  claim_en: The only dated exposed-versus-control photo comparison (2026-06-04) is a single replicate with unspecified channel,
+    and the visible difference is attributed to white mould on the control.
+  claim_ru: Единственное датированное сравнение «облучённое/контроль» (2026-06-04) — одна повторность с неуказанным каналом;
+    видимая разница объяснена белой плесенью на контроле.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:91
+    quote: the visible difference between the trays is explained by abundant white mould on the control
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-biomass-pilot
+  claim_en: A pilot biomass measurement (CH17 versus control, three replicates per crop) gave kale about +34% in all three
+    replicates and radish about -21%.
+  claim_ru: Пилотное измерение биомассы (CH17 против контроля, по три повторности на культуру) дало для капусты кале около
+    +34% во всех трёх повторностях и для редиса около −21%.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:95
+    quote: Kale shows a consistent excess of biomass in the exposed samples across all three replicates, on average about
+      +34%.
+    relation: supports
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:95
+    quote: (on average about −21%)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-radish-mixup
+  claim_en: The report explains the opposite radish sign as a probable mix-up of groups at collection, and calls this an unproven
+    conjecture.
+  claim_ru: Отчёт объясняет противоположный знак у редиса вероятной путаницей групп при сборе и называет это недоказанным
+    предположением.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:95
+    quote: a mix-up of groups during collection is more likely, but this is an unproven conjecture
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-biomass-selfreported
+  claim_en: The biomass numbers are self-reported by the performers, with no photo or video of the weighing, no growth methodology,
+    n = 3 and unstated units, so they are a preliminary signal only.
+  claim_ru: Цифры биомассы сообщены самими исполнителями, без фото/видео взвешивания, без методики выращивания, n = 3 и без
+    единиц измерения; это лишь предварительный сигнал.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:97
+    quote: 'These numbers are self-reported masses provided by the performers: there is no photo/video documentation of the
+      weighing'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-no-quant-vs-biomass
+  claim_en: Section 5 says no biomass measurements were kept for the photographic material and later reports a biomass pilot,
+    and the "growth part" is later said to have no quantitative measurements; the report separates these sets but the wording
+    overlaps.
+  claim_ru: Раздел 5 говорит, что для фотоматериала измерений биомассы не вели, и затем приводит пилот по биомассе; позже
+    «часть по росту» названа без количественных измерений — отчёт разделяет наборы, но формулировки пересекаются.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:87
+    quote: 'This is the entire body of observations: no quantitative measurements (germination, height, biomass)'
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:95
+    quote: a preliminary measurement of harvest biomass was obtained
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'claim exceeds quotes: its third element (growth part later said to have no quantitative measurements) is not quoted;
+      the two quotes show only that "the entire body of observations" sentence (line 87) sits before a separately introduced
+      biomass pilot (line 95), and the text itself says "Separately from the photographic material". Split into a narrower
+      finding.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-microscopy-set
+  claim_en: The epidermis microscopy set has 52 phone-through-eyepiece frames of broccoli microgreens (34 control, 18 treated
+    with CH17+CH19 and a fractal) without scale calibration.
+  claim_ru: Набор микроскопии эпидермиса — 52 кадра микрозелени брокколи, снятых телефоном через окуляр (34 контроль, 18 обработка
+    CH17+CH19 с фракталом), без калибровки масштаба.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:101
+    quote: 52 frames taken with a phone through the eyepiece (bright-field imaging, without scale calibration)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-classifier-92
+  claim_en: A DINOv2 classifier separated control and treated frames with balanced accuracy 0.92 at permutation p = 0.001
+    (1000 permutations); the difference survives subtraction of brightness, magnification and colour (0.90).
+  claim_ru: Классификатор на DINOv2 разделил кадры контроля и обработки со сбалансированной точностью 0,92 при перестановочном
+    p = 0,001 (1000 перестановок); различие переживает вычитание яркости, увеличения и цвета (0,90).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: separates control and treated with a balanced accuracy of 0.92 at a permutation p = 0.001
+    relation: supports
+  - source: ernst-2004
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: permutation p = 0.001 [37, 38]
+    relation: supports
+  - source: good-1994
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: permutation p = 0.001 [37, 38]
+    relation: supports
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: it remains 0.90, p = 0.001
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-pattern-metrics
+  claim_en: 'Dimensionless pattern metrics went the same way: nucleus-area fraction +55% (p = 0.028), structure-tensor coherence
+    +6.4% (p = 0.003), fractal dimension +12.6%, lacunarity -26.6%; a blind LLM panel could not tell the classes apart (51%).'
+  claim_ru: 'Безразмерные метрики паттерна шли в ту же сторону: доля площади ядер +55% (p = 0,028), когерентность структурного
+    тензора +6,4% (p = 0,003), фрактальная размерность +12,6%, лакунарность −26,6%; слепая панель LLM классы не различила
+    (51%).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: nucleus-area fraction +55% (median 0.094 → 0.146)
+    relation: supports
+  - source: cliff-1993
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: Cliff's δ = +0.38 [39]
+    relation: supports
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:103
+    quote: '*could not* distinguish the classes (51%, chance level)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-microscopy-limits
+  claim_en: 'The report says the microscopy result is a preliminary pattern signal, not proof: validation is at the frame
+    level (sample-level leakage inflates accuracy and p), only three confounds were subtracted, no multiplicity correction
+    was applied, and all metrics use the same pixels.'
+  claim_ru: 'Отчёт говорит, что результат микроскопии — предварительный сигнал паттерна, а не доказательство: валидация на
+    уровне кадров (утечка на уровне образца завышает точность и p), вычтены только три искажающих фактора, поправки на множественность
+    нет, все метрики считаются по одним пикселям.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:105
+    quote: both the accuracy and the p are inflated by sample-level leakage (pseudoreplication)
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:105
+    quote: no multiplicity correction was applied
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:105
+    quote: all the metrics are computed from the *same* pixels, so this convergence does not protect against a common confound
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:105
+    quote: these data do not permit separating the biology of the exposure from differences between samples/sessions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-percipient-chance
+  claim_en: A blind survey of one percipient within the ASRP author model gave 6 of 10 correct (60%), at chance (p about 0.38);
+    the layer does not distinguish treated from control above chance and is presented only as a subjective layer for hypothesis
+    generation.
+  claim_ru: Слепой опрос одного перципиента в рамках авторской модели ASRP дал 6 верных из 10 (60%), на уровне случайного
+    (p около 0,38); слой не отличает обработку от контроля выше случайного и подан лишь как субъективный слой для порождения
+    гипотез.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:111
+    quote: 'This is at chance level: a one-sided binomial test gives p ≈ 0.38'
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:113
+    quote: does not distinguish treated from control above chance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-plant-rct-empty
+  claim_en: 'The planned randomised controlled trial for plants (protocol v8.3, 6 crops, 8 substrates) has all 13 cells empty:
+    a randomised comparison was not conducted, and CH19 and CH21 have no growth replicates.'
+  claim_ru: 'Запланированное рандомизированное исследование растений (протокол v8.3, 6 культур, 8 субстратов): все 13 ячеек
+    пусты, рандомизированного сравнения не проводили, повторностей роста для CH19 и CH21 нет.'
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plant-agri-implicit
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:117
+    quote: all 13 cells of the planned randomized controlled trial (protocol v8.3, 6 crops, 8 substrates) are empty — a randomized
+      comparison was in fact not conducted
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-synthesis-two-confirmed
+  claim_en: The synthesis calls plasma and yeast a "confirmed, though preliminary" line of work reproduced by independent
+    tools.
+  claim_ru: В синтезе плазма и дрожжи названы «подтверждённой, хотя и предварительной» линией работы, воспроизведённой независимыми
+    инструментами.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: s-asrp-plasma-reports
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:121
+    quote: These two aspects we regard as a confirmed, though preliminary, empirical line of work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-confirmed-vs-exploratory
+  claim_en: The synthesis says "confirmed" for plasma and yeast while the plasma section calls the one significant result
+    exploratory, not confirmatory.
+  claim_ru: В синтезе плазма и дрожжи названы «подтверждёнными», тогда как раздел о плазме называет единственный значимый
+    результат разведочным, а не подтверждающим.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:121
+    quote: a confirmed, though preliminary, empirical line of work
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:53
+    quote: rather than confirmatory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The two statements are about overlapping but not identical objects (the plasma/yeast line as a whole vs the p =
+      0.027 detector); recorded as the report states them.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-cross-system-partial
+  claim_en: The report says the cross-system direction is only partly consistent (CH21 below control in plasma and yeast;
+    CH19 diverges) and that reading it as one confirmed mechanism would be unwarranted.
+  claim_ru: Отчёт говорит, что межсистемное направление согласовано лишь частично (CH21 ниже контроля в плазме и дрожжах;
+    CH19 расходится) и что считать это единым подтверждённым механизмом необоснованно.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:123
+    quote: The cross-system directionality should therefore be considered only partly consistent; reinterpreting it as a single
+      confirmed mechanism would be unwarranted.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-conclusion-consistent-vs-partial
+  claim_en: The conclusion says the response is "consistent across the three systems", while the synthesis says only partly
+    consistent and the plant part is preliminary.
+  claim_ru: Заключение говорит об отклике, «согласованном для трёх систем», тогда как синтез говорит о частичной согласованности,
+    а часть по растениям предварительная.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+    quote: records a directional response to the hyperbolic field, consistent across the three systems, but as yet preliminary
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:123
+    quote: only partly consistent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-unifying-principle
+  claim_en: The report reads deviations from chance in plasma and consistent ranks in yeast as a reproducible but preliminary
+    cross-system signal, not proof.
+  claim_ru: Отчёт читает отклонения от случайного в плазме и согласованные ранги в дрожжах как воспроизводимый, но предварительный
+    межсистемный сигнал, а не доказательство.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:123
+    quote: indicate a reproducible but preliminary cross-system signal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: claim says "not proof" but the quote at line 123 has only "reproducible but preliminary cross-system signal"; "not
+      proof" stands at lines 13 and 141. Also the sentence is the report's reading of the data, not a hypothesis proper.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-ru-abstract-drops-55
+  claim_en: The Russian abstract omits the "nucleus prominence +55%" figure that the English abstract gives next to the classifier
+    result.
+  claim_ru: В русской аннотации нет цифры «выраженность ядер +55%», которую английская аннотация приводит рядом с результатом
+    классификатора.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+    quote: in the same direction, nucleus prominence +55% and structural orderliness
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.ru.md:13
+    quote: в ту же сторону — выраженность и структурная упорядоченность
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-pattern-formation-context
+  claim_en: The report places the "pattern" finding within established pattern-formation science (Turing, Wolpert, Gierer-Meinhardt),
+    saying such patterns arise without any external field and that "field" here means positional information.
+  claim_ru: 'Отчёт помещает находку «паттерна» в рамки науки о формировании структур (Тьюринг, Вольперт, Гирер–Майнхардт):
+    такие структуры возникают без внешнего «поля», а «поле» здесь означает позиционную информацию.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: turing-1952
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: the Turing mechanism [12]
+    relation: supports
+  - source: wolpert-1969
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: Wolpert's positional information [13]
+    relation: supports
+  - source: gierer-meinhardt-1972
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: the Gierer–Meinhardt activator–inhibitor scheme [14]
+    relation: supports
+  - source: maini-2012
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: honestly acknowledged robustness problem of the models [18]
+    relation: supports
+  - source: nakamasu-2009
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: stripes in zebrafish [16]
+    relation: supports
+  - source: rietkerk-2004
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: regular vegetation bands [17]
+    relation: supports
+  - source: kondo-miura-2010
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:127
+    quote: a review of mechanisms [15]
+    relation: supports
+  independence:
+    independent_sources: 7
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-aperiodic-analogy
+  claim_en: The report links the pattern complexity to aperiodic order (Penrose tilings, quasicrystals) only as a geometric
+    analogy, not a causal field.
+  claim_ru: Отчёт связывает сложность паттерна с апериодическим порядком (мозаики Пенроуза, квазикристаллы) лишь как геометрическую
+    аналогию, а не причинное поле.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref-22
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:129
+    quote: aperiodic order in biological patterns is discussed as a geometric analogy, not as a causal field [22]
+    relation: supports
+  - source: penrose-1974
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:129
+    quote: Penrose tilings [19]
+    relation: supports
+  - source: shechtman-1984
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:129
+    quote: Nobel Prize in Chemistry 2011 [20]
+    relation: supports
+  - source: levine-steinhardt-1984
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:129
+    quote: '[21]'
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-weak-field-literature-contradictory
+  claim_en: The report calls the literature on weak electromagnetic field bioeffects "honestly contradictory", citing a systematic
+    review that points to a limited evidential base, with yeast results ranging from no effect through inhibition to a positive
+    response.
+  claim_ru: 'Отчёт называет литературу о биоэффектах слабых электромагнитных полей «честно противоречивой»: систематический
+    обзор указывает на ограниченную базу доказательств, а результаты на дрожжах — от отсутствия эффекта через угнетение до
+    положительного отклика.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: driessen-2020
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: a systematic review points to the limited nature of the evidential base [26]
+    relation: supports
+  - source: anton-leberre-2010
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: from no effect [28] and inhibition [29]
+    relation: supports
+  - source: perez-2007
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: a positive response to an ELF field [48, 49]
+    relation: supports
+  - source: de-andrade-2021
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: a positive response to an ELF field [48, 49]
+    relation: supports
+  - source: novak-2007
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: and inhibition [29]
+    relation: supports
+  - source: sarraf-2020
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: reviews and seed magnetopriming [23, 24]
+    relation: supports
+  - source: sarraf-2021
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: reviews and seed magnetopriming [23, 24]
+    relation: supports
+  - source: shine-2011
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: dose-dependent magnetopriming with a controlled design [46, 47]
+    relation: supports
+  - source: baghel-2016
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: dose-dependent magnetopriming with a controlled design [46, 47]
+    relation: supports
+  - source: mshenskaya-2023
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: the protective effect of a 14.3 Hz field (a Schumann harmonic) under drought [25]
+    relation: supports
+  independence:
+    independent_sources: 10
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-scale-gap-radical-pair
+  claim_en: The report says the radical-pair upper bound for weak-field effects is of order 10 ppm or lower, orders of magnitude
+    below the observed +83% (yeast) and +55% (nuclei), and calls this gap unexplained.
+  claim_ru: Отчёт говорит, что верхняя граница эффекта по механизму радикальных пар для слабых полей порядка 10 ppm или ниже
+    — на порядки меньше наблюдаемых +83% (дрожжи) и +55% (ядра), и называет этот разрыв необъяснённым.
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hore-mouritsen-2016
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: with known quantitative limits [44, 45, 27]
+    relation: supports
+  - source: krylov-2025
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: with known quantitative limits [44, 45, 27]
+    relation: supports
+  - source: hore-2019
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: the upper bound of a radical-pair-mediated biological effect is estimated at a magnitude of the order of 10 ppm
+      or lower [45]
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: this scale gap remains unexplained
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-no-compliance-claim
+  claim_en: The report does not claim compliance with ICNIRP/WHO low-frequency exposure standards because the physical field
+    parameters are not disclosed.
+  claim_ru: Отчёт не заявляет соответствия стандартам ICNIRP/ВОЗ по низкочастотным полям, так как физические параметры поля
+    не раскрыты.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: icnirp-2010
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: compliance with the standards is not asserted here
+    relation: supports
+  - source: ref-51
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: Established regulatory exposure benchmarks exist for low-frequency fields [50, 51]
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-hyperbolic-term-metamaterials
+  claim_en: The report says "hyperbolic field" has a correct physical meaning only in hyperbolic metamaterials, and the channel
+    names here are software identifiers, not physics.
+  claim_ru: Отчёт говорит, что «гиперболическое поле» имеет корректный физический смысл только в гиперболических метаматериалах,
+    а названия каналов здесь — программные идентификаторы, не физика.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: yusupov-2020
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+    quote: The term "hyperbolic field" itself has a correct physical meaning only in hyperbolic metamaterials [30]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-popular-notions-rejected
+  claim_en: The report says popular notions (intention changing water structure, morphic resonance, the "pyramid effect")
+    have no scientific confirmation and are not used as evidence.
+  claim_ru: Отчёт говорит, что популярные представления (намерение меняет структуру воды, морфический резонанс, «эффект пирамид»)
+    не имеют научного подтверждения и не используются как доказательство.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cowan-2005
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:133
+    quote: (correlations decay within ~50 fs [31])
+    relation: supports
+  - source: ivanitskii-2002
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:133
+    quote: explained by ordinary thermal physics [32]
+    relation: supports
+  - source: maddox-1981
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:133
+    quote: rejected as failing to meet the criteria of science [33]
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-limit-closed-emitter
+  claim_en: 'The report names the closed emitter (undisclosed intensity, frequency, waveform, dose) as the principal structural
+    limitation: external reproduction from published data is precluded and mechanistic interpretation is not attempted.'
+  claim_ru: 'Отчёт называет закрытость излучателя (нераскрытые интенсивность, частота, форма сигнала, доза) главным структурным
+    ограничением: внешнее воспроизведение по опубликованным данным исключено, механистическая трактовка не предпринимается.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+    quote: independent reproduction by an external group from the published data is precluded
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-limit-small-samples-instrument
+  claim_en: The report lists small samples (seven donors; two usable yeast cycles), no independent biological reference, and
+    reading by language/vision models as a proxy that changes and becomes obsolete.
+  claim_ru: Отчёт перечисляет малые выборки (семь доноров; два пригодных цикла дрожжей), отсутствие независимого биологического
+    эталона и чтение моделями языка/зрения как заменитель, который меняется и устаревает.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+    quote: 'First — small samples: in plasma there are seven donors with complete triplets'
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+    quote: which is a proxy, not a biological gold standard
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-conclusion-not-proof
+  claim_en: The conclusion says the result is a signal, not proof, needing an expanded sample, unified imaging protocols,
+    an independent reference and a fully populated RCT design.
+  claim_ru: Заключение говорит, что результат — сигнал, а не доказательство; нужны расширенная выборка, единые протоколы съёмки,
+    независимый эталон и полностью заполненный дизайн RCT.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+    quote: This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference,
+      and a fully populated RCT design
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): the RU PDF reading (b05) quotes the same content.en.md as
+      b01; core is kept on the b01 records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-ethics-no-records
+  claim_en: The report states that the project documentation holds no record of ethics-committee approval, documented informed
+    donor consent or a biosafety protocol for the blood plasma, and does not claim any.
+  claim_ru: Отчёт заявляет, что в проектной документации нет записей об одобрении этического комитета, документированном информированном
+    согласии доноров или протоколе биобезопасности для плазмы крови, и не утверждает обратного.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:145
+    quote: the available project documentation contains no records of ethics-committee (IRB) approval or of documented informed
+      donor consent, nor a biosafety protocol for handling blood
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-coi-patent-application
+  claim_en: 'The authors disclose a conflict of interest: the emitter is the subject of a Kazakhstan patent application held
+    by the authors'' affiliated company, under examination with no patent granted; the main evidence line is blinded to reduce
+    bias.'
+  claim_ru: 'Авторы раскрывают конфликт интересов: излучатель — предмет заявки на патент Казахстана, которой владеет аффилированная
+    с авторами компания; заявка на экспертизе, патент не выдан; основная линия доказательств ослеплена для снижения предвзятости.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+    quote: The authors disclose a conflict of interest
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:149
+    quote: no patent has been granted on it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
+- id: f-chronob5-publication-self-description
+  claim_en: The report describes itself as an Experimental Report, Issue No. 3 of the journal ASRP.science (June 2026); the
+    text says nothing about a review or editorial process.
+  claim_ru: Отчёт описывает себя как Experimental Report, выпуск №3 журнала ASRP.science (июнь 2026); о рецензировании или
+    редакционном процессе текст не говорит.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:9
+    quote: Experimental Report | Issue No. 3 | June 2026
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+    quote: The present article appears in the journal *ASRP.science* as Issue No. 3.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b05
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b05
