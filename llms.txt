@@ -1,0 +1,35 @@
+# ASRP.science journal documents
+
+> Articles of ASRP.science, the self-published journal of Advanced Scientific Research Projects LLC (ASRP): 3 articles with DOI,
+> their texts, PDFs, claims and sources. Peer review is not documented. Results are preliminary.
+
+## Articles
+- [Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/inspira-x/README.md): DOI 10.66082/asrp-2026-001. A 4-week, single-group before/after pilot of the two-belt breathing sensor Inspira-X with 77 participants. Inspira-X is not a medical device, and despite its title the article is not a clinical validation. It describes no comparison group and no statistical test, and contains no ethics, consent or conflict-of-interest statement, although children and elderly people took part. Not medical advice.
+- [Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the "Mirror" of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/reincarnation-interdisciplinary-research/README.md): DOI 10.66082/asrp-2026-002. A theoretical essay in five aspects plus a legal and social section. It reports no experiment. The article itself says unambiguous empirical proof is absent and marks its fifth aspect as speculative. It is not evidence that reincarnation occurs.
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/chrono-regulatory-hyperbolic-field/README.md): DOI 10.66082/asrp-2026-003. A combined report on three ASRP studies of the hyperbolic field, on blood plasma, yeast and plants. The report calls its result "a reproducible but preliminary cross-system signal, not proof". Its one significant blinded detector (p = 0.027) does not survive correction, and it says outside reproduction from the published data is precluded. It states that no ethics approval or donor consent is on record for the plasma line, and cites a patent application, not a granted patent. It is not evidence of any effect in patients.
+
+## Read first
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/README.md): overview (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/README.ru.md))
+- [Claimed versus shown](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/guide/EVIDENCE.md): each claim with its quote and what stands behind it
+- [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/guide/OPEN.md): errors, inconsistencies and missing records in the articles
+- [The journal and this hub](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/guide/JOURNAL.md): what the journal is and what the hub holds
+- [Ethics and disclaimer](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/guide/ETHICS.md)
+- [Knowledge corner](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/knowledge/README.md): 730 findings with quotes and evidence levels, 456 sources
+- [metadata.yaml](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/metadata.yaml): source of truth; [JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/data/journal.jsonld)
+
+## Caveats
+- Do not call the journal or its articles peer-reviewed. The DOIs (prefix 10.66082) are self-published by ASRP.
+- Inspira-X is not a medical device. No article here is a clinical validation, and nothing is medical advice.
+- Patent items are applications, not granted patents.
+- In the knowledge corner, "proven" means that the document really says the sentence, not that the sentence is true.
+- Licence: CC BY 4.0 for the articles and the hub's texts, MIT for code. Covers and third-party images are excluded (NOTICE).
+
+## ASRP ecosystem
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications and patent applications
+- [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem, its directions and products
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): articles, interviews and media about ASRP
+- [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): archive of press pieces and publications
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): free materials of the Arcanum 12th school
+- [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): catalogue of ASRP and Arcanum 12th courses
+- [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): registry of ASRP patent applications and copyright records
+- [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): shared ASRP memory: sourced facts and links
