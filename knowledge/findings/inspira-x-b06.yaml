@@ -1,0 +1,209 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-inxpdf-header-three-dates
+  claim_en: The first page of both PDFs prints "Sept. 13, 2025" in the article header, while the metadata gives publication
+    on 2026-04-11 and the PDF files carry creation dates of 2026-04-15 in their file properties; the DOI prefix year is 2026.
+  claim_ru: Первая страница обоих PDF печатает в шапке «Sept. 13, 2025», тогда как метаданные дают публикацию 2026-04-11,
+    а в свойствах PDF-файлов стоит дата создания 2026-04-15; год в DOI — 2026.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The PDF creation date comes from the file properties (read by the batch reader, not a line of text); the header
+    date may be the date of an earlier draft, which the article does not say.
+  scope_ru: Дата создания PDF взята из свойств файла (прочитана читающим партии, а не строка текста); дата в шапке может быть
+    датой более раннего черновика, чего статья не говорит.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:5
+    quote: Clinical Study | Issue No. 1 | Sept. 13, 2025
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.ru.md:5
+    quote: Clinical Study | Issue №1 | Sept. 13, 2025
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/metadata.yaml:7
+    quote: 'publication_date: ''2026-04-11'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Checked in the files: page 1 of both PDFs prints "Sept. 13, 2025"; PDF properties give creation 2026-04-15 (EN
+      21:43:21, RU 21:43:19, +02:00); metadata line 18 gives 2026-04-11.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-inxpdf-ru-conscious-participation
+  claim_en: The English abstract attributes the effect to the active biofeedback system and "the recipient's conscious engagement";
+    the Russian abstract says "участием сознания реципиента" (participation of the recipient's consciousness), a slightly
+    stronger wording.
+  claim_ru: Английская аннотация связывает эффект с активной системой биофидбека и «recipient's conscious engagement»; русская
+    говорит «участием сознания реципиента», формулировка чуть сильнее.
+  type: observation
+  polarity: positive
+  scope_en: The two wordings are close; the Russian one can be read as consciousness taking part in the effect, the English
+    as the participant's active attention.
+  scope_ru: Формулировки близки; русскую можно прочесть как участие сознания в эффекте, английскую — как активное внимание
+    участника.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:9
+    quote: the recipient's conscious engagement
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.ru.md:9
+    quote: участием сознания реципиента
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-inxpdf-fig4-series-not-in-table
+  claim_en: Figure 4 in both PDFs draws five series including FEV1/FVC, while Table 4 (the comparison it illustrates) has
+    only SpO2, RR, HR and QoL; the figure labels the first mode "Diaphragmatic (thoracic suppression)" and the third "Buteyko
+    / VEDB (biofeedback)", where the table says "Inspira-X (Diaphragm.)" and "Buteyko / VEDB".
+  claim_ru: Рисунок 4 в обоих PDF показывает пять серий, включая FEV1/FVC, тогда как таблица 4 (сравнение, которое он иллюстрирует)
+    содержит только SpO2, RR, HR и QoL; рисунок называет первый режим «Diaphragmatic (thoracic suppression)», а третий «Buteyko
+    / VEDB (biofeedback)», где таблица пишет «Inspira-X (Diaphragm.)» и «Buteyko / VEDB».
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Read from the figure image on page 3 of the English PDF (legend and axis labels), which no text file contains;
+    the Markdown has only the caption.
+  scope_ru: Прочитано по изображению рисунка на странице 3 английского PDF (легенда и подписи осей), которого нет ни в одном
+    текстовом файле; в Markdown есть только подпись.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:119
+    quote: '*Figure 4: Comparative effectiveness of different correction systems.*'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:113
+    quote: '| Inspira-X (Diaphragm.) | +3.0 | –5.1 | –8.9 | +19.4 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Figure part is read from the image on page 3 of the English PDF: legend shows five series (SpO2, RR, HR, FEV1/FVC,
+      QoL), x labels "Diaphragmatic (thoracic suppression)", "Slow diaphragmatic breathing", "Buteyko / VEDB (biofeedback)",
+      "4-4-4-4", "4-7-8"; Table 4 (lines 113-117) has four columns. Confirmed; the figure itself is not in any text file.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-inxpdf-no-error-bars
+  claim_en: The four figures in the PDFs are bar charts of the percentage or absolute changes from the tables; as drawn they
+    show no error bars, confidence intervals or p-values.
+  claim_ru: Четыре рисунка в PDF — столбчатые диаграммы процентных или абсолютных изменений из таблиц; в нарисованном виде
+    на них нет планок погрешности, доверительных интервалов и p-значений.
+  type: observation
+  polarity: negative
+  scope_en: Read from the figure images on pages 2-3 of the English PDF; Figure 2 and the elderly Figure 3 were checked at
+    lower resolution.
+  scope_ru: Прочитано по изображениям рисунков на страницах 2-3 английского PDF; рисунок 2 и рисунок 3 для пожилых смотрелись
+    при меньшем разрешении.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:70
+    quote: '*Figure 1: Changes in physiological parameters (absolute change in %).*'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:103
+    quote: '*Figure 3: Dynamics of improvements in the elderly patient group.*'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Figures 1-4 inspected on pages 2-3 of the English PDF: all are bar charts without error bars, intervals or p-values.
+      Table 1 does give M+-SD; the claim concerns the figures only.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06

@@ -1,0 +1,11 @@
+# Provenance record of one article. Titles, authors and caveats: ../../metadata.yaml (source of truth).
+slug: inspira-x
+doi: '10.66082/asrp-2026-001'
+self_published: true
+peer_review: not documented
+# publication_date is the journal database date; the article header prints Sept. 13, 2025 (guide/OPEN.md)
+publication_date: '2026-04-11'
+journal_name: 'ASRP Journal of Ontology & Complex Systems'
+journal_issue: 1
+crossref_verified: true    # verified 2026-07-19 via api.crossref.org/works/10.66082/asrp-2026-001 — title matches exactly
+content_note: content.en.md and content.ru.md are the text of the two journal PDFs.

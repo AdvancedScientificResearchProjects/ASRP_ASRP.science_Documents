@@ -1,0 +1,14 @@
+# Provenance record of one article. Titles, authors and caveats: ../../metadata.yaml (source of truth).
+slug: reincarnation-interdisciplinary-research
+doi: '10.66082/asrp-2026-002'
+self_published: true
+peer_review: not documented
+publication_date: '2026-05-17'
+journal_name: 'ASRP Journal of Ontology & Complex Systems'
+journal_issue: 1              # per live site ("Issue 1 · Article 2") — CONFLICTS with PDF's own header "Issue №2", see below
+journal_issue_discrepancy: >
+  The PDF header says "Issue №2"; the live article page showed "Issue 1 · Article 2" on 2026-07-19.
+  Not reconciled pending clarification from the journal's editorial team.
+crossref_verified: true    # verified 2026-07-19 via api.crossref.org/works/10.66082/asrp-2026-002 — title matches exactly
+content_note: content.en.md and content.ru.md hold the abstract only; the full text is the Russian PDF.
+pdf_note: 'No English PDF exists for this article.'

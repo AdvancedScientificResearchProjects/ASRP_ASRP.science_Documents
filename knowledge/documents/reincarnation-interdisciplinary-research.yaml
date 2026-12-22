@@ -1,0 +1,295 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+document:
+  id: d-reincarnation-interdisciplinary-research
+  path: documents/reincarnation-interdisciplinary-research
+  title_en: 'Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A
+    Scientific Paradigm in the "Mirror" of Reincarnation'
+  title_ru: Реинкарнация как объект междисциплинарного исследования и её правовые, социальные и политические импликации (Научная
+    парадигма в «Зеркале» Реинкарнации)
+  genre: hypothesis-essay
+  topic: asrp-research
+  author_en: Banchenko D.; Ovseannicova V.; Kapustin M.; Zmiienko K.; Savelyev I.; Khorev N.; Semiletau U.
+  series: null
+  outlet: ASRP.science, Theoretical Article, Issue No 2 per the PDF (Issue 1 per the live site, unresolved)
+  published: 2026-05
+  url: null
+  thesis_en: Reincarnation can be treated as an object of interdisciplinary study rather than faith, described from five aspects
+    (archetypal overflow and underflow, biophysical carriers including tukdam, a hub-network model, a contact-anomalous strand
+    and a speculative multidimensional ontology) plus a legal-futurology section; the article says plainly that unambiguous
+    empirical proof is absent, keeps documented, academic and speculative layers apart, and argues that a coherent five-sided
+    description points to material worth further discussion.
+  thesis_ru: Реинкарнацию можно рассматривать как объект междисциплинарного исследования, а не веры, описав её с пяти сторон
+    (переполнение и недополнение архетипического опыта, биофизические носители включая тукдам, сетевая хаб-модель, контактно-аномалистическая
+    линия и спекулятивная многомерная онтология) и отдельного раздела правовой футурологии; статья прямо говорит, что однозначного
+    эмпирического доказательства нет, разделяет документированный, академический и спекулятивный слои и утверждает, что связное
+    описание с пяти сторон указывает на материал, достойный дальнейшего обсуждения.
+  rests_on:
+  - finding: f-reincpdf-no-empirical-proof
+    relation: qualifies
+  - finding: f-reincpdf-aspect5-speculative
+    relation: qualifies
+  - finding: f-reincpdf-telepathy-unsupported
+    relation: qualifies
+  - finding: f-reincpdf-lott-null
+    relation: undermines
+  - finding: f-reinc-asp5-disclaimer
+    relation: qualifies
+  - finding: f-reinc-asrp-experimental-correlates
+    relation: supports
+  - finding: f-reinc-asrp-no-ontology-confirmation
+    relation: qualifies
+  - finding: f-reinc21-p1-falsification
+    relation: supports
+  - finding: f-reinc21-conclusion-coherence-argument
+    relation: supports
+  - finding: f-reinc-verified-vs-no-proof
+    relation: undermines
+  - finding: f-reinc21-proposals-vs-no-reform
+    relation: undermines
+  - finding: f-reinc21-s8-normative-only
+    relation: qualifies
+  source_base_en: 'PDF pp. 1-10: On pages 1-10 the article rests on cited reference numbers (up to [205]) whose bibliography
+    lies outside the pages read, on named traditions and theories (Jung, Orch-OR, Pribram and Bohm, IIT, the cognitome, Sheldrake,
+    Lanza), on the Stevenson-Tucker case literature, on a tukdam corpus it quotes in English (EEG, forensic and protocol papers),
+    on water-structure and ultra-weak-photon-emission papers, and on the authors'' own ASRP cycle [46], [47]. Many of the
+    cited works are adjacent to reincarnation, not tests of it, and the article often says so itself. Several claims carry
+    no reference (brain scans in regression, a thanatophobia correlation). The article is unusually explicit about its limits:
+    it marks Aspect 5 speculative, says Newton''s corpus is not evidence, says the cognitome is a methodological analogy only,
+    quotes null results and authors'' caveats of the tukdam studies, and calls the telepathy claim methodologically unfounded.
+    The hyperbolic-field hypothesis is used only as a theoretical frame. Its own review and publication status is not stated
+    on these pages beyond the label Theoretical Article. PDF pp. 11-20: Pages 11-20 lean on four kinds of material. (1) Named
+    literature with a printed reference (about 85 works): books and papers on past-life cases (Stevenson, Tucker), DID and
+    modularity, UAP and contact research (Vallee, Mack, Pasulka, Eghigian, Skinner, Ring, Greyson), a declassified DIA report,
+    Gaia and free-energy theory, near-death and dying-brain studies, tukdam studies, and a few Wikipedia pages and journalism
+    that the text itself labels non-peer-reviewed. (2) Esoteric traditions (Kabbalah, Hermetic Tarot, Tantra) used without
+    a source and declared to have no scientific correlates. (3) The authors'' own ASRP cycle (a 2023 lucid-dream paper, a
+    2023 dream-synchronisation paper, a 2024 forecasting paper, an OSF preregistration, the Arcanum12th platform), cited as
+    supporting the time-rate and dream-network ideas; the text says the empirical part of the 2023 dream work is inconclusive
+    and that the plant and plasma findings do not confirm the ontological reading. (4) Unnamed ''some researchers'' and ''literature''
+    statements. The text is unusually explicit about what it does not claim, but all Tree-of-Sephirot content (channels, monad,
+    Hod, Gevurah, assembly point, samadhi) is the authors'' own construction with no data, and the review states none of its
+    coined terms has a scientific correlate. PDF pp. 21-28: Pages 21-28 lean on three kinds of sources. (1) Legal and policy
+    instruments, cited by name with a bracketed number (New Zealand, Ecuador, Colombia, India, China, EU, UN, Council of Europe,
+    national trust and property statutes); the reference entries for these are outside this batch, so they are recorded as
+    named and probable. (2) A printed reference list ([1]-[64] on these pages) of books and papers: past-life case literature,
+    tukdam and meditation studies, quantum-biology and consciousness theory, UAP and near-death literature, active-inference
+    papers; most carry full bibliographic data and about 20 carry DOIs. (3) The authors'' own earlier publications and an
+    OSF preregistration, used for the inter-brain network contour and for the planned hyperbolic-field study. Much of section
+    8 is the authors'' own reasoning built on the legal material, with no independent test; section 9 gives a protocol sketch
+    with no data. The article is frank about status: it labels section 7 speculative, section 8 hypothetical and states its
+    limits in section 10. PDF pp. 29-34 (reference list): Pages 29-34 are the reference list, entries [65]-[216], following
+    entries [1]-[64] on pages 1-28 that other batches cover. The list mixes peer-reviewed journal papers (neuroscience of
+    dying, memory, bioelectricity, biophotons, dissociative identity disorder, Gaia theory) with books from the occult and
+    esoteric tradition, UFO literature, Wikipedia pages, two YouTube programmes, ASRP''s own education platform, and a large
+    block of primary legal material (statutes, constitutions, treaties, court judgments on nature rights, space law, inheritance,
+    double jeopardy, gender identity). Most journal entries print a DOI or PubMed ID; the list itself marks the Wikipedia,
+    YouTube and one book entry as non-academic or not peer-reviewed, which is a point in its favour. Not on these pages: how
+    any entry is used in the text, so none of the cited works is shown to support a particular claim here. Duplicate entries,
+    truncated entries and one year-DOI mismatch are recorded as findings. Abstract (EN/RU markdown): Only the abstract is
+    recorded; the full 34-page body is a Russian PDF outside this batch. The abstract leans on named but unopened sources:
+    three tukdam papers by surname and year, IIT and the cognitome, five UAP authors, one FOIA-released report, and five legal
+    instruments. ASRP''s own Banchenko-Technology cycle is named without a citation. Quantum-biological, epigenetic and holographic
+    models are named with no source. Nothing in the abstract shows data of the authors'' own.'
+  source_base_ru: 'PDF pp. 1-10: На страницах 1-10 статья опирается на цитируемые номера ссылок (до [205]), библиография которых
+    лежит за прочитанными страницами, на названные традиции и теории (Юнг, Orch-OR, Прибрам и Бом, IIT, когнитом, Шелдрейк,
+    Ланца), на литературу о случаях Стивенсона-Такера, на корпус по tukdam, цитируемый по-английски (EEG, судебно-медицинские
+    и протокольные работы), на работы о структуре воды и сверхслабой фотонной эмиссии и на собственный цикл ASRP [46], [47].
+    Многие цитируемые работы смежные, а не проверяют реинкарнацию, и статья часто говорит это сама. Ряд утверждений без ссылок
+    (сканирование мозга при регрессиях, корреляция с танатофобией). Статья необычно откровенна о своих пределах: помечает
+    Аспект 5 спекулятивным, говорит, что корпус Ньютона не доказательство, что когнитом лишь методическая аналогия, приводит
+    нулевые результаты и оговорки авторов исследований tukdam и называет утверждение о телепатии методологически необоснованным.
+    Гипотеза гиперболических полей используется только как теоретическая рамка. Собственный статус рецензирования и публикации
+    на этих страницах не указан, кроме метки Theoretical Article. PDF pp. 11-20: Стр. 11–20 опираются на четыре вида материала.
+    (1) Названная литература с печатной ссылкой (около 85 работ): книги и статьи о случаях прошлых жизней (Stevenson, Tucker),
+    о DID и модульности, об исследованиях UAP и контактов (Vallee, Mack, Pasulka, Eghigian, Skinner, Ring, Greyson), рассекреченный
+    отчёт DIA, теория Геи и free energy, исследования околосмертных переживаний и умирающего мозга, исследования тукдам, а
+    также несколько страниц Wikipedia и журналистский материал, которые сам текст помечает как нерецензируемые. (2) Эзотерические
+    традиции (каббала, герметическое Таро, тантра), используемые без источника и объявленные не имеющими научных коррелятов.
+    (3) Собственный цикл ASRP (статья 2023 г. об осознанных сновидениях, статья 2023 г. о синхронизации сновидений, статья
+    2024 г. о прогнозировании, предрегистрация на OSF, платформа Arcanum12th), приводимый в поддержку идей о темпе процессов
+    и сети сновидений; текст сам говорит, что эмпирическая часть работы 2023 г. о сновидениях неубедительна (inconclusive),
+    а находки по растениям и плазме онтологическую трактовку не подтверждают. (4) Утверждения о безымянных «некоторых исследователях»
+    и «литературе». Текст необычно ясно говорит о том, чего не утверждает, но всё содержание Древа Сефирот (каналы, монада,
+    Ход, Гебура, точка сборки, самадхи) — собственная конструкция авторов без данных, и обзор сам заявляет, что у его вводимых
+    терминов нет научных коррелятов. PDF pp. 21-28: Страницы 21-28 опираются на три вида источников. (1) Правовые и политические
+    акты, названные по имени с номером в скобках (Новая Зеландия, Эквадор, Колумбия, Индия, Китай, ЕС, ООН, Совет Европы,
+    национальные нормы о трастах и собственности); записи списка для них вне этого пакета, поэтому они отмечены как названные
+    и вероятные. (2) Печатный список литературы ([1]-[64] на этих страницах) из книг и статей: литература о случаях прошлых
+    жизней, исследования tukdam и медитации, квантовая биология и теории сознания, литература об UAP и околосмертных переживаниях,
+    работы по active inference; большинство имеют полные библиографические данные, около 20 — DOI. (3) Прежние публикации
+    самих авторов и предрегистрация OSF, на которых держатся межмозговой сетевой контур и планируемое исследование гиперболических
+    полей. Значительная часть § 8 — собственные рассуждения авторов на правовом материале без независимой проверки; § 9 даёт
+    набросок протокола без данных. Статья откровенна о статусе: называет § 7 спекулятивным, § 8 гипотетическим и излагает
+    ограничения в § 10. PDF pp. 29-34 (reference list): Страницы 29-34 — список литературы, записи [65]-[216], продолжающий
+    записи [1]-[64] на страницах 1-28, которые разбирают другие пакеты. Список смешивает рецензируемые журнальные статьи (нейронаука
+    умирания, память, биоэлектричество, биофотоны, диссоциативное расстройство идентичности, теория Геи) с книгами оккультной
+    и эзотерической традиции, литературой о НЛО, страницами Википедии, двумя выпусками на YouTube, собственной образовательной
+    платформой ASRP и большим блоком первичных правовых материалов (законы, конституции, договоры, судебные решения о правах
+    природы, космическом праве, наследовании, запрете повторного преследования, гендерной идентичности). У большинства журнальных
+    записей напечатан DOI или PubMed ID; сам список помечает записи Википедии, YouTube и одну книгу как неакадемические или
+    нерецензируемые, что в его пользу. Чего на этих страницах нет: как каждая запись используется в тексте, поэтому ни одна
+    из работ не показана как опора конкретного утверждения. Дубли, обрезанные записи и одно расхождение года и DOI записаны
+    как находки. Abstract (EN/RU markdown): Записана только аннотация; полный 34-страничный текст — русский PDF вне этой партии.
+    Аннотация опирается на названные, но не открытые источники: три работы о тукдам по фамилии и году, IIT и когнитом, пять
+    авторов UAP-литературы, один отчёт, выданный по FOIA, и пять правовых актов. Собственный цикл ASRP Banchenko-Technology
+    назван без ссылки. Квантово-биологические, эпигенетические и голографические модели названы без источника. Собственных
+    данных авторов в аннотации нет.'
+  shielding_en: The article separates its speculative layers from its empirical ones and says speculative sections do not
+    inherit evidential force; it does not shield the core thesis from testing and itself lists tests and falsifiability.
+  shielding_ru: Статья отделяет спекулятивные слои от эмпирических и говорит, что спекулятивные разделы не наследуют доказательной
+    силы; основной тезис от проверки она не защищает, сама перечисляет проверки и фальсифицируемость.
+  links_internal:
+  - document: documents/chrono-regulatory-hyperbolic-field
+    relation: related
+    note_en: Both are ASRP journal documents on the hyperbolic-field programme; this one uses the hypothesis only as a theoretical
+      frame, the other reports experiments with the emitter.
+    note_ru: Оба - документы журнала ASRP о программе гиперболического поля; здесь гипотеза служит лишь теоретической рамкой,
+      в другом документе описаны опыты с излучателем.
+    evidence: thematic
+  - document: documents/inspira-x
+    relation: related
+    note_en: Same journal and overlapping ASRP author group; no textual link.
+    note_ru: Тот же журнал и пересекающаяся группа авторов ASRP; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:(private finding)
+    relation: explains
+    strength: unknown
+  - target: research-hub:(private finding)
+    relation: same_topic
+    strength: unknown
+  - target: research-hub:(private finding)
+    relation: qualifies
+    strength: unknown
+  - target: hyperbolic-daat-crystal:(private finding)
+    relation: same_topic
+    strength: unknown
+  - target: hyperbolic-emitter-programs:(private finding)
+    relation: same_topic
+    strength: unknown
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-reinc-refs-bordo-2026
+    note_en: The list cites a YouTube programme on UAP reverse-engineering programmes and UAP records legislation; the ASRP
+      UAP reverse-engineering study is on the same topic. No textual link is shown on these pages.
+    note_ru: Список приводит выпуск YouTube о программах обратного инжиниринга НЛО и законодательство о материалах по НЛО;
+      исследование ASRP по обратному инжинирингу НЛО — на ту же тему. Текстовой связи на этих страницах не показано.
+  links_other_hubs:
+  - target: 'podcast: The Telepathy Tapes (2024)'
+    relation: mentions
+    note_en: Named as a media source of the telepathy debate; the article says it has no peer-reviewed status.
+    note_ru: Названа как медийный источник спора о телепатии; статья говорит, что рецензируемого статуса у неё нет.
+  - target: 'course: Arcanum12th modules (oneirology, hermeneutic Tarot, neuroengineering, lucid dreams)'
+    relation: mentions
+    note_en: Footnote 15 names the platform as the educational context of the topic; the text does not promote a specific
+      paid offer in these pages.
+    note_ru: Сноска 15 называет платформу образовательным контекстом темы; конкретного платного предложения на этих страницах
+      текст не продвигает.
+  - target: 'video: popular documentary on NDE, UAP and bardo (channel VERSADOKO)'
+    relation: mentions
+    note_en: Cited as a non-technical overview; the reference list labels it non-academic media.
+    note_ru: Приводится как нетехнический обзор; список литературы помечает его как неакадемическое медиа.
+  - target: 'OSF registry: 10.17605/OSF.IO/GWA9E'
+    relation: cites
+    note_en: Reference [47], the chrono-regulatory preregistration.
+    note_ru: Ссылка [47], предрегистрация хроно-регуляторной рамки.
+  - target: 'journal: Journal of Scientific Exploration'
+    relation: mentions
+    note_en: Named as part of the institutional expertise channel and cited for two papers.
+    note_ru: Назван как часть института экспертизы и цитируется двумя статьями.
+  - target: 'institution: Division of Perceptual Studies, University of Virginia'
+    relation: mentions
+    note_en: Named as the main institutional channel of cross-disciplinary expertise.
+    note_ru: Назван как основной институциональный канал кросс-дисциплинарной экспертизы.
+  - target: 'education platform: arcanum12th.education'
+    relation: mentions
+    note_en: Cited as reference [99], material on the topic of the article.
+    note_ru: Приведена как ссылка [99], материалы по теме статьи.
+  - target: 'research: Banchenko-Technology cycle'
+    relation: mentions
+    note_en: Named in the abstract as the inter-brain distributed circuit, no citation.
+    note_ru: Назван в аннотации как межмозговой распределённый контур, без ссылки.
+  open_questions_en:
+  - Is the article peer reviewed? Pages 1-10 state no review process; the metadata says Issue 1 while the PDF header says
+    Issue No 2.
+  - Is [46] the 2024 forecasting paper, and is [47] the preregistered ASRP study?
+  - The authors call the preregistered study [47] independent although it is by the same group; the verifier should check
+    its authorship.
+  - Reference [46] is printed as a 2024 forecasting paper but is cited here for plant germination and plasma-rate findings
+    and for 'Hypothesis 1'; whether that paper holds such data, or the combined chrono report is meant, is unchecked.
+  - Reference [67] (Free and Barton 2007) is listed among 'confirmations' of the Gaia frame but its printed title is a question
+    ('Do evolution and ecology need the Gaia hypothesis?'); whether it supports the frame was not checked (source not opened).
+  - Section 7.3 announces a 'conditional seven-part' division of the human being and lists six levels; a human should check
+    the PDF layout and the English text of this article.
+  - 'The statements about DIRD #26 (42 registered and about 300 unpublished cases) and about the Wittmann (127 of 196) and
+    Cassol (16 of 34) figures are retellings and have not been checked against the sources.'
+  - The 'direct' and 'reverse' circuit routes (Figure 1 and section 7.4) are not a physical or clinical prediction; no observation
+    is specified that would count against them.
+  - Reference [47] is described three ways (plan for distinguishing predictions, hyperbolic-field study, framework registration);
+    a human should read the OSF record and say which description holds.
+  - Reference [52] is printed with a title on near-death experiences and past-life memory claims but is cited for a unified
+    NDE-UAP description; check the source.
+  - The tukdam 'observed divergence' is cited to [37]-[43]; [37] is a null-result field EEG study and the decomposition-delay
+    finding is in [38]; check which source supports which statement and what 'TIER 1' means.
+  - Section 8 says it makes no de lege ferenda proposals but section 8.5 proposes institutions and a two-track patent and
+    licensing regime; decide whether this is an inconsistency or a hedged thought experiment.
+  - P1 names three time windows and a significance threshold but gives no power calculation or multiplicity handling; no data
+    are shown.
+  - Pages 21-28 give no reviewer, review date or review result for the article; its own channel is ASRP.science (Issue No
+    2 per the PDF, Issue 1 per the live site).
+  - Which claims of the body text (pages 1-28, other batches) does each of references [65]-[216] support? These pages do not
+    say.
+  - Are the legal entries [108]-[170] and [199]-[200], [213]-[216] correctly dated and attributed (for example [125] and [131])?
+    Not checked against the instruments.
+  - Do references [94] and [182], and [156] and [215], mark an intended repeat or a list error?
+  - Which works are meant by Lott 2021, Tidwell 2024/2025 and Medvedev et al. 2022, and do they support what the abstract
+    says?
+  - What is the origin and licence of the cover image on the article page (not kept here)?
+  open_questions_ru:
+  - Рецензировалась ли статья? Страницы 1-10 не называют процесса рецензирования; метаданные говорят Issue 1, а заголовок
+    PDF Issue №2.
+  - Является ли [46] статьёй 2024 г. о прогнозировании, а [47] - предрегистрированным исследованием ASRP?
+  - Авторы называют предрегистрированное исследование [47] независимым, хотя оно той же группы; верификатор должен проверить
+    авторство.
+  - Ссылка [46] напечатана как статья 2024 г. о прогнозировании, но здесь приводится для находок по прорастанию растений и
+    темпу в плазме и для «Hypothesis 1»; есть ли в ней такие данные, или имеется в виду сводный хроно-отчёт, не проверено.
+  - Ссылка [67] (Free and Barton 2007) названа среди «подтверждений» рамки Геи, но её заглавие в списке — вопрос («Do evolution
+    and ecology need the Gaia hypothesis?»); поддерживает ли она рамку, не проверено (источник не открывался).
+  - В § 7.3 объявлена «условная семичленная» разбивка человека, а перечислено шесть уровней; человеку нужно сверить вёрстку
+    PDF и английский текст статьи.
+  - 'Утверждения о DIRD #26 (42 зарегистрированных и около 300 неопубликованных случаев) и цифры Wittmann (127 из 196) и Cassol
+    (16 из 34) — пересказ, с источниками не сверялись.'
+  - Маршруты «прямого» и «обратного» контуров (рис. 1 и § 7.4) не являются физическим или клиническим предсказанием; наблюдения,
+    которое говорило бы против них, не указано.
+  - Ссылка [47] описана тремя способами (план отличительных предсказаний, исследование гиперболических полей, рамочная регистрация);
+    человеку нужно прочитать запись OSF и сказать, какое описание верно.
+  - Ссылка [52] напечатана с названием об околосмертных переживаниях и утверждениях о памяти прошлых жизней, но цитируется
+    для единого описания NDE и UAP; проверить источник.
+  - «Наблюдаемое расхождение» для tukdam цитируется к [37]-[43]; [37] — полевое ЭЭГ-исследование с нулевым результатом, а
+    задержка разложения — в [38]; проверить, какой источник что подтверждает и что значит «TIER 1».
+  - § 8 говорит, что предложений de lege ferenda нет, но § 8.5 предлагает институты и двухтрековый режим патентов и лицензирования;
+    решить, это непоследовательность или осторожный мысленный эксперимент.
+  - P1 называет три временных окна и порог значимости, но не даёт расчёта мощности и поправки на множественность; данных нет.
+  - Страницы 21-28 не называют рецензента, дату и результат рецензирования статьи; собственный канал — ASRP.science (Issue
+    № 2 по PDF, Issue 1 по живому сайту).
+  - Какие утверждения основного текста (страницы 1-28, другие пакеты) подтверждает каждая из ссылок [65]-[216]? Эти страницы
+    не говорят.
+  - Верно ли датированы и приписаны правовые записи [108]-[170], [199]-[200], [213]-[216] (например [125] и [131])? С актами
+    не сверялось.
+  - Означают ли ссылки [94] и [182], а также [156] и [215] намеренный повтор или ошибку списка?
+  - Какие работы имеются в виду под Lott 2021, Tidwell 2024/2025 и Medvedev et al. 2022 и подтверждают ли они то, что говорит
+    аннотация?
+  - Каково происхождение и лицензия обложки на странице статьи (здесь не хранится)?
+  origin: agent:2026-12-13:run-science-docs-b07
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] merged at assembly (2026-12-13) from the batch records document-reincarnation-interdisciplinary-research-b07.yaml,
+      document-reincarnation-interdisciplinary-research-b08.yaml, document-reincarnation-interdisciplinary-research-b09.yaml,
+      document-b10.yaml, document-reincarnation-interdisciplinary-research-b06.yaml; links and open questions are their union.
+      [assemble] links_other_hubs at assembly: ''discusses'' → mentions (closed list); the empty ''patent: none named'' entry
+      and a duplicate Division of Perceptual Studies entry removed. [assemble] open questions at assembly: batch-process items
+      answered by the merge and duplicates across batch records removed.'

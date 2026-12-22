@@ -1,0 +1,30 @@
+ASRP_ASRP.science_Documents - what the licences cover and what they do not
+
+Covered by CC BY 4.0 (see LICENSE):
+
+- The hub's own material (README files, guide/, metadata, diagrams in guide/assets/, knowledge records), by
+  Advanced Scientific Research Projects LLC. The schemas in rules/knowledge/ are copied from ASRP_All_Memory and
+  are CC BY 4.0 too.
+- The journal articles: documents/*/content.*.md, documents/*/pdf/, the text extract of article 002 in
+  knowledge/files/, the figures of article 003 kept here (documents/chrono-regulatory-hyperbolic-field/images/figures/), and
+  quotations from the articles anywhere in this repository. ASRP, the publisher, set this licence on 2026-12-22.
+  The PDFs and the Crossref records were made earlier and do not state it. To reuse an article, credit its authors,
+  title and DOI, link the licence and say if you changed it.
+
+Code in tools/ and tests/, including tools/theme/, is licensed under MIT (see LICENSE-CODE).
+
+NOT covered by those grants, also where the item appears inside an article or its PDF:
+
+1. The cover images of the articles. They are not kept in this repository.
+2. Figure 1 of article 002 (PDF page 16): it combines the authors' diagram with an illustration adapted from
+   Goran tek-en, "Male front 3d-shaded human illustration",
+   https://commons.wikimedia.org/wiki/File:Male_front_3d-shaded_human_illustration.svg, CC BY-SA 4.0
+   (https://creativecommons.org/licenses/by-sa/4.0/). Changes visible in the figure: coloured points and
+   connecting lines were added over the body, and it was combined with the authors' diagram. The whole figure is
+   under CC BY-SA 4.0; the rest of the
+   article stays under CC BY 4.0.
+3. Quotations and bibliographic data of other works: rights stay with their authors and publishers.
+4. Names, logos and trademarks.
+5. Patent rights: CC BY 4.0 does not license patents or patent applications.
+
+Where material carries its own licence statement, that statement prevails for the material it names.

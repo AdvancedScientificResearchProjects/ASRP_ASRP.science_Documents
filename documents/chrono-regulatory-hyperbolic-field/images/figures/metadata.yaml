@@ -1,0 +1,131 @@
+# Figures 1 and 3-7 of article 003 (figure 2 is not kept here), cropped from its English PDF (pages 4-7, 250 DPI). The Russian PDF has the same figures.
+
+figures:
+  - file: fig1-plasma-clot-frequency.png
+    figure_number: 1
+    source: English PDF of the article, page 4
+    caption_en: >
+      Blood plasma. Left: clot frequency by channel (Claude Opus 4.6, pooled 55 photos) —
+      CH19 78% > Control 65% > CH21 41%, the key coagulation-advancement order. Right:
+      correct-CH19-selection rate across all methods — Gemini 57.9% (p=0.027) > DINOv2 linear
+      classifier 47.4% (p=0.15) > Mistral 44.4% > zero-shot computer vision (BiomedCLIP 36.8%,
+      SigLIP2 26-32%) at the chance level of 33.3%.
+    caption_ru: >
+      Плазма крови. Слева: частота сгустков по каналам (Claude Opus 4.6, по совокупности 55 фото)
+      — CH19 78% > Control 65% > CH21 41%, ключевой порядок продвинутости коагуляции. Справа: доля
+      правильного выбора CH19 по всем методам — Gemini 57,9% (p=0,027) > линейный классификатор
+      DINOv2 47,4% (p=0,15) > Mistral 44,4% > компьютерное зрение без дообучения (BiomedCLIP 36,8%,
+      SigLIP2 26-32%) на уровне случайности 33,3%.
+    analysis: >
+      Left panel's numbers match §3.1 Results exactly (78/65/41% pooled; 71/62/54% labeled-only).
+      Right panel mostly matches the named detectors and figures in §3.1 (Gemini 57.9%, DINOv2
+      47.4%, Mistral 44.4%, BiomedCLIP 36.8%, SigLIP2-base 31.6%, SigLIP2-SO400M 26.3%) — but the
+      chart shows 9 bars, including "Perplexity batch (LLM blinded) 53.3%" and "Groq (LLM blinded)
+      33.3%" (exactly at the 33.3% chance line). The running prose in §3.1 never mentions a "Groq"
+      detector at all (it discusses GPT-5, Perplexity Sonar Pro, Mistral, Gemini, and three
+      zero-shot CV models — 8 named methods, not 9). This is a genuine figure/text discrepancy in
+      the source report, not introduced by this repo — flagged here, not resolved.
+
+  - file: null   # figure 2 is not kept in this repository
+    figure_number: 2
+    source: English PDF of the article, page 5
+    caption_en: >
+      Plasma tubes, control and CH19: a selected example of contrast,
+      not a group average. The photograph and its sample labels
+      are not kept here.
+    caption_ru: >
+      Пробирки с плазмой, контроль и CH19: отобранный пример контраста,
+      а не среднее по группе. Фотография и метки образцов
+      здесь не хранятся.
+    analysis: >
+      Consistent with the report's own framing (§3.1, Fig. 2 caption): explicitly presented as "an
+      example of contrast, not a group average" — the two tubes shown are the most extreme pair in
+      the dataset, not representative means. The bilingual caption strip is baked into the image
+      itself (identical in both language PDFs).
+
+  - file: fig3-yeast-cell-count.png
+    figure_number: 3
+    source: English PDF of the article, page 6
+    caption_en: >
+      Yeast, cycles 2-3. Left: cell count by channel at 100x (cyto2) — CH17 mean 205 (+83%), CH0
+      112, CH19 118, CH21 88 (-21%). Right: relative channel effect versus control — CH17 +83%,
+      CH21 -21%.
+    caption_ru: >
+      Дрожжи, циклы 2-3. Слева: счёт клеток по каналам при 100х (cyto2) — CH17 mean 205 (+83%),
+      CH0 112, CH19 118, CH21 88 (-21%). Справа: относительный эффект каналов к контролю — CH17
+      +83%, CH21 -21%.
+    analysis: >
+      Numbers match §4 Results exactly (mean 205/196 CH17, 112/107 CH0, 118/116 CH19, 88/78 CH21;
+      +83%/-21% relative effect). No discrepancy found against the running text.
+
+  - file: fig4-yeast-microscopy-comparison.png
+    figure_number: 4
+    source: English PDF of the article, page 7
+    caption_en: >
+      Direct comparison of microscopy fields (an example of maximal contrast): left, control CH0
+      (IMG_5153, 21 cells/field), right, CH17 (IMG_5201, 444 cells/field). Cycle 2, medium N — the
+      same cycle and medium for a fair comparison.
+    caption_ru: >
+      Прямое сравнение полей микроскопии (пример максимального контраста): слева контроль CH0
+      (IMG_5153, 21 кл./поле), справа CH17 (IMG_5201, 444 кл./поле). Цикл 2, среда N.
+    analysis: >
+      Explicitly labelled in the report's own caption as "a deliberately selected example of
+      maximal contrast, not a typical difference" — the +83% mean effect (Fig. 3) is far smaller
+      than the ~21x visual contrast in this single field pair. Consistent framing, no discrepancy.
+
+  - file: fig5-biomass-pilot.png
+    figure_number: 5
+    source: English PDF of the article, page 5
+    caption_en: >
+      Preliminary biomass pilot (n=3 per crop): harvest mass under CH17 versus control for each
+      replicate. Kale - the exposed are heavier across all three replicates (mean +34%). Radish -
+      the measured sign is negative (-21%); +28% is attainable only under the unproven assumption
+      of an inversion of group labelling.
+    caption_ru: >
+      Предварительный пилот биомассы (n=3 на культуру): масса урожая под CH17 против контроля по
+      каждой повторности. Кейл — облучённые тяжелее во всех трёх повторностях (среднее +34%).
+      Редис — измеренный знак отрицательный (-21%); +28% достижимо лишь при недоказанном допущении
+      инверсии маркировки групп.
+    analysis: >
+      Matches §5 exactly (kale +34%, 3/3 replicates; radish -21% measured, +28% only under the
+      unproven inversion hypothesis). The chart itself, like the report's own prose, retains the
+      negative radish sign as the result rather than the speculative +28% figure — internally
+      consistent.
+
+  - file: fig6-epidermis-contrast-example.png
+    figure_number: 6
+    source: English PDF of the article, page 6
+    caption_en: >
+      An example of maximal contrast (both frames in focus, so the difference reflects
+      pattern/nuclei, not defocus): left - control ("Control", IMG_8657): cells without prominent
+      nuclei; right - treated ("Fractal (treated)", CH17+CH19+fractal, IMG_8697): a clear polygonal
+      mosaic with prominent nuclei in almost every cell.
+    caption_ru: >
+      Пример максимального контраста (оба кадра в фокусе, поэтому различие отражает узор/ядра, а
+      не расфокус): слева — контроль ("Нулевой", IMG_8657): клетки без выраженных ядер; справа —
+      обработка ("Фрактал", CH17+CH19+фрактал, IMG_8697): чёткая полигональная мозаика с
+      выраженными ядрами почти в каждой клетке.
+    analysis: >
+      Report's own caption flags this as "a deliberately selected pair, not a typical difference"
+      — median nucleus-area fraction is 0.094 (control) vs 0.146 (treated), +55%, while the shown
+      treated frame (0.439) is explicitly noted as being from the upper tail. Consistent framing.
+
+  - file: fig7-epidermis-classifier-metrics.png
+    figure_number: 7
+    source: English PDF of the article, page 6
+    caption_en: >
+      Left - class distinguishability: a classifier on DINOv2 embeddings gives a balanced accuracy
+      of 0.92 against a chance level of 0.50 (permutation p=0.001). Right - dimensionless
+      (magnification-independent) pattern metrics: nucleus-area fraction and structure-tensor
+      coherence, both higher in the treated group. All tests are at the frame level (see the
+      pseudoreplication caveat in the report text).
+    caption_ru: >
+      Слева — различимость классов: классификатор на DINOv2-эмбеддингах даёт сбалансированную
+      точность 0,92 против уровня случайности 0,50 (перестановочный p=0,001). Справа —
+      безразмерные метрики узора: доля площади ядер и когерентность структурного тензора, обе выше
+      у обработки. Все тесты на уровне кадров (см. оговорку о псевдорепликации в тексте отчёта).
+    analysis: >
+      Numbers match §5 exactly: 0.50 vs 0.92 accuracy, nucleus-area fraction 0.094 to 0.146 (+55%),
+      coherence 0.569 to 0.606 (+6.4%). No discrepancy found. As the report itself stresses (§5,
+      §8 Limitations), this is frame-level validation without a leaf-level annotation — the figure
+      does not show anything the text doesn't already caveat.

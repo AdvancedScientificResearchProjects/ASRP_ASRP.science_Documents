@@ -1,0 +1,423 @@
+# Hub claims registry of the journal corner (ASRP knowledge standard 1.2, §12 claim registry, §13 D6).
+# Statements ABOUT THE JOURNAL'S DOCUMENTS, each carried by findings of at least two documents or two corners.
+# Writer: agent:2026-12-13:run-science-documents-hub. Each claim was checked against its members by the same run (task instruction), not by an
+# independent verifier: verification.semantic fail = the claim does not hold as worded (record_status open in notes).
+# Research ids resolve with check_knowledge.py --corners.
+standard: asrp-knowledge/1.2
+corner: science-documents
+claims:
+- id: c-no-review-process-stated
+  claim_en: 'The hub holds no statement of a peer-review or editorial-review process for its articles: the first page of the
+    reincarnation PDF labels it a theoretical article and names no review, and the Crossref check recorded for Inspira-X confirms
+    its DOI and title only, not its content.'
+  claim_ru: 'В хабе нет сообщения о рецензировании или редакционной проверке статей: первая страница PDF о реинкарнации называет
+    её теоретической статьёй и о рецензии не говорит, а записанная для Inspira-X сверка с Crossref подтверждает только DOI
+    и название, а не содержание.'
+  members:
+  - finding: science-documents:f-reincpdf-self-label-theoretical
+    relation: same
+    note_en: 'Reincarnation PDF p.1: Theoretical Article, DOI 10.66082/asrp-2026-002, no review statement.'
+    note_ru: 'PDF о реинкарнации, с.1: Theoretical Article, DOI 10.66082/asrp-2026-002, о рецензии ни слова.'
+  - finding: science-documents:f-inx-crossref-verified
+    relation: qualifies
+    note_en: 'Inspira-X: Crossref check of DOI and title, not content.'
+    note_ru: 'Inspira-X: сверка DOI и названия по Crossref, не содержания.'
+  notes_en: 'kind: gap · documents: 2 · reworded 2026-12-22, when the hub''s own catalog pages were rewritten and the findings
+    that quoted them were removed · record_status: stated · evidence_level: E1'
+  notes_ru: 'вид: gap · документов: 2 · переформулировано 2026-12-22: страницы каталога хаба переписаны, выводы, которые их
+    цитировали, удалены · record_status: stated · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-22'
+  origin: agent:2026-12-22:run-science-documents-hub-public
+- id: c-publication-labels-disagree
+  claim_en: 'Two of the three articles carry publication labels that disagree with the hub''s own metadata: Inspira-X prints
+    ''Sept. 13, 2025'' in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says ''Issue
+    No. 2'' while the live site shows ''Issue 1, Article 2'', and its metadata records this as unresolved instead of choosing.'
+  claim_ru: 'У двух из трёх статей выходные данные расходятся с метаданными самого хаба: Inspira-X печатает в шапке ''Sept.
+    13, 2025'', а метаданные дают 2026-04-11 при DOI 2026 года; PDF о реинкарнации говорит ''Issue No. 2'', а живой сайт —
+    ''Issue 1, Article 2'', и метаданные записывают это как нерешённое, не выбирая.'
+  members:
+  - finding: science-documents:f-inx-publication-header-date
+    relation: same
+    note_en: Inspira-X header date vs metadata date.
+    note_ru: Дата в шапке Inspira-X против даты метаданных.
+  - finding: science-documents:f-inxpdf-header-three-dates
+    relation: same
+    note_en: 'Inspira-X PDFs: header 2025, metadata 2026-04-11, file dates 2026-04-15.'
+    note_ru: 'PDF Inspira-X: шапка 2025, метаданные 2026-04-11, даты файлов 2026-04-15.'
+  - finding: science-documents:f-reinc-issue-discrepancy
+    relation: same
+    note_en: 'Reincarnation: Issue No. 2 vs Issue 1, Article 2; recorded as unresolved.'
+    note_ru: 'Реинкарнация: Issue No. 2 против Issue 1, Article 2; записано как нерешённое.'
+  - finding: science-documents:f-reincpdf-issue-number-mismatch
+    relation: same
+    note_en: Same mismatch from the PDF reading.
+    note_ru: То же расхождение по чтению PDF.
+  notes_en: 'kind: contradiction · documents: 2 · basis: own text and metadata (own-text, proven) · counter: the chrono report
+    also has a cover-date versus catalog-date gap, but that record (f-chb-publication-date-mismatch) failed verification and
+    is left out · record_status: stated (self-check, pass) · evidence_level:
+    E1'
+  notes_ru: 'вид: contradiction · документов: 2 · основание: собственный текст и метаданные (own-text, proven) · против: у
+    хроно-отчёта тоже есть разрыв между датой обложки и датой каталога, но эта запись (f-chb-publication-date-mismatch) не
+    прошла проверку и не включена · record_status: stated (самопроверка,
+    pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: All four members state the mismatch as claimed; the metadata flags the reincarnation issue number as unresolved
+      (quoted in f-reinc-issue-discrepancy). A first draft said the metadata comments on both mismatches; for Inspira-X it
+      only holds the other date, so the wording was narrowed to reincarnation before the check passed. Holds.
+    notes_ru: Все четыре члена фиксируют расхождение; метаданные помечают номер выпуска реинкарнации как нерешённый. Черновик
+      говорил о комментарии метаданных к обоим случаям; для Inspira-X его нет, формулировка сужена до реинкарнации. Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-articles-state-own-evidence-limits
+  claim_en: 'All three articles state limits on their own evidence in their own words: the chrono report calls its result
+    a preliminary signal, not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth
+    aspect speculative; Inspira-X calls itself a pilot observational study and words its mechanism as ''most likely''. Two
+    conclusions then speak more strongly than these caveats.'
+  claim_ru: 'Все три статьи своими словами называют пределы своих данных: хроно-отчёт называет результат предварительным сигналом,
+    а не доказательством; статья о реинкарнации говорит, что однозначного эмпирического доказательства нет, и помечает пятый
+    аспект как спекулятивный; Inspira-X называет себя пилотным наблюдательным исследованием и формулирует механизм как ''скорее
+    всего''. Выводы двух статей затем говорят сильнее этих оговорок.'
+  members:
+  - finding: science-documents:f-chrono-cross-signal-not-proof
+    relation: same
+    note_en: 'Chrono: preliminary signal, not proof; four needs listed.'
+    note_ru: 'Хроно: предварительный сигнал, не доказательство; названы четыре условия.'
+  - finding: science-documents:f-chrono-cross-ch19-partly-consistent
+    relation: same
+    note_en: 'Chrono: cross-system direction only partly consistent.'
+    note_ru: 'Хроно: межсистемная направленность согласована лишь частично.'
+  - finding: science-documents:f-reincpdf-no-empirical-proof
+    relation: same
+    note_en: 'Reincarnation: no unambiguous empirical proof.'
+    note_ru: 'Реинкарнация: однозначного эмпирического доказательства нет.'
+  - finding: science-documents:f-reinc-asp5-disclaimer
+    relation: same
+    note_en: 'Reincarnation: Aspect 5 is not an empirically confirmed theory.'
+    note_ru: 'Реинкарнация: аспект 5 — не подтверждённая теория.'
+  - finding: science-documents:f-inx-pilot-observational-design
+    relation: same
+    note_en: 'Inspira-X: pilot observational, outside clinical settings.'
+    note_ru: 'Inspira-X: пилотное наблюдательное, вне клиники.'
+  - finding: science-documents:f-inx-abstract-mechanism-hypothesis
+    relation: same
+    note_en: 'Inspira-X: mechanism ''most likely''.'
+    note_ru: 'Inspira-X: механизм ''скорее всего''.'
+  - finding: science-documents:f-inx-conclusion-best-of-all
+    relation: undermines
+    note_en: 'Inspira-X conclusion: best of all systems compared, unattainable without biofeedback.'
+    note_ru: 'Вывод Inspira-X: лучшая из всех сравнённых систем, недостижимо без биообратной связи.'
+  - finding: science-documents:f-chrono-conclusion-consistent-vs-partly
+    relation: undermines
+    note_en: 'Chrono conclusion: ''consistent across three systems'' vs ''only partly consistent''.'
+    note_ru: 'Вывод хроно: ''согласовано в трёх системах'' против ''лишь частично''.'
+  - finding: science-documents:f-reinc-verified-vs-no-proof
+    relation: undermines
+    note_en: 'Reincarnation abstract: ''scientifically verified reincarnation'' beside ''no proof''.'
+    note_ru: 'Аннотация о реинкарнации: ''научно верифицированная реинкарнация'' рядом с ''доказательства нет''.'
+  notes_en: 'kind: presentation · documents: 3 · basis: own text (own-text and own-data, proven) · counter: the three undermining
+    members: conclusions or abstract phrases stronger than the caveats
+    · record_status: stated (self-check, pass) · evidence_level: E1'
+  notes_ru: 'вид: presentation · документов: 3 · основание: собственный текст (own-text и own-data, proven) · против: три
+    подрывающих члена: выводы или фразы аннотации сильнее оговорок
+    · record_status: stated (самопроверка, pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Each 'same' member states the caveat attributed to it; the three counter-members state the stronger wording. 'Two
+      conclusions' = Inspira-X and chrono; the reincarnation counter is in the abstract, which the claim does not call a conclusion.
+      Holds.
+    notes_ru: Каждый член 'same' содержит приписанную оговорку; три противоположных члена — более сильные формулировки. 'Два
+      вывода' = Inspira-X и хроно; противоречие реинкарнации — в аннотации. Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-statistical-reporting-uneven
+  claim_en: 'The two experimental articles report statistics very differently: the chrono report gives its p-value and says
+    it does not survive multiplicity correction, treats the cycle (not the field) as the unit and warns of frame-level leakage,
+    while Inspira-X claims statistical significance with no named test, p-value or interval. The reincarnation article fixes
+    a falsification rule (p < 0.05, two-sided, three windows) for a prediction it has not tested.'
+  claim_ru: 'Две экспериментальные статьи подают статистику очень по-разному: хроно-отчёт даёт p-значение и говорит, что оно
+    не выдерживает поправки на множественность, считает единицей цикл, а не поле, и предупреждает об утечке на уровне кадров;
+    Inspira-X заявляет статистическую значимость без названного теста, p-значений и интервалов. Статья о реинкарнации задаёт
+    правило опровержения (p < 0,05, двусторонний, три окна) для ещё не проверенного предсказания.'
+  members:
+  - finding: science-documents:f-chrono-plasma-multiplicity
+    relation: same
+    note_en: 'Chrono: p = 0.027 uncorrected, would not survive Bonferroni.'
+    note_ru: 'Хроно: p = 0,027 без поправки, Бонферрони не выдержит.'
+  - finding: science-documents:f-chrono-yeast-unit-of-replication
+    relation: same
+    note_en: 'Chrono: cycle is the unit; per-field p descriptive (retells Hurlbert).'
+    note_ru: 'Хроно: единица — цикл; p по полям описательны (пересказ Hurlbert).'
+  - finding: science-documents:f-chrono-plant-leakage-pseudoreplication
+    relation: same
+    note_en: 'Chrono: frame-level validation may be inflated.'
+    note_ru: 'Хроно: проверка на уровне кадров может быть завышена.'
+  - finding: science-documents:f-inx-no-test-shown
+    relation: undermines
+    note_en: 'Inspira-X: significance claimed, no test shown.'
+    note_ru: 'Inspira-X: значимость заявлена, тест не показан.'
+  - finding: science-documents:f-inx-conclusion-significant-impact
+    relation: undermines
+    note_en: 'Inspira-X: ''statistically significant positive impact was demonstrated''.'
+    note_ru: 'Inspira-X: ''показано статистически значимое положительное воздействие''.'
+  - finding: science-documents:f-reinc21-p1-falsification
+    relation: qualifies
+    note_en: 'Reincarnation: P1 falsification rule stated in advance.'
+    note_ru: 'Реинкарнация: правило опровержения P1 задано заранее.'
+  - finding: science-documents:f-reinc21-p2-p4-not-developed
+    relation: qualifies
+    note_en: P1 is a preliminary example; no data.
+    note_ru: P1 — предварительный пример; данных нет.
+  - finding: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    relation: supports
+    note_en: 'Research hub: nominal p-values in ASRP pilots are uncorrected or descriptive.'
+    note_ru: 'Исследовательский хаб: номинальные p в пилотах ASRP без поправки или описательны.'
+  notes_en: 'kind: tension · documents: 3 · basis: own text and own data (proven); one study-text member (stated) · counter:
+    none; the contrast is the claim · research: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive · record_status: stated (self-check, pass) · evidence_level: E1'
+  notes_ru: 'вид: tension · документов: 3 · основание: собственный текст и данные (proven); один член study-text (stated)
+    · против: нет; контраст и есть утверждение · исследования: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive · record_status: stated (самопроверка, pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Members state each part. The chrono part shows candour in the report itself; the Inspira-X part rests on a whole-text
+      absence recorded in f-inx-no-test-shown (verified). Holds.
+    notes_ru: Члены подтверждают каждую часть. Часть о хроно — откровенность самого отчёта; часть об Inspira-X — отсутствие
+      по всему тексту (f-inx-no-test-shown, проверено). Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-plasma-ch19-result-and-its-limits
+  claim_en: 'The chrono report carries the plasma line''s headline result (blinded Gemini picked CH19 in 11 of 19 sets, p
+    = 0.027; clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded
+    pass used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub
+    reads the same plasma data as not showing a field effect.'
+  claim_ru: 'Хроно-отчёт несёт главный результат линии плазмы (вслепую Gemini выбрал CH19 в 11 из 19 наборов, p = 0,027; частоты
+    сгустка 78 / 65 / 41 %) и рядом печатает то, что его ограничивает: p без поправки, в слепом проходе фиксированная схема
+    букв (B всегда CH19), а аннотация называет неслепые частоты слепыми. Исследовательский хаб читает те же данные плазмы
+    как не показывающие эффекта поля.'
+  members:
+  - finding: science-documents:f-chrono-plasma-gemini-blinded
+    relation: explains
+    note_en: 'Chrono retells the ASRP plasma report: 11/19, p = 0.027.'
+    note_ru: 'Хроно пересказывает отчёт ASRP по плазме: 11/19, p = 0,027.'
+  - finding: science-documents:f-chrono-plasma-multiplicity
+    relation: qualifies
+    note_en: Uncorrected; exploratory.
+    note_ru: Без поправки; поисковый результат.
+  - finding: science-documents:f-chrono-plasma-blind-letter-map
+    relation: qualifies
+    note_en: Fixed letter map in the blinded pass.
+    note_ru: Фиксированная схема букв в слепом проходе.
+  - finding: science-documents:f-chrono-abstract-unblinded-as-blinded
+    relation: undermines
+    note_en: Abstract calls the unblinded 78/65/41 blinded.
+    note_ru: Аннотация называет неслепые 78/65/41 слепыми.
+  - finding: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+    relation: undermines
+    note_en: 'Research hub: above-chance blinded LLM picks are not evidence while label position can carry the answer.'
+    note_ru: 'Исследовательский хаб: выбор LLM выше случайного не доказательство, пока позиция метки может подсказывать ответ.'
+  - finding: hyperbolic-blood-plasma:t-main
+    relation: undermines
+    note_en: 'The plasma study''s thesis: its own reports do not show an effect.'
+    note_ru: 'Тезис исследования плазмы: его собственные отчёты эффекта не показывают.'
+  notes_en: 'kind: chain · documents: 1 · basis: study-text retelling of ASRP plasma reports (stated) and the report''s own
+    caveats (proven) · counter: research-hub and hyperbolic-blood-plasma members · research: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues, hyperbolic-blood-plasma:t-main
+    (undermines) · record_status: stated (self-check, pass) · evidence_level: E1'
+  notes_ru: 'вид: chain · документов: 1 · основание: пересказ отчётов ASRP по плазме (stated) и собственные оговорки отчёта
+    (proven) · против: члены research-hub и hyperbolic-blood-plasma · исследования: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues, hyperbolic-blood-plasma:t-main (undermines)
+    · record_status: stated (самопроверка, pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Members carry each number and caveat as worded (11 of 19, p = 0.027; fixed map; abstract mislabel). The research-hub
+      reading is quoted from the catalog thesis. The retelling member enters as explains (K22). Holds.
+    notes_ru: Члены несут каждое число и оговорку (11 из 19, p = 0,027; схема букв; ошибка аннотации). Прочтение хаба взято
+      из тезиса каталога. Пересказ входит как explains (K22). Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-reincarnation-leans-on-asrp-field-programme
+  claim_en: The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as
+    observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this
+    does not confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive.
+    The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical
+    time, and calls its result a preliminary signal.
+  claim_ru: Статья о реинкарнации ссылается на экспериментальную программу ASRP (прорастание растений, скорость реакций в
+    плазме) как на наблюдение изменения темпа процессов — эмпирический коррелят её модели 'канала 13' с остановкой времени
+    — и говорит, что онтологию это не подтверждает; она же сообщает, что цитируемая работа ASRP [46] сама оценила свои результаты
+    по гиперболическому полю как неубедительные. Хроно-отчёт, который несёт эту программу, определяет хронорегуляцию как изменение
+    темпа процессов, а не физического времени, и называет результат предварительным сигналом.
+  members:
+  - finding: science-documents:f-reinc-asrp-experimental-correlates
+    relation: explains
+    note_en: Reincarnation cites ASRP experiments as correlates.
+    note_ru: Реинкарнация ссылается на опыты ASRP как на корреляты.
+  - finding: science-documents:f-reinc-asrp-rate-not-perception
+    relation: explains
+    note_en: Rate of processes, not time perception.
+    note_ru: Скорость процессов, а не восприятие времени.
+  - finding: science-documents:f-reinc-asrp-no-ontology-confirmation
+    relation: qualifies
+    note_en: Does not confirm the ontology.
+    note_ru: Онтологию не подтверждает.
+  - finding: science-documents:f-reincpdf-hyperbolic-hyp2
+    relation: qualifies
+    note_en: The cited work [46] rated its results inconclusive (R2 about 0.111).
+    note_ru: Цитируемая работа [46] сочла свои результаты неубедительными (R2 около 0,111).
+  - finding: science-documents:f-chrono-chrono-regulation-defined
+    relation: qualifies
+    note_en: 'Chrono: tempo of processes, not physical time.'
+    note_ru: 'Хроно: темп процессов, а не физическое время.'
+  - finding: science-documents:f-chrono-cross-signal-not-proof
+    relation: qualifies
+    note_en: 'Chrono: preliminary signal, not proof.'
+    note_ru: 'Хроно: предварительный сигнал, не доказательство.'
+  notes_en: 'kind: chain · documents: 2 · basis: study-text retellings of ASRP works (stated) and the chrono report''s own
+    definitions (proven) · counter: the reincarnation article itself bounds the link (no ontology confirmation; [46] inconclusive) · record_status: stated (self-check, pass) · evidence_level: E1'
+  notes_ru: 'вид: chain · документов: 2 · основание: пересказы работ ASRP (stated) и собственные определения хроно-отчёта
+    (proven) · против: статья о реинкарнации сама ограничивает связь (онтология не подтверждена; [46] неубедительна) · record_status: stated (самопроверка, pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Members carry each part. The reincarnation members cite a 2024 paper and the plasma preregistration, not the chrono
+      report itself; the claim says "the chrono report, which carries that programme", which is a hub reading, not a textual
+      link (no links_internal citation). Holds as a hub reading.
+    notes_ru: Члены несут каждую часть. Члены о реинкарнации ссылаются на работу 2024 года и предрегистрацию плазмы, а не
+      на сам хроно-отчёт; слова "хроно-отчёт, который несёт эту программу" — прочтение хаба, не текстовая ссылка. Держится
+      как прочтение хаба.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-reference-lists-wider-than-their-use
+  claim_en: 'The articles'' reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29
+    works and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing
+    papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP''s own education platform, and labels the non-academic
+    entries itself.'
+  claim_ru: 'Списки литературы шире того, что использует текст, и различаются откровенностью: Inspira-X перечисляет 29 работ
+    и цитирует 5 во введении, ни одной для своих данных; список статьи о реинкарнации (около 216 записей) смешивает статьи
+    с DOI или PMID и правовые акты с Википедией, YouTube, мемуарами и собственной образовательной платформой ASRP и сам помечает
+    неакадемические записи.'
+  members:
+  - finding: science-documents:f-inx-reference-list-vs-citations
+    relation: same
+    note_en: 'Inspira-X: 29 listed, 5 cited.'
+    note_ru: 'Inspira-X: 29 в списке, 5 цитируются.'
+  - finding: science-documents:f-reinc-refs-scope
+    relation: qualifies
+    note_en: 'Pages 29-34: entries [65]-[216], no running text.'
+    note_ru: 'Страницы 29-34: записи [65]-[216], без связного текста.'
+  - finding: science-documents:f-reinc-refs-legal-instruments
+    relation: qualifies
+    note_en: Statutes, treaties and judgments in the list.
+    note_ru: В списке законы, договоры и решения судов.
+  - finding: science-documents:f-reinc-refs-identifiers
+    relation: qualifies
+    note_en: 'Reincarnation: most journal entries print a DOI or PMID.'
+    note_ru: 'Реинкарнация: у большинства журнальных записей есть DOI или PMID.'
+  - finding: science-documents:f-reinc-refs-wikipedia-jung
+    relation: same
+    note_en: Wikipedia entry labelled not peer-reviewed.
+    note_ru: Статья Википедии помечена как нерецензируемая.
+  - finding: science-documents:f-reinc-refs-bardo-documentary
+    relation: same
+    note_en: YouTube documentary labelled non-academic.
+    note_ru: Документальный фильм YouTube помечен как неакадемический.
+  - finding: science-documents:f-reinc-refs-milligan
+    relation: same
+    note_en: Memoir labelled not peer-reviewed.
+    note_ru: Мемуары помечены как нерецензируемые.
+  - finding: science-documents:f-reinc-refs-arcanum12th-self
+    relation: same
+    note_en: ASRP's own education platform cited.
+    note_ru: Цитируется собственная образовательная платформа ASRP.
+  notes_en: 'kind: basis · documents: 2 · basis: own text of the lists (proven) and the lists'' own labels (stated) · counter:
+    most reincarnation journal entries are locatable by DOI or PMID ·
+    record_status: stated (self-check, pass) · evidence_level: E1'
+  notes_ru: 'вид: basis · документов: 2 · основание: собственный текст списков (proven) и их собственные пометки (stated)
+    · против: большинство журнальных записей реинкарнации находятся по DOI или PMID · record_status: stated (самопроверка, pass) · evidence_level: E1'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Every part is carried by a member ('about 216' from f-reinc-refs-scope, entries up to [216]; legal instruments
+      from f-reinc-refs-legal-instruments). Holds.
+    notes_ru: Каждую часть несёт член ('около 216' — f-reinc-refs-scope; правовые акты — f-reinc-refs-legal-instruments).
+      Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub
+- id: c-documented-and-speculative-layers-kept-apart
+  claim_en: 'Both longer articles separate data, interpretation and speculation in so many words: the chrono report separates
+    measurements, interpretation and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article
+    keeps documented, academic and hypothetical layers apart, treats physical sources in its ontology as analogies only and
+    derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of
+    ''scientifically verified reincarnation'', and section 8 makes ''architectural proposals'' after saying it proposes no
+    reforms.'
+  claim_ru: 'Обе длинные статьи прямо разделяют данные, интерпретацию и спекуляцию: хроно-отчёт разделяет измерения, интерпретацию
+    и гипотезы механизма и называет механизмы спекулятивными; статья о реинкарнации держит документированный, академический
+    и гипотетический слои раздельно, использует физические источники в онтологии лишь как аналогии и выводит предсказания
+    только из эмпирических аспектов. Разделение не герметично: аннотация всё же говорит о ''научно верифицированной реинкарнации'',
+    а раздел 8 делает ''архитектурные предложения'', сказав, что реформ не предлагает.'
+  members:
+  - finding: science-documents:f-chrono-cross-mechanism-speculative
+    relation: same
+    note_en: 'Chrono: measurements, interpretation, mechanism separated.'
+    note_ru: 'Хроно: измерения, интерпретация, механизм разделены.'
+  - finding: science-documents:f-reinc-asp4-three-levels
+    relation: same
+    note_en: 'Reincarnation: three-level separation in Aspect 4.'
+    note_ru: 'Реинкарнация: трёхуровневое разделение в аспекте 4.'
+  - finding: science-documents:f-reinc-asp5-sources-as-analogies
+    relation: same
+    note_en: Physical sources as analogies only.
+    note_ru: Физические источники — только аналогии.
+  - finding: science-documents:f-reinc21-s9-separate-status
+    relation: same
+    note_en: Predictions only from empirical aspects.
+    note_ru: Предсказания только из эмпирических аспектов.
+  - finding: science-documents:f-reincpdf-section42-peer-reviewed
+    relation: same
+    note_en: Section 4.2 vs speculative section 7.
+    note_ru: Раздел 4.2 против спекулятивного раздела 7.
+  - finding: science-documents:f-reinc-verified-vs-no-proof
+    relation: undermines
+    note_en: '''Scientifically verified'' beside ''no proof''.'
+    note_ru: '''Научно верифицированная'' рядом с ''доказательства нет''.'
+  - finding: science-documents:f-reinc21-proposals-vs-no-reform
+    relation: undermines
+    note_en: '''Architectural proposals'' after ''no reforms''.'
+    note_ru: '''Архитектурные предложения'' после ''реформ нет''.'
+  notes_en: 'kind: presentation · documents: 2 · basis: own text (proven) · counter: two internal inconsistencies of the reincarnation
+    article · research: none · record_status: stated (self-check, pass) · evidence_level: E0'
+  notes_ru: 'вид: presentation · документов: 2 · основание: собственный текст (proven) · против: два внутренних противоречия
+    статьи о реинкарнации · исследования: none · record_status: stated (самопроверка, pass) · evidence_level: E0'
+  same_as: null
+  verification:
+    semantic: pass
+    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
+      an independent verifier)
+    verified_at: '2026-12-13'
+    notes: Every part is carried by a member. Holds.
+    notes_ru: Каждая часть несётся членом. Держится.
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-hub

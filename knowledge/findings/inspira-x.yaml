@@ -1,0 +1,1935 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-inx-abstract-key-issue
+  claim_en: The abstract states that dysfunctional breathing patterns are a key problem leading to chronic health conditions
+    and hindering recovery from comorbid states.
+  claim_ru: Аннотация утверждает, что нарушенные паттерны дыхания — одна из ключевых проблем, ведущих к хроническим состояниям
+    и мешающих восстановлению при сопутствующих болезнях.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:9
+    quote: Dysfunctional breathing patterns represent one of the key issues leading to chronic health conditions and hindering
+      recovery from comorbid pathological states.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-abstract-little-known
+  claim_en: The abstract says relatively little is known about effective methods for correcting incorrect breathing patterns.
+  claim_ru: Аннотация говорит, что об эффективных методах коррекции неверных паттернов дыхания известно относительно мало.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:9
+    quote: Relatively little is known about effective methods for correcting incorrect breathing patterns.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-abstract-high-effectiveness
+  claim_en: The abstract states that the results indicate high effectiveness of the device's corrective impact.
+  claim_ru: Аннотация утверждает, что результаты указывают на высокую эффективность корректирующего воздействия устройства.
+  type: observation
+  polarity: positive
+  scope_en: Single-group pilot, N=77, 4 weeks; see f-inx-pilot-observational-design
+  scope_ru: Одногрупповой пилот, N=77, 4 недели; см. f-inx-pilot-observational-design
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:9
+    quote: The obtained results indicate high effectiveness of the device's corrective impact
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-abstract-mechanism-hypothesis
+  claim_en: The abstract says the effect is 'most likely' associated with the active biofeedback system and the recipient's
+    conscious engagement; this is a stated guess, not a tested mechanism.
+  claim_ru: Аннотация говорит, что эффект «скорее всего» связан с активной системой биологической обратной связи и сознательным
+    участием получателя; это заявленное предположение, а не проверенный механизм.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:9
+    quote: which is most likely associated with the active biofeedback system and the recipient's conscious engagement
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status open -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-oxygen-survival
+  claim_en: The introduction opens with the claim that a human survives weeks without food, days without water and only minutes
+    without oxygen, and that breathing is central though automatic.
+  claim_ru: Введение открывается утверждением, что человек живёт недели без пищи, дни без воды и лишь минуты без кислорода,
+    а дыхание центрально, хотя и автоматично.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:15
+    quote: A human can survive for weeks without food, days without water, but only a few minutes without oxygen.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-underestimated
+  claim_en: Citing reference [1], the article says the importance of functional breathing was long underestimated because
+    of limited knowledge and research on its role in health.
+  claim_ru: Со ссылкой на [1] статья говорит, что значение функционального дыхания долго недооценивалось из-за ограниченных
+    знаний и исследований его роли для здоровья.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: cliftonsmith-2011
+    locator: documents/inspira-x/content.en.md:15
+    quote: For a long time, the importance of functional breathing was underestimated due to limited knowledge and corresponding
+      research regarding the decisive role of breathing in human health [1].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-pratscher-bidirectional
+  claim_en: Citing Pratscher et al. [2], the article says the respiratory system is one of the most interconnected systems
+    and that breathing is bidirectionally linked with stress mechanisms and mental and emotional processes.
+  claim_ru: Со ссылкой на Pratscher и др. [2] статья говорит, что дыхательная система — одна из наиболее взаимосвязанных,
+    а дыхание двунаправленно связано с механизмами стресса и психоэмоциональными процессами.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: pratscher-2023
+    locator: documents/inspira-x/content.en.md:17
+    quote: According to Pratscher et al. [2], the respiratory system is one of the most interconnected systems in the body,
+      and breathing has a bidirectional relationship with stress mechanisms and complex mental and emotional processes.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-covid-rehab-growth
+  claim_en: Citing [3], the article says respiratory rehabilitation programs grew rapidly during and after the COVID-19 pandemic
+    as a way to recover from physical and psychological symptoms of respiratory dysfunction.
+  claim_ru: Со ссылкой на [3] статья говорит, что во время и после пандемии COVID-19 быстро выросло число программ респираторной
+    реабилитации для восстановления от физических и психологических симптомов дыхательных нарушений.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kader-2022
+    locator: documents/inspira-x/content.en.md:17
+    quote: there was a rapid growth in respiratory rehabilitation programs as a means of recovery from physical and psychological
+      symptoms caused by respiratory dysfunctions [3].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-contemplative-interest
+  claim_en: Citing [7], the article says scientific interest in the health effectiveness of contemplative practices has been
+    growing in recent years.
+  claim_ru: Со ссылкой на [7] статья говорит, что в последние годы растёт научный интерес к эффективности созерцательных практик
+    для здоровья.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gonzalez-martin-2023
+    locator: documents/inspira-x/content.en.md:19
+    quote: In recent years, there has been growing scientific interest in the effectiveness of contemplative practices for
+      human health [7].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-breath-control-in-mindfulness
+  claim_en: The article says awareness and voluntary control of breathing is an essential component of practically all mindfulness
+    training programs; no source is attached to this sentence.
+  claim_ru: Статья говорит, что осознавание и произвольный контроль дыхания — существенный компонент практически всех программ
+    обучения осознанности; к этому предложению источник не привязан.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:19
+    quote: An essential component of practically all mindfulness training programs is the awareness and voluntary control
+      of breathing operations.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-voluntary-regulation-practitioners
+  claim_en: Citing [8], the article says that, according to practitioners, voluntary regulation of breathing is achievable
+    and may lead to relaxation and psychological balance; the wording rests on practitioners' reports.
+  claim_ru: Со ссылкой на [8] статья говорит, что по мнению практиков произвольная регуляция дыхания достижима и может давать
+    расслабление и психологический баланс; формулировка опирается на сообщения практиков.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mitsea-2022-mindfulness
+    locator: documents/inspira-x/content.en.md:19
+    quote: According to practitioners, voluntary regulation of breathing is achievable and holds potential for attaining a
+      state of relaxation and psychological balance [8].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-intro-aim
+  claim_en: The stated aim is to shed light on the role of new technologies as auxiliary tools in respiratory interventions.
+  claim_ru: Заявленная цель — прояснить роль новых технологий как вспомогательных средств в дыхательных вмешательствах.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:21
+    quote: the present study aims to shed more light on the role of new technologies as auxiliary tools in respiratory interventions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-pilot-observational-design
+  claim_en: The study calls itself a pilot observational research with participants recruited outside clinical settings; it
+    describes no control group, randomisation or blinding.
+  claim_ru: Исследование называет себя пилотным наблюдательным; участники набирались вне клинических условий; контрольная
+    группа, рандомизация и ослепление не описаны.
+  type: method
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:27
+    quote: The present study was conducted as a pilot observational research aimed at evaluating the functional effects of
+      breathing training using the dual-channel biofeedback system Inspira-X. Recruitment of participants was carried out
+      outside of clinical settings.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-sample-77
+  claim_en: 'The total sample is N=77: 44 adults (18-64), 28 elderly (65-82) and a limited group of 5 children (10-14); the
+    three counts add up to 77.'
+  claim_ru: 'Общая выборка N=77: 44 взрослых (18-64), 28 пожилых (65-82) и ограниченная группа из 5 детей (10-14); сумма трёх
+    групп равна 77.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:27
+    quote: 'The total sample (N=77) included:'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:29
+    quote: 'Adults: n=44 (18–64 years old);'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:30
+    quote: 'Elderly: n=28 (65–82 years old);'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:31
+    quote: 'Children (limited group): n=5 (10–14 years old).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-chronic-conditions-48
+  claim_en: About 48% of participants had chronic or past respiratory conditions.
+  claim_ru: Около 48% участников имели хронические или перенесённые респираторные состояния.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:33
+    quote: The proportion of participants with chronic or past respiratory conditions was ≈ 48%.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-device-description
+  claim_en: The article describes Inspira-X as a dual-channel pneumograph using external elastic belts to record thoracic
+    and abdominal breathing at the same time, with real-time visualisation that it calls objective biofeedback; no specification
+    or signal data is cited.
+  claim_ru: Статья описывает Inspira-X как двухканальный пневмограф с внешними эластичными поясами для одновременной записи
+    грудного и брюшного дыхания с визуализацией в реальном времени, называя это объективной биологической обратной связью;
+    спецификация и данные сигнала не приведены.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-inspira-x-device
+    locator: documents/inspira-x/content.en.md:37
+    quote: The Inspira-X system is a dual-channel pneumograph designed for the simultaneous registration of thoracic (chest)
+      and abdominal breathing using external elastic belts.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-protocol
+  claim_en: 'The training lasted 4 weeks (6-7 sessions per week, 10-20 minutes) in three modes: static diaphragmatic breathing
+    under visual control, slow diaphragmatic pacing, and structured patterns 4-4-4-4 and 4-7-8.'
+  claim_ru: 'Тренировка длилась 4 недели (6-7 сессий в неделю по 10-20 минут) в трёх режимах: статическое диафрагмальное дыхание
+    под визуальным контролем, медленный диафрагмальный пейсинг, структурированные паттерны 4-4-4-4 и 4-7-8.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:41
+    quote: The study duration was 4 weeks (6–7 sessions per week, lasting 10–20 minutes).
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:44
+    quote: Slow diaphragmatic inhalation and exhalation (pacing);
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:45
+    quote: Structured patterns (4-4-4-4, 4-7-8).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-parameters-measured
+  claim_en: Before and after the period the article says it assessed SpO2, respiratory rate, heart rate, FEV1, FVC, dyspnea
+    severity (mMRC) and quality of life (QoL); the text does not name the QoL instrument, the measuring devices or who measured.
+  claim_ru: До и после периода, по статье, оценивались SpO2, частота дыхания, ЧСС, FEV1, FVC, выраженность одышки (mMRC) и
+    качество жизни (QoL); текст не называет опросник QoL, измерительные приборы и кто измерял.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:49
+    quote: 'Before the start and after the completion of the period, the following were assessed: SpO₂, Respiratory Rate (RR),
+      Heart Rate (HR), spirometric indicators (FEV1, FVC), dyspnea severity (mMRC), and Quality of Life (QoL).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-results-significant-improvement
+  claim_en: The Results section opens by stating a significant improvement across all indicators when using Inspira-X; the
+    word 'significant' is not tied to a named test in that section.
+  claim_ru: Раздел результатов открывается утверждением о существенном улучшении по всем показателям при использовании Inspira-X;
+    слово «значимое» не привязано к названному тесту.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:53
+    quote: Significant improvement in parameters was noted across all indicators when using Inspira-X.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-table1-values
+  claim_en: 'Table 1 (N=77, 4 weeks) gives pre and post means: SpO2 94.2 to 98.0 percent, respiratory rate 16.6 to 12.5 per
+    minute, heart rate 78.4 to 71.6 bpm, FEV1 81.1 to 86.8 percent, FVC 87.5 to 92.8 percent, FEV1/FVC 72.4 to 76.6 percent,
+    with standard deviations.'
+  claim_ru: 'Таблица 1 (N=77, 4 недели) даёт средние до и после: SpO2 94,2 → 98,0 %, ЧДД 16,6 → 12,5 в мин, ЧСС 78,4 → 71,6
+    уд/мин, FEV1 81,1 → 86,8 %, FVC 87,5 → 92,8 %, FEV1/FVC 72,4 → 76,6 %, со стандартными отклонениями.'
+  type: observation
+  polarity: positive
+  scope_en: N=77, single group, before/after
+  scope_ru: N=77, одна группа, до/после
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:63
+    quote: '| SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03 |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:64
+    quote: '| RR, breaths/min | 16.6 ± 3.2 | 12.5 ± 2.6 | -24.70 |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:66
+    quote: '| FEV1, % | 81.1 ± 14.7 | 86.8 ± 13.9 | +7.03 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-table1-percent-consistent
+  claim_en: 'The percent-change column of Table 1 matches the printed pre and post means (for example SpO2 +4.03 percent,
+    RR -24.70 percent, HR -8.67 percent): the table is arithmetically coherent.'
+  claim_ru: 'Столбец процентного изменения в таблице 1 согласуется с напечатанными средними до и после (например SpO2 +4,03
+    %, ЧДД -24,70 %, ЧСС -8,67 %): таблица арифметически согласована.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:63
+    quote: '| SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03 |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:65
+    quote: '| HR, bpm | 78.4 ± 9.8 | 71.6 ± 8.9 | -8.67 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). arithmetic re-done: (98.0-94.2)/94.2 = +4.03 %, (12.5-16.6)/16.6
+      = -24.70 %, (71.6-78.4)/78.4 = -8.67 %.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-interpretation-restructuring
+  claim_en: The article reads an RR decrease of over 25 percent and an SpO2 rise of over 2 points as a qualitative restructuring
+    of ventilation and less ineffective thoracic breathing; no chest/abdomen signal is shown to support the reading.
+  claim_ru: Статья трактует снижение ЧДД более чем на 25 % и рост SpO2 более чем на 2 п.п. как качественную перестройку вентиляции
+    и уменьшение неэффективного грудного дыхания; сигнала грудь/живот в подтверждение не показано.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:72
+    quote: indicate a qualitative restructuring of ventilation and a reduction in ineffective thoracic breathing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status open -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-rr-25-percent-vs-table
+  claim_en: The text says RR fell 'by more than 25%', but Table 1 prints -24.70 percent for the same parameter.
+  claim_ru: Текст говорит, что ЧДД снизилась «более чем на 25 %», тогда как таблица 1 для того же показателя даёт -24,70 %.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:64
+    quote: '| RR, breaths/min | 16.6 ± 3.2 | 12.5 ± 2.6 | -24.70 |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:72
+    quote: A decrease in Respiratory Rate (RR) by more than 25%
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-table2-subset-n31
+  claim_en: Table 2 reports mMRC and QoL for n=31 only, although the Methods say these were assessed before and after for
+    the study; the text does not say how the 31 were chosen. mMRC median goes from 2 to 0-1, QoL from 58.7 to 74.9.
+  claim_ru: Таблица 2 приводит mMRC и QoL только для n=31, хотя Методы говорят об оценке до и после; как отобраны 31, текст
+    не сообщает. Медиана mMRC 2 → 0-1, QoL 58,7 → 74,9.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:78
+    quote: '**Table 2: Changes in clinical scales (n=31)**'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:82
+    quote: '| mMRC (median) | 2 | 0–1 | -1.3 | 14.6% |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:83
+    quote: '| QoL (0–100) | 58.7 | 74.9 | +16.2 | 19.11% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Semantic fail: claim exceeds its quotes: "the Methods say these were assessed before and after for the study"
+      stands at content.en.md:49, which is not quoted, and calling a subset table an internal inconsistency over-reads Methods
+      that do not say all 77 had the scales; the n=31, the values and the missing selection rule do stand.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-percent-columns-mismatch
+  claim_en: 'In Tables 2 and 3 the printed percent changes do not follow from the pre value: elderly RR 17.4 to 12.6 is -27.6
+    percent, printed 32.00; elderly QoL 55.1 to 73.4 is +33.2 percent, printed 28.48. Table 3 matches the change divided by
+    the pre/post midpoint. Table 2 QoL (58.7 to 74.9, printed 19.11) matches neither rule (27.6 or 24.3). The text names no
+    rule.'
+  claim_ru: 'В таблицах 2 и 3 напечатанные проценты не следуют из значения «до»: ЧДД у пожилых 17,4 → 12,6 это -27,6 %, напечатано
+    32,00; QoL у пожилых 55,1 → 73,4 это +33,2 %, напечатано 28,48. Таблица 3 совпадает с изменением, делённым на середину
+    между «до» и «после». QoL в таблице 2 (58,7 → 74,9, напечатано 19,11) не совпадает ни с одним правилом (27,6 или 24,3).
+    Правила текст не называет.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:83
+    quote: '| QoL (0–100) | 58.7 | 74.9 | +16.2 | 19.11% |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:98
+    quote: '| RR, breaths/min | 17.4 | 12.6 | -4.8 | 32.00% |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:101
+    quote: '| QoL | 55.1 | 73.4 | +18.3 | 28.48% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). arithmetic re-done: 16.2/58.7 = +27.6 %, -4.8/17.4 = -27.6
+      %, 18.3/55.1 = +33.2 %; printed 19.11 / 32.00 / 28.48.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-dyspnea-71-percent
+  claim_en: The article says 71 percent of patients with baseline dyspnea had a clinically significant reduction in symptoms;
+    it gives no definition of the threshold or the number of patients behind 71 percent.
+  claim_ru: Статья сообщает, что у 71 % пациентов с исходной одышкой зафиксировано клинически значимое снижение симптомов;
+    порог и число пациентов за 71 % не определены.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:87
+    quote: In 71% of patients with baseline dyspnea, a clinically significant reduction in symptoms was recorded.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-elderly-values
+  claim_en: Table 3 (elderly, n=28) gives SpO2 93.8 to 97.0, RR 17.4 to 12.6, HR 82.3 to 73.8, FEV1 74.2 to 82.1 and QoL 55.1
+    to 73.4.
+  claim_ru: 'Таблица 3 (пожилые, n=28): SpO2 93,8 → 97,0, ЧДД 17,4 → 12,6, ЧСС 82,3 → 73,8, FEV1 74,2 → 82,1, QoL 55,1 → 73,4.'
+  type: observation
+  polarity: positive
+  scope_en: n=28, ages 65-82
+  scope_ru: n=28, возраст 65-82
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:93
+    quote: '**Table 3: Changes in parameters in elderly patients (n=28)**'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:97
+    quote: '| SpO₂, % | 93.8 | 97.0 | +3.2 | 3.35% |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:100
+    quote: '| FEV1, % | 74.2 | 82.1 | +7.9 | 10.11% |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-elderly-unattainable
+  claim_en: The article says the maximum effect was in the elderly and is 'practically unattainable with other correction
+    methods'; no comparison data for the elderly are shown.
+  claim_ru: Статья говорит, что максимальный эффект достигнут у пожилых и «практически недостижим при других способах коррекции»;
+    данных сравнения для пожилых не приведено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:91
+    quote: the maximum effect was achieved, which is practically unattainable with other correction methods (Table 3).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-comparison-better
+  claim_en: Table 4 compares Inspira-X (diaphragmatic) against slow in-out breathing, Buteyko/VEDB, 4-4-4-4 and 4-7-8, and
+    the article says Inspira-X gave a qualitatively better result among analogs (SpO2 +3.0, RR -5.1, HR -8.9, QoL +19.4).
+  claim_ru: Таблица 4 сравнивает Inspira-X (диафрагмальный) с медленным вдохом-выдохом, Бутейко/ВЛГД, 4-4-4-4 и 4-7-8; статья
+    говорит, что Inspira-X дала качественно лучший результат среди аналогов (SpO2 +3,0, ЧДД -5,1, ЧСС -8,9, QoL +19,4).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:107
+    quote: The system utilizing Inspira-X showed a qualitatively better result among analogs (Table 4).
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:113
+    quote: '| Inspira-X (Diaphragm.) | +3.0 | –5.1 | –8.9 | +19.4 |'
+    relation: supports
+  - source: buteyko-vedb-method
+    locator: documents/inspira-x/content.en.md:115
+    quote: '| Buteyko / VEDB | +2.2 | –4.0 | –6.5 | +15.2 |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-table4-vs-table1
+  claim_en: The Inspira-X row of Table 4 (SpO2 +3.0, RR -5.1, HR -8.9) does not match the whole-sample changes implied by
+    Table 1 (SpO2 +3.8, RR -4.1, HR -6.8); the text does not say which participants Table 4 covers.
+  claim_ru: Строка Inspira-X в таблице 4 (SpO2 +3,0, ЧДД -5,1, ЧСС -8,9) не совпадает с изменениями по всей выборке из таблицы
+    1 (SpO2 +3,8, ЧДД -4,1, ЧСС -6,8); текст не говорит, кого охватывает таблица 4.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:113
+    quote: '| Inspira-X (Diaphragm.) | +3.0 | –5.1 | –8.9 | +19.4 |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:65
+    quote: '| HR, bpm | 78.4 ± 9.8 | 71.6 ± 8.9 | -8.67 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on). arithmetic
+      re-done: Table 1 differences +3.8 / -4.1 / -6.8 vs Table 4 +3.0 / -5.1 / -8.9.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-comparison-modes-undescribed
+  claim_en: The Methods list three training modes, yet Table 4 compares five including Buteyko/VEDB, which the Methods never
+    describe; the text does not say whether the comparison arms were separate participants or the same people in different
+    modes.
+  claim_ru: Методы перечисляют три режима тренировки, а таблица 4 сравнивает пять, включая Бутейко/ВЛГД, которых в Методах
+    нет; текст не говорит, были ли это разные участники или одни и те же в разных режимах.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:41
+    quote: 'The following modes were used:'
+    relation: supports
+  - source: buteyko-vedb-method
+    locator: documents/inspira-x/content.en.md:115
+    quote: '| Buteyko / VEDB | +2.2 | –4.0 | –6.5 | +15.2 |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-discussion-main-source-of-errors
+  claim_en: The Discussion says the size of the effects is explained by Inspira-X removing the main source of errors in respiratory
+    therapy, the subjective sensation 'I am breathing with my belly'; the claim is stated as an explanation, with no test
+    of it.
+  claim_ru: Обсуждение объясняет величину эффектов тем, что Inspira-X устраняет главный источник ошибок дыхательной терапии
+    — субъективное ощущение «я дышу животом»; это дано как объяснение, без проверки.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:123
+    quote: The magnitude of the effects is explained by the fact that Inspira-X eliminates the main source of errors in respiratory
+      therapy
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison in which the same diaphragmatic training without the dual-channel display gives
+    the same change as with it would show the display is not what explains the effect.
+  falsifiable_by_ru: Контролируемое сравнение, где та же диафрагмальная тренировка без двухканального дисплея даёт такое же
+    изменение, как с ним, показало бы, что эффект объясняется не дисплеем.
+  alternatives_en:
+  - Regression to the mean, practice and expectation effects in a single-group before/after design.
+  - Daily breathing practice itself, with or without feedback, explains the change.
+  alternatives_ru:
+  - Регрессия к среднему, эффекты практики и ожидания в одногрупповом дизайне «до/после».
+  - Изменение объясняет сама ежедневная дыхательная практика, с обратной связью или без неё.
+  assumptions_en:
+  - The reported changes are real effects of the training rather than measurement or selection artefacts.
+  assumptions_ru:
+  - Сообщённые изменения — реальный эффект тренировки, а не артефакт измерения или отбора.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status open -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-discussion-autonomic-hypothesis
+  claim_en: The Discussion offers, as a possible explanation, a high interconnection of breathing movements with the autonomic
+    nervous system, with conscious influence 'likely' speeding up the corrective effect; worded as hypothesis and tied to
+    no cited source.
+  claim_ru: Обсуждение предлагает как возможное объяснение тесную связь дыхательных движений с автономной нервной системой,
+    где сознательное влияние «вероятно» ускоряет эффект; сформулировано как гипотеза без привязки к источнику.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: autonomic-breathing-link-implicit
+    locator: documents/inspira-x/content.en.md:125
+    quote: As possible explanations for the effect, one can hypothesize a high interconnection of breathing movements with
+      the autonomic nervous system.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: record_status open -> stated (study-text).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-conclusion-significant-impact
+  claim_en: The Conclusion says a statistically significant positive impact on objectively evaluated breathing parameters
+    was demonstrated, using 'statistically reliable methods'.
+  claim_ru: Заключение говорит, что показано статистически значимое положительное воздействие на объективно оцениваемые параметры
+    дыхания «статистически достоверными методами».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:129
+    quote: The presence of a statistically significant positive impact on objectively evaluated breathing parameters was demonstrated.
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:129
+    quote: using statistically reliable methods
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-no-test-shown
+  claim_en: Although the Conclusion claims statistical significance, the Methods name no statistical test and the tables give
+    means and standard deviations only, with no p-values or intervals.
+  claim_ru: Хотя Заключение заявляет статистическую значимость, Методы не называют статистического теста, а таблицы дают только
+    средние и стандартные отклонения, без p-значений и интервалов.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:61
+    quote: '| Parameter | Pre (M±SD) | Post (M±SD) | Change % |'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:129
+    quote: The presence of a statistically significant positive impact on objectively evaluated breathing parameters was demonstrated.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on). whole
+      text read: no test, p-value or interval anywhere in content.en.md; RU line 129 says the same.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-conclusion-best-of-all
+  claim_en: The Conclusion says Inspira-X gave the most positive result of all breathing-pattern correction systems it was
+    compared with, and that for some cohorts (especially the elderly) improvement reached values 'unattainable' without integrative
+    biofeedback.
+  claim_ru: Заключение говорит, что Inspira-X дала наиболее выраженный результат среди всех сравнивавшихся систем коррекции
+    дыхания, а у некоторых групп (особенно пожилых) улучшение достигло значений, «недостижимых» без интегративной обратной
+    связи.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-data
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:129
+    quote: The application of the Inspira-X system shows the most expressively positive result out of all breathing pattern
+      correction systems with which comparisons were made.
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:129
+    quote: unattainable when using systems without integrative biofeedback
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). Promoted to core (named in the document rests_on).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-clinical-label-vs-recruitment
+  claim_en: The title and header call this a 'Clinical Validation' and 'Clinical Study', while the Methods say recruitment
+    was outside clinical settings and the design a pilot observational study.
+  claim_ru: Заголовок и шапка называют работу «клинической апробацией» и «Clinical Study», тогда как Методы говорят, что набор
+    шёл вне клинических условий, а дизайн — пилотное наблюдательное исследование.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:1
+    quote: '# Clinical Validation of the Inspira-X System'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:5
+    quote: Clinical Study | Issue No. 1
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:27
+    quote: Recruitment of participants was carried out outside of clinical settings.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-reference-list-vs-citations
+  claim_en: The References list 29 works but the text cites only [1], [2], [3], [7] and [8]; the results sections cite no
+    source, so most of the list is background that the article's data do not rest on.
+  claim_ru: Список литературы содержит 29 работ, но в тексте цитируются только [1], [2], [3], [7] и [8]; результаты не опираются
+    на источники, поэтому большая часть списка — фон, на который данные статьи не опираются.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:133
+    quote: 1. CliftonSmith, T.; Rowley, J. Breathing Pattern Disorders and Physiotherapy
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:161
+    quote: 29. Cortez-Vázquez, G., et al. Virtual Reality Breathing Interventions for Mental Health.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). whole text read: bracket citations only at content.en.md:15,
+      17, 19 ([1], [2], [3], [7], [8]).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-publication-header-date
+  claim_en: The article's own header gives 'Sept. 13, 2025' and the DOI 10.66082/asrp-2026-001 (a 2026 identifier), while
+    the repository metadata gives publication_date 2026-04-11; the two dates are not reconciled.
+  claim_ru: Шапка самой статьи указывает «Sept. 13, 2025» и DOI 10.66082/asrp-2026-001 (идентификатор 2026 года), а метаданные
+    репозитория дают publication_date 2026-04-11; даты не согласованы.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.en.md:5
+    quote: 'Clinical Study | Issue No. 1 | Sept. 13, 2025 | DOI: [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)'
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/metadata.yaml:7
+    quote: 'publication_date: ''2026-04-11'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-crossref-verified
+  claim_en: The metadata records that the DOI was verified through the Crossref API on 2026-07-19 and the title matches exactly;
+    this checks the identifier and the title, not the scientific content.
+  claim_ru: Метаданные фиксируют, что DOI сверен через API Crossref 2026-07-19 и название совпадает точно; это проверка идентификатора
+    и названия, а не научного содержания.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/metadata.yaml:10
+    quote: 'crossref_verified: true    # verified 2026-07-19 via api.crossref.org/works/10.66082/asrp-2026-001 — title matches
+      exactly'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-inx-en-ru-acronym
+  claim_en: The RU text expands the device name (Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis
+    - eXtended Functionality) in section 2.2; the EN text names the device without this expansion. Otherwise EN and RU carry
+    the same tables and numbers.
+  claim_ru: Русский текст расшифровывает название устройства (Intelligent Neural Specialized Programmatic Instrument for Respiratory
+    Analysis — eXtended Functionality) в разделе 2.2; английский текст называет устройство без расшифровки. В остальном EN
+    и RU содержат те же таблицы и числа.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/inspira-x/content.ru.md:37
+    quote: Система Inspira-X (Intelligent Neural Specialized Programmatic Instrument for Respiratory Analysis — eXtended Functionality)
+    relation: supports
+  - source: self
+    locator: documents/inspira-x/content.en.md:37
+    quote: The Inspira-X system is a dual-channel pneumograph
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03-inspira-x
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'record_status stated -> proven: the quotes stand and say what the claim says ("proven" here means only "the document
+      says this"; the claim itself stays at its evidence level). numbers of Results and Tables (lines 55-120) compared token
+      by token between EN and RU: identical.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-13'
+  origin: agent:2026-12-09:run-science-documents-b03
