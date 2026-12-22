@@ -1,0 +1,231 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-chb-coi-patent-application
+  claim_en: The metadata records, citing the report's conflict-of-interest section, that the authors are tied to patent application
+    KZ 2025/1095.1 over the exposure device used; formal examination is passed, substantive examination in progress, and no
+    patent is granted.
+  claim_ru: Метаданные фиксируют, со ссылкой на раздел о конфликте интересов отчёта, что авторы связаны с патентной заявкой
+    KZ 2025/1095.1 на устройство воздействия; формальная экспертиза пройдена, предметная идёт, патент не выдан.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-kz-2025-1095-application
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:17
+    quote: no patent granted as of report preparation (per report §11, Conflict of Interest)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b03
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote at metadata.yaml:118 supports only the status (formal exam passed, substantive in progress, no patent granted).
+      That the authors are tied to the application and that it concerns the exposure device is not in the quoted line (it
+      stands at README.md:59 and metadata.yaml:116); claim says more than its quote. Stays open until evidence is split or
+      claim narrowed.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-chb-ethics-no-approval
+  claim_en: The metadata reproduces the report's statement that no ethics-committee approval, documented informed donor consent
+    or biosafety protocol for the human blood-plasma line (7 donors) is on record.
+  claim_ru: Метаданные воспроизводят заявление отчёта, что для плазменной линии с донорами-людьми (7 доноров) нет зафиксированного
+    одобрения этического комитета, документированного информированного согласия доноров и протокола биобезопасности.
+  type: review-statement
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:27
+    quote: no ethics-committee (IRB) approval,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Says only that the report states this (reproduced in metadata); the ethics situation itself is not verified.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-chb-prereg-framework
+  claim_en: The metadata lists a framework preregistration on OSF for the blood-plasma line, registered 2026-01-25, and a
+    separate OSF preregistration for the yeast study that was not publicly accessible (HTTP 401) when the report was prepared.
+  claim_ru: Метаданные перечисляют рамочную пререгистрацию на OSF для плазменной линии, зарегистрированную 2026-01-25, и отдельную
+    пререгистрацию исследования дрожжей на OSF, недоступную публично (HTTP 401) при подготовке отчёта.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: osf-chrono-framework-prereg
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:19
+    quote: 'registered: ''2026-01-25'''
+    relation: supports
+  - source: osf-yeast-prereg
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:24
+    quote: not publicly accessible at time of report preparation (HTTP 401)
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Study-text about OSF entries recorded in metadata; the OSF pages were not opened, so stays stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-chb-figure-groq-discrepancy
+  claim_en: 'The repository''s figure check found one figure/text discrepancy, not resolved: Figure 1''s right panel shows
+    a ''Groq (LLM blinded)'' detector at exactly 33.3 percent (chance level) that the running text of section 3.1 never mentions.'
+  claim_ru: 'Проверка рисунков в репозитории нашла одно расхождение рисунка и текста, не устранённое: правая панель рисунка
+    1 показывает детектор «Groq (LLM blinded)» ровно на 33,3 % (уровень случая), о котором текст раздела 3.1 не упоминает.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:13
+    quote: Figure 1's right panel shows a "Groq (LLM blinded)" detector
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b03
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-science-documents-b03
+- id: f-chb-publication-date-mismatch
+  claim_en: The report's cover date is month-level 'June 2026', the repository records publication on 2026-07-19, and the
+    date submitted to Crossref is 2026-07-18; the repository says it has not reconciled them.
+  claim_ru: Дата на обложке отчёта — «June 2026» (с точностью до месяца), репозиторий фиксирует публикацию 2026-07-19, а дата,
+    отправленная в Crossref, — 2026-07-18; репозиторий говорит, что не сводил их.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:6
+    quote: 'publication_date: ''2026-06'''
+    relation: supports
+  - source: self
+    locator: documents/chrono-regulatory-hyperbolic-field/metadata.yaml:7
+    quote: 'publish_date_submitted: ''2026-07-18'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b03
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim says the repository records publication on 2026-07-19, but the quoted line 17 labels 2026-07-19 as created_at
+      (date folder was added), not publication; publication on 2026-07-19 is stated elsewhere (README.md:54, metadata.yaml:4)
+      and not quoted. Quotes for June 2026 and 2026-07-18 are verbatim and the not-reconciled note is at line 94.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-science-documents-b03
