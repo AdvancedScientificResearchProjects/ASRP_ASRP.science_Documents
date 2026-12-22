@@ -1,0 +1,28 @@
+# Provenance record of one article. Titles, authors and caveats: ../../metadata.yaml (source of truth).
+slug: chrono-regulatory-hyperbolic-field
+doi: '10.66082/asrp-2026-003'
+self_published: true
+peer_review: not documented
+publication_date: '2026-06'   # month-level precision only ("June 2026") — no day given in the source PDF
+publish_date_submitted: '2026-07-18'   # date given in the Crossref deposit
+journal_name: 'ASRP.science'
+journal_issue: 3
+crossref_verified: true   # checked 2026-07-19 via api.crossref.org/works/10.66082/asrp-2026-003
+content_note: content.en.md and content.ru.md are the text of the two journal PDFs. The PDFs and figure 2 are not kept here; images/figures/ holds figures 1 and 3-7.
+figure_note: >
+  Figure 1's right panel shows a "Groq (LLM blinded)" detector
+  at the 33.3% chance level, which the text of section 3.1 does not mention.
+patent_disclosure:
+  application: 'KZ 2025/1095.1'
+  status: 'formal examination passed, substantive examination in progress; no patent granted as of report preparation (per report §11, Conflict of Interest)'
+preregistrations:
+  - registered: '2026-01-25'
+    url: 'https://osf.io/gwa9e'
+    doi: '10.17605/OSF.IO/GWA9E'
+    note: 'framework preregistration, not a protocol of this experiment (report reference [1])'
+  - url: 'https://osf.io/vxkum'
+    note: 'not publicly accessible at time of report preparation (HTTP 401), per report reference [2]'
+ethics_disclosure: >
+  Report section 10 states that, at the time of writing,
+  no ethics-committee (IRB) approval,
+  documented informed donor consent, or biosafety protocol for the blood-plasma line (7 human donors) is on record.
