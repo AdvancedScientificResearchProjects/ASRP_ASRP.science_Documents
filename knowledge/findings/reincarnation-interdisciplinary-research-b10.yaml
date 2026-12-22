@@ -1,0 +1,1015 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-reinc-refs-scope
+  claim_en: Pages 29-34 of the Russian PDF hold only the numbered reference list, entries [65] to [216]; they carry no running
+    text, so what the article claims is not on these pages and this batch records only how the list describes its sources.
+  claim_ru: Страницы 29-34 русского PDF содержат только нумерованный список литературы, записи [65]-[216]; связного текста
+    на них нет, поэтому утверждения статьи на этих страницах не стоят, и этот пакет фиксирует лишь то, как список описывает
+    свои источники.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:4
+    quote: '[65] Lovelock J. E. Hands up for the Gaia hypothesis //'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:783
+    quote: '[216] Navtej Singh Johar & Ors. v. Union of India, AIR 2018 SC'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A page between 29 and 34 of the PDF that carries running text of the article, or a gap in the numbering
+    between [65] and [216].
+  falsifiable_by_ru: Страница с 29 по 34 с связным текстом статьи либо пропуск в нумерации между [65] и [216].
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The text extract is complete and the reference list is the only content of these pages.
+  assumptions_ru:
+  - Извлечённый текст полон, и список литературы — единственное содержимое этих страниц.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Checked: 152 entries, [65] to [216], no numbering gaps; no running text between them. [assemble] tier core → raw
+      at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article across its five batch records.
+      The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-legal-instruments
+  claim_en: The list cites primary legal material (statutes, constitutional articles, treaties and court judgments, for example
+    the New Zealand river-personhood acts and the Ecuadorian constitution) and not only literature; the entries give instrument
+    numbers and dates but name a web host rather than a full address.
+  claim_ru: Список ссылается на первичные правовые материалы (законы, статьи конституций, договоры, судебные решения, например
+    законы Новой Зеландии о правосубъектности реки и конституцию Эквадора), а не только на литературу; записи дают номера
+    и даты актов, но называют веб-хост, а не полный адрес.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:263
+    quote: '[109] Te Awa Tupua (Whanganui River Claims Settlement) Act'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:269
+    quote: '[111] Constituci´on de la Rep´ublica del Ecuador (2008)'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:280
+    quote: '[115] (a) Mohd. Salim v. State of Uttarakhand'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A list with no statute, constitution, treaty or court-judgment entries, or entries that do not name the
+    instruments quoted.
+  falsifiable_by_ru: Список без записей о законах, конституциях, договорах и судебных решениях либо записи, не называющие
+    приведённые акты.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The entries are read as printed; the instruments themselves were not opened.
+  assumptions_ru:
+  - Записи читаются как напечатаны; сами акты не открывались.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-identifiers
+  claim_en: Most journal entries on these pages print a DOI or PubMed ID, which lets each be located.
+  claim_ru: Большинство журнальных записей на этих страницах печатают DOI или PubMed ID, по которым их можно найти.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:120
+    quote: 'DOI: 10.1101/cshperspect.a021782'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:162
+    quote: 'DOI: 10.1371/journal.pone.0193001'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A count of journal-style entries in which fewer than half print a DOI, PMID or arXiv id.
+  falsifiable_by_ru: Подсчёт журнальных записей, в котором меньше половины печатают DOI, PMID или arXiv.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - Entries with 'Vol.' and '//' are taken as journal-style; the count is approximate.
+  assumptions_ru:
+  - Записи с «Vol.» и «//» считаются журнальными; подсчёт приблизителен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Rough count of journal-style entries: 49 of 54 print DOI, PMID or arXiv id; "most" holds. [assemble] tier core
+      → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article across its five batch records.
+      The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-missing-identifiers
+  claim_en: A few journal entries print no DOI or other identifier (for example [74], [92], [202]), and entry [202] points
+    on to a 2005 Biological Psychiatry paper that has no entry of its own.
+  claim_ru: У нескольких журнальных записей нет DOI или иного идентификатора (например [74], [92], [202]), а запись [202]
+    отсылает к статье Biological Psychiatry 2005 года, которой нет отдельной записи.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:703
+    quote: '[202] Reinders A. A. T. S. et al. One brain, two selves //'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:705
+    quote: но в Reinders et al., Biological Psychiatry 2005.
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:140
+    quote: '[92] Wittmann M., Neumaier L.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Checked: [74], [92], [202] print no DOI or PMID; "Biological Psychiatry" occurs once in the pages (line 705) with
+      no entry of its own.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-wikipedia-psychosocial
+  claim_en: The list says that its Wikipedia entry on the psychosocial hypothesis of UFOs was marked by Wikipedia editors
+    as an essay or original research (December 2023) at the time it was accessed.
+  claim_ru: Список сообщает, что статья Википедии о психосоциальной гипотезе НЛО на момент обращения была помечена редакторами
+    как эссе или оригинальное исследование (декабрь 2023).
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref79-wikipedia-psychosocial-ufo
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:58
+    quote: на момент обращения статья помечена
+    relation: supports
+  - source: ref79-wikipedia-psychosocial-ufo
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:59
+    quote: редакторами как essay/original research, декабрь 2023
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Entry [79] printing no editor-flag note, or a different month or flag.
+  falsifiable_by_ru: Запись [79] без пометки редакторов либо с другим месяцем или пометкой.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The list reports the Wikipedia flag correctly; Wikipedia itself was not opened.
+  assumptions_ru:
+  - Список верно передаёт пометку Википедии; сама Википедия не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-wikipedia-jung
+  claim_en: The list labels its Wikipedia article on Carl Jung an encyclopaedic source that is not a peer-reviewed work and
+    gives it only as an overview marker.
+  claim_ru: Список обозначает свою статью Википедии о Карле Юнге как энциклопедический источник, не рецензируемую работу,
+    и приводит её только как обзорный ориентир.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref87-wikipedia-jung
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:129
+    quote: не рецензируемая работа; приводится как обзорный ориентир
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Entry [87] printing no 'not peer-reviewed' label.
+  falsifiable_by_ru: Запись [87] без пометки «не рецензируемая работа».
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The label is the list's own wording and applies to the Wikipedia article.
+  assumptions_ru:
+  - Пометка — формулировка самого списка и относится к статье Википедии.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-bardo-documentary
+  claim_en: The list marks the YouTube documentary on the Bardo, the dead, aliens and UFOs as a non-academic media source,
+    given as a journalistic overview marker and not as peer-reviewed material.
+  claim_ru: Список помечает документальный фильм на YouTube о Бардо, мёртвых, пришельцах и НЛО как неакадемический медиа-источник,
+    приведённый как публицистический обзорный ориентир, а не как рецензируемый материал.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref102-versadoko-bardo
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:238
+    quote: Источник non-academic (медиа), приводится как обзор-
+    relation: supports
+  - source: ref102-versadoko-bardo
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:239
+    quote: ный публицистический ориентир, не как рецензируе-
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Entry [102] printing no non-academic label.
+  falsifiable_by_ru: Запись [102] без пометки non-academic.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The label is the list's own wording.
+  assumptions_ru:
+  - Пометка — формулировка самого списка.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-bordo-2026
+  claim_en: The list marks a second YouTube programme (2026 issue, on UAP reverse-engineering programmes and psi abilities
+    of operators) as a non-academic media source, given to record public discourse and not as peer-reviewed material.
+  claim_ru: Список помечает второй выпуск на YouTube (2026, о программах обратного инжиниринга НЛО и пси-способностях операторов)
+    как неакадемический медиа-источник, приведённый для фиксации публичного дискурса, а не как рецензируемый материал.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref196-bardo-youtube-2026
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:664
+    quote: Источник non-academic (медиа), приводится как фик-
+    relation: supports
+  - source: ref196-bardo-youtube-2026
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:665
+    quote: сация публичного дискурса, не как рецензируемый
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Entry [196] printing no non-academic label.
+  falsifiable_by_ru: Запись [196] без пометки non-academic.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The label is the list's own wording.
+  assumptions_ru:
+  - Пометка — формулировка самого списка.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-milligan
+  claim_en: The list describes The Minds of Billy Milligan as a documentary book about a patient with 24 identified alters
+    that is not peer-reviewed and is given as a phenomenological referent.
+  claim_ru: Список описывает книгу The Minds of Billy Milligan как документальную монографию о пациенте с 24 идентифицированными
+    альтерами, не рецензируемую и приведённую как феноменологический референт.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref210-keyes-1981
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:754
+    quote: Документальная монография о пациен-
+    relation: supports
+  - source: ref210-keyes-1981
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:755
+    quote: те c 24 идентифицированными альтерами; non-peer-
+    relation: supports
+  - source: ref210-keyes-1981
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:756
+    quote: reviewed, приводится как феноменологический рефе-
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: Entry [210] printing no non-peer-reviewed label or a different description of the book.
+  falsifiable_by_ru: Запись [210] без пометки о нерецензируемости либо с другим описанием книги.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The list's description is taken as printed; the book was not opened.
+  assumptions_ru:
+  - Описание списка принято как напечатано; книга не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-arcanum12th-self
+  claim_en: The list cites ASRP's own Arcanum12th educational platform as source material on the topic of the article, so
+    one cited source comes from the same organisation as the journal.
+  claim_ru: Список ссылается на собственную образовательную платформу ASRP Arcanum12th как на материалы по теме статьи, так
+    что один из источников исходит из той же организации, что и журнал.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum12th-platform
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:224
+    quote: материалы по теме
+    relation: supports
+  - source: arcanum12th-platform
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:225
+    quote: 'настоящей статьи: arcanum12th.education'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Entry [99] naming a publisher other than ASRP.
+  falsifiable_by_ru: Запись [99] с издателем, отличным от ASRP.
+  alternatives_en:
+  - The entry is a formal courtesy of the list and carries no meaning for how the article uses the work.
+  alternatives_ru:
+  - Запись — формальность списка и ничего не говорит о том, как статья использует работу.
+  assumptions_en:
+  - The ASRP named in the entry is the same organisation that publishes the journal.
+  assumptions_ru:
+  - ASRP в записи — та же организация, что издаёт журнал.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-duplicate-entries
+  claim_en: 'The list repeats two works under two numbers: the PNAS dying-brain gamma paper is [94] and again [182], and A
+    and B v. Norway is inside [156] and again [215].'
+  claim_ru: 'Список повторяет две работы под разными номерами: статья PNAS о гамма-активности умирающего мозга стоит как [94]
+    и снова как [182], а дело A and B v. Norway входит в [156] и снова стоит как [215].'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:164
+    quote: '[94] Xu G., Mihaylova T., Li D., Tian F., Farrehi P., Parent'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:592
+    quote: '[182] Xu G., Mihaylova T., Li D., Tian F., Farrehi P.M.'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:458
+    quote: A and B v. Norway, Nos. 24130/11 and
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:779
+    quote: '[215] A and B v. Norway [GC], no. 24130/11 and 29758/11'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Checked: [94] and [182] are the same PNAS 2023 paper; A and B v. Norway stands inside [156] and again as [215].'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-romand-year
+  claim_en: Entry [95] prints the year 2023 while its DOI carries 2022 (10.3389/fpsyg.2022.846159), so year and DOI do not
+    agree as printed.
+  claim_ru: Запись [95] печатает год 2023, тогда как её DOI содержит 2022 (10.3389/fpsyg.2022.846159), поэтому год и DOI в
+    напечатанном виде не согласуются.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: romand-ehret-2023-nde-modeling
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:181
+    quote: 2023. — Vol. 13
+    relation: supports
+  - source: romand-ehret-2023-nde-modeling
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:189
+    quote: 'DOI: 10.3389/fpsyg.2022.846159'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-truncated-entries
+  claim_en: Entries [119] and [120] are cut off as printed (the sentence about Balram Singh v. Kelo Devi stops mid-word, and
+    the General Comment title ends at 'Religi'), so the full citation cannot be read from the list.
+  claim_ru: Записи [119] и [120] обрезаны в напечатанном виде (фраза о деле Balram Singh v. Kelo Devi обрывается на полуслове,
+    а название Замечания общего порядка заканчивается на «Religi»), поэтому полную ссылку по списку прочитать нельзя.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:310
+    quote: '(a separate property case bearing the same n — URL: scribd.com.'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:317
+    quote: 'Conscience and Religi — URL: refworld.org.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-shanti-devi
+  claim_en: Entry [119] says the Shanti Devi case has no formal judicial citation, and describes it as a 1935-36 investigation
+    committee whose report was published in 1936 and commissioned under the authority of Mahatma Gandhi; the entry names scribd.com
+    as its location.
+  claim_ru: Запись [119] говорит, что у дела Шанти Деви нет формальной судебной ссылки, и описывает его как комитет по расследованию
+    1935-36 годов, чей отчёт опубликован в 1936 году и заказан под эгидой Махатмы Ганди; местом хранения названа scribd.com.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref119-shanti-devi-1936
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:306
+    quote: No formal judicial citation — Shanti Devi v. Lugdi Devi
+    relation: supports
+  - source: ref119-shanti-devi-1936
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:308
+    quote: commissioned under the authority of Mahatma Gandhi
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-uniform-act-host
+  claim_en: Entry [131] names the Uniform Law Commission's 2015 fiduciary-access act but prints the host lawcom.gov.uk, a
+    host that by its name is not the Uniform Law Commission's; the match was not checked.
+  claim_ru: Запись [131] называет закон о доступе к цифровым активам Uniform Law Commission 2015 года, но печатает хост lawcom.gov.uk,
+    который по названию не принадлежит Uniform Law Commission; соответствие не проверялось.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:360
+    quote: 'Uniform Law Commission (ULC) — URL: lawcom.gov.uk'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Entry prints lawcom.gov.uk as printed; the "not the ULC host" part rests on the verifier reading the host name,
+      not on the document, so the finding stays stated, not proven.
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-rat-transfer-entry
+  claim_en: The list cites a 2012 Bulletin of Experimental Biology and Medicine entry titled as an experimental study on contactless
+    transfer of acquired information from a dying subject to an emerging one in rats; it prints no authors, pages or DOI.
+  claim_ru: 'Список приводит запись Бюллетеня экспериментальной биологии и медицины 2012 года с названием «Бесконтактная передача
+    приобретённой информации от умирающего субъекта к зарождающемуся: экспериментальное исследование на крысах»; авторы, страницы
+    и DOI не напечатаны.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref101-bebm-2012-rats
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:232
+    quote: риментальное исследование на крысах // Бюллетень
+    relation: supports
+  - source: ref101-bebm-2012-rats
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:233
+    quote: 2012. — Т. 156, №6.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-ez-water-critical
+  claim_en: The list includes a critical review of exclusion-zone water findings ([173]) next to a primary exclusion-zone
+    paper ([174]), so the sources on these pages are not only supportive ones.
+  claim_ru: Список включает критический обзор данных о зоне исключения в воде ([173]) рядом с первичной работой о зоне исключения
+    ([174]), поэтому источники на этих страницах не только подтверждающие.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref173-elton-2020
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:519
+    quote: Exclusion Zone Phenomena in Water — A Critical Review
+    relation: supports
+  - source: ref174-hwang-2018
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:523
+    quote: Hwang S.G., Hong J.K., Sharma A., Pollack G.H.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'claim exceeds quote: the quotes show only a title containing "A Critical Review" and an author list; that the
+      list therefore "is not only supportive" is an inference, since these pages do not say how the article uses either entry
+      (the document record itself says so). Needs the body-text use of [173]/[174].'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-parapsychology-and-fads
+  claim_en: The list cites a review of experimental evidence for parapsychological phenomena ([187]) and a paper on the persistence
+    of fad interventions despite negative evidence, with facilitated communication as the case ([190]); these pages do not
+    say how the article uses either.
+  claim_ru: Список приводит обзор экспериментальных данных о парапсихологических явлениях ([187]) и статью об устойчивости
+    модных вмешательств вопреки отрицательным данным на примере фасилитируемой коммуникации ([190]); эти страницы не говорят,
+    как статья использует каждую.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ref187-cardena-2018
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:625
+    quote: 'Parapsychological Phenomena: A Review'
+    relation: supports
+  - source: ref190-lilienfeld-2014
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:638
+    quote: 'Persistence of Fad Interventions in the Face of Negative Scientific Evidence: Facilitated Communication for Autism'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-ufo-book-reviews
+  claim_en: Two of the UFO-related journal entries are labelled book reviews in the Journal of Scientific Exploration ([74],
+    [75]), not original studies.
+  claim_ru: Две журнальные записи об НЛО помечены как рецензии на книги в Journal of Scientific Exploration ([74], [75]),
+    а не оригинальные исследования.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:41
+    quote: in History [Book Review] // Journal of Scientific
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:45
+    quote: '[Book Review] // Journal of Scientific Exploration.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10
+- id: f-reinc-refs-access-dates
+  claim_en: Web and media entries carry access dates of 11 to 13 May 2026, days before the article's May 2026 date, which
+    the list uses to show when each was last seen.
+  claim_ru: Веб- и медиа-записи имеют даты обращения с 11 по 13 мая 2026 года, за несколько дней до даты статьи (май 2026);
+    список использует их, чтобы показать, когда источник был виден в последний раз.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:53
+    quote: '(дата обращения: 2026-05-11)'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:192
+    quote: '(дата обращения: 2026-05-12)'
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp29-34.txt:225
+    quote: 'ния: 2026-05-13).'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b10
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'claim exceeds quote: "days before the article''s May 2026 date" is not in the text (the article carries only "May
+      2026", no day), and "web and media entries carry" overstates, since several web entries (e.g. gutenberg.org, psylib.org.ua)
+      print no access date. Quotes verify; the claim should say only that some web entries print access dates of 2026-05-11
+      to 2026-05-13.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b10

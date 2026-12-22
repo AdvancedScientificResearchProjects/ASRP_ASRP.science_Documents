@@ -1,0 +1,1067 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-reinc-not-faith-but-construct
+  claim_en: The abstract frames reincarnation not as religious faith or superstition but as a complex cognitive, biophysical,
+    quantum- and post-quantum-informational, non-local-field and social-network construct.
+  claim_ru: Аннотация рассматривает реинкарнацию не как религиозную веру или суеверие, а как сложный когнитивный, биофизический,
+    квантово- и постквантово-информационный, нелокально-полевой и социально-сетевой конструкт.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:12
+    quote: approaches the phenomenon of reincarnation not as a matter of religious faith or superstition, but as a complex
+      cognitive, biophysical, quantum- and post-quantum-informational, non-local-field and social-network construct
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-may-point-undescribed
+  claim_en: The abstract says that in its ultimate formulation the construct may point to yet-undescribed classes of interaction
+    between consciousness, memory and distributed information-field media, including hypothetical hyperbolic and multidimensional
+    regimes that may not reduce to known scalar models.
+  claim_ru: Аннотация говорит, что в предельной постановке конструкт может указывать на ещё не описанные классы взаимодействий
+    между сознанием, памятью и распределёнными информационно-полевыми средами, включая гипотетические гиперболические и многомерные
+    режимы, возможно несводимые к известным скалярным моделям.
+  type: hypothesis
+  polarity: positive
+  scope_en: The wording is conditional ("may point", "hypothetical", "potentially"); no data or test is offered in the abstract.
+  scope_ru: Формулировки условны («может указывать», «гипотетические», «потенциально»); данных и проверки в аннотации нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:12
+    quote: may point to the existence of yet-undescribed classes of interactions between consciousness, memory and distributed
+      information-field media
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:12
+    quote: hypothetical regimes associated with multidimensional configuration spaces, geometrically induced field effects,
+      hyperbolic topologies of interaction
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-no-unambiguous-proof
+  claim_en: The abstract states that unambiguous empirical proof of reincarnation is absent, and argues that the very framing
+    of the question exposes fundamental gaps in understanding of consciousness, memory and the interaction of the material
+    with the non-material.
+  claim_ru: Аннотация признаёт, что однозначных эмпирических доказательств реинкарнации нет, и утверждает, что сама постановка
+    вопроса обнажает фундаментальные пробелы в понимании сознания, памяти и взаимодействия материального с нематериальным.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A plain admission that proof is missing; the same sentence also moves the value of the article from proof to the
+    question itself.
+  scope_ru: Прямое признание отсутствия доказательств; та же фраза переносит ценность статьи с доказательства на сам вопрос.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:12
+    quote: even in the absence of unambiguous empirical proof, the very framing of the reincarnation question exposes fundamental
+      gaps in our understanding of consciousness, memory, and the interaction of the material with the non-material
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-structure-five-plus-one
+  claim_en: The abstract says the article develops five self-contained but complementary aspects plus a separate normative-prognostic
+    section.
+  claim_ru: Аннотация говорит, что статья развёртывает пять самостоятельных, но взаимодополняющих аспектов и отдельный нормативно-прогностический
+    раздел.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: The article systematically develops five self-contained yet mutually complementary aspects of the phenomenon, together
+      with a separate normative-prognostic section.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect1-overflow-underfill
+  claim_en: The first aspect reads reincarnation narratives through the metaphors of "overflow" and "underfill" of universal
+    action and through spillover effects of archetypal experience.
+  claim_ru: Первый аспект читает нарративы о реинкарнации через метафоры «перелива» и «недолива» универсального действия и
+    spillover-эффекты архетипического опыта.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: The first aspect analyses reincarnational narratives through the metaphors of "overflow" and "underfill" of universal
+      action and through spillover effects of archetypal experience.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect2-models
+  claim_en: The second aspect places the discussion within quantum-biological, epigenetic and holographic models of the information
+    carrier; the abstract names no author or work for these models.
+  claim_ru: Второй аспект помещает обсуждение в горизонт квантово-биологических, эпигенетических и голографических моделей
+    информационного носителя; автор или работа для этих моделей в аннотации не названы.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: reinc-models-implicit
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: The second aspect situates the discussion within the horizon of quantum-biological, epigenetic and holographic
+      models of the information carrier
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-tukdam-corpus
+  claim_en: The abstract says the second aspect has an independent empirical subject, the post-mortem meditative phenomenon
+    tukdam, examined through a peer-reviewed corpus (Lott 2021; Tidwell 2024/2025; Medvedev et al. 2022).
+  claim_ru: Аннотация говорит, что у второго аспекта есть самостоятельный эмпирический сюжет, посмертный медитативный феномен
+    тукдам, рассмотренный по рецензируемому корпусу (Lott 2021; Tidwell 2024/2025; Medvedev et al. 2022).
+  type: review-statement
+  polarity: positive
+  scope_en: '"Peer-reviewed" is the article''s description of the sources; the sources were not opened and their review status
+    is not checked here.'
+  scope_ru: «Рецензируемый» — описание источников самой статьёй; источники не открывались, их рецензирование здесь не проверялось.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reinc-tukdam-lott-2021
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: its independent empirical subject is the post-mortem meditative phenomenon of tukdam, examined via the peer-reviewed
+      corpus (Lott 2021; Tidwell 2024/2025; Medvedev et al. 2022)
+    relation: supports
+  - source: reinc-tukdam-tidwell-2024
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: Tidwell 2024/2025
+    relation: supports
+  - source: reinc-tukdam-medvedev-2022
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: Medvedev et al. 2022
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-tukdam-hedges
+  claim_en: The abstract says the tukdam material is handled with disciplined preservation of the cited authors' hedges, that
+    is, the article claims to keep the sources' own caveats.
+  claim_ru: Аннотация говорит, что материал о тукдам изложен с дисциплинированным сохранением оговорок цитируемых авторов,
+    то есть статья заявляет, что сохраняет собственные оговорки источников.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: A statement of method in the abstract; whether the hedges are in fact kept can only be checked against the full
+    text and the sources.
+  scope_ru: Заявление о методе в аннотации; сохранены ли оговорки на деле, можно проверить только по полному тексту и источникам.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reinc-tukdam-lott-2021
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: with disciplined preservation of the authors' hedges
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect3-hub-network
+  claim_en: The third aspect develops a hub-network reinterpretation of reincarnation that separates the intra-brain hyper-network
+    architecture (IIT, Anokhin's cognitome) from an inter-brain distributed circuit named as the Banchenko-Technology cycle.
+  claim_ru: Третий аспект развивает хаб-сетевую реинтерпретацию реинкарнации, разделяя внутримозговую гиперсетевую архитектуру
+    (IIT, когнитом Анохина) и межмозговой распределённый контур, названный циклом Banchenko-Technology.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: reinc-iit
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: (IIT, K. V. Anokhin's cognitome)
+    relation: supports
+  - source: reinc-anokhin-cognitome
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: K. V. Anokhin's cognitome
+    relation: supports
+  - source: reinc-banchenko-technology-cycle
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: the inter-brain distributed circuit (the Banchenko-Technology cycle)
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'evidence_level lowered E1 to E0: type hypothesis makes no empirical claim (checker K21); the quote and claim pass.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-cycle-hypothesis-ru-en
+  claim_en: The Russian abstract calls the Banchenko-Technology inter-brain circuit a hypothesis ("гипотеза цикла Banchenko-Technology");
+    the English abstract names it a "cycle" without that label.
+  claim_ru: Русская аннотация называет межмозговой контур Banchenko-Technology гипотезой («гипотеза цикла Banchenko-Technology»);
+    английская называет его «cycle» без такого ярлыка.
+  type: observation
+  polarity: positive
+  scope_en: The two language versions differ in how firmly the circuit is presented.
+  scope_ru: Две языковые версии по-разному подают степень уверенности в контуре.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.ru.md:14
+    quote: межмозговой распределённый контур (гипотеза цикла Banchenko-Technology)
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: the inter-brain distributed circuit (the Banchenko-Technology cycle)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect4-uap-layers
+  claim_en: 'The fourth aspect draws on academic UAP literature (Vallée, Mack, Pasulka, Ring, Greyson) and on state-documented
+    biological-injury material (DIA DIRD #26, FOIA-released 2022), and the abstract says it keeps the documentary, theoretical-academic
+    and speculative layers explicitly separate.'
+  claim_ru: 'Четвёртый аспект опирается на академическую UAP-литературу (Vallée, Mack, Pasulka, Ring, Greyson) и на государственно-документированный
+    материал о биологических поражениях (DIA DIRD #26, FOIA-released 2022); аннотация говорит, что документальный, теоретико-академический
+    и спекулятивный слои разделены явно.'
+  type: review-statement
+  polarity: positive
+  scope_en: The layering is the article's own description; "state-documented" means a document released under FOIA, not that
+    its content is established.
+  scope_ru: Разделение на слои — описание самой статьи; «государственно-документированный» значит документ, выданный по FOIA,
+    а не что его содержание установлено.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reinc-uap-literature
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: The fourth, contact-anomalological aspect incorporates the academic UAP literature (Vallée, Mack, Pasulka, Ring,
+      Greyson)
+    relation: supports
+  - source: reinc-dia-dird-26
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: 'state-documented biological-injury material (DIA DIRD #26, FOIA-released 2022)'
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect4-separation-claim
+  claim_en: The abstract says the fourth aspect separates the documentary, theoretical-academic and speculative layers explicitly.
+  claim_ru: Аннотация говорит, что четвёртый аспект явно разделяет документальный, теоретико-академический и спекулятивный
+    слои.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: with an explicit separation of the documentary, theoretical-academic and speculative layers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-aspect5-speculative
+  claim_en: 'The authors openly label the fifth, multidimensional-ontological aspect as speculative: its metaphysical model
+    has no direct empirical verification and carries a mandatory disclaimer separating it from the peer-reviewed empirical
+    material.'
+  claim_ru: 'Авторы открыто называют пятый, многомерно-онтологический аспект спекулятивным: его метафизическая модель не имеет
+    прямой эмпирической верификации и снабжена обязательным дисклеймером, отделяющим её от рецензируемого эмпирического материала.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: A self-limiting statement; a point in the article's favour for candour.
+  scope_ru: Самоограничивающее заявление; в пользу откровенности статьи.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:14
+    quote: 'is openly and explicitly qualified by the authors as speculative: the metaphysical model set out within it has
+      no direct empirical verification and is accompanied by a mandatory disclaimer'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-sixth-section-ccae
+  claim_en: The abstract says a sixth, normative-prognostic section reconstructs the legal, social and political implications
+    of scientifically verified reincarnation through the working category CCAE (continuity of consciousness across embodiments).
+  claim_ru: Аннотация говорит, что шестой, нормативно-прогностический раздел реконструирует правовые, социальные и политические
+    импликации научно верифицированной реинкарнации через рабочую категорию CCAE (континуальность сознания через воплощения).
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: reconstructs the legal, social and political implications of scientifically verified reincarnation announced in
+      the article's title, through the working category of CCAE (continuity of consciousness across embodiments)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-legal-personhood-precedents
+  claim_en: 'The sixth section examines precedents of extended legal personhood: the Te Awa Tupua Act 2017, China Order No.
+    5 2007, and constitutional rights of nature in Ecuador and Colombia.'
+  claim_ru: 'Шестой раздел рассматривает прецеденты расширенной правосубъектности: Te Awa Tupua Act 2017, China Order No.
+    5 2007 и конституционные права природы в Эквадоре и Колумбии.'
+  type: review-statement
+  polarity: positive
+  scope_en: The instruments are named only by title; none is opened or checked here, and the abstract does not say how each
+    bears on reincarnation.
+  scope_ru: Акты названы только по названию; ни один не открывался и не проверялся; как каждый из них относится к реинкарнации,
+    аннотация не говорит.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reinc-te-awa-tupua
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: precedents of extended legal personhood (Te Awa Tupua Act 2017, China Order No. 5 2007, constitutional rights of
+      nature in Ecuador and Colombia)
+    relation: supports
+  - source: reinc-china-order-5
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: China Order No. 5 2007
+    relation: supports
+  - source: reinc-rights-of-nature
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: constitutional rights of nature in Ecuador and Colombia
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-neurorights-stream
+  claim_en: The sixth section also covers a parallel regulatory stream of neuro-rights and digital inheritance (Chile Ley
+    21.383, EU AI Act 2024/1689).
+  claim_ru: Шестой раздел также охватывает параллельный регуляторный поток о нейроправах и цифровом наследовании (Chile Ley
+    21.383, EU AI Act 2024/1689).
+  type: review-statement
+  polarity: positive
+  scope_en: Named by statute label only; not opened here.
+  scope_ru: Названы только по ярлыку закона; здесь не открывались.
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: reinc-chile-ley-21383
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: the parallel regulatory stream of neuro-rights and digital inheritance (Chile Ley 21.383, EU AI Act 2024/1689)
+    relation: supports
+  - source: reinc-eu-ai-act
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: EU AI Act 2024/1689
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-common-law-proposals
+  claim_en: The sixth section offers comparative common-law material on inheritance, ne bis in idem and gender identity across
+    embodiments, and architectural proposals for a CCAE regime.
+  claim_ru: Шестой раздел даёт сравнительный материал общего права о наследовании, ne bis in idem и гендерной идентичности
+    при смене воплощений, а также архитектурные предложения для режима CCAE.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: reinc-common-law-implicit
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: comparative common-law on inheritance, ne bis in idem and gender identity across embodiments, as well as architectural
+      proposals for a CCAE regime
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-legal-futurology-reservation
+  claim_en: The abstract states an explicit reservation that the sixth section has the epistemic status of legal futurology
+    and is separate from the law as currently in force.
+  claim_ru: Аннотация явно оговаривает, что шестой раздел имеет эпистемический статус правовой футурологии и отделён от действующего
+    права.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: A self-limiting statement; it also reads as the answer to the tension recorded in f-reinc-verified-vs-no-proof.
+  scope_ru: Самоограничивающее заявление; оно же читается как ответ на напряжение, записанное в f-reinc-verified-vs-no-proof.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: with an explicit reservation of the epistemic status of legal futurology that separates this section from the law
+      as currently in force
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-verified-vs-no-proof
+  claim_en: The abstract says there is no unambiguous empirical proof of reincarnation, and also speaks of the implications
+    of "scientifically verified reincarnation announced in the article's title"; the abstract does not say that the second
+    phrase is a conditional scenario.
+  claim_ru: Аннотация говорит, что однозначных эмпирических доказательств реинкарнации нет, и в то же время говорит об импликациях
+    «научно верифицированной реинкарнации, заявленной в названии статьи»; что вторая фраза — условный сценарий, аннотация
+    не уточняет.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: A fair reading is that the sixth section works with a conditional scenario and the reservation about legal futurology
+    (f-reinc-legal-futurology-reservation) says so; the abstract itself does not word it as "if".
+  scope_ru: 'Справедливое прочтение: шестой раздел работает с условным сценарием, и оговорка о правовой футурологии (f-reinc-legal-futurology-reservation)
+    это говорит; сама аннотация не формулирует это как «если».'
+  tier: core
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:12
+    quote: even in the absence of unambiguous empirical proof
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:16
+    quote: implications of scientifically verified reincarnation announced in the article's title
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-title-verification
+  claim_en: The article's title announces a path "From Theoretical and Philosophical Concepts to Scientific Analysis, Research,
+    and Verification" and calls the work a scientific paradigm in the "Mirror" of reincarnation.
+  claim_ru: Название статьи заявляет путь «от теорий и философских концепций к научному анализу, исследованию и верификации»
+    и называет работу научной парадигмой в «Зеркале» реинкарнации.
+  type: observation
+  polarity: positive
+  scope_en: What the title announces; the abstract does not show a completed verification.
+  scope_ru: Что объявляет название; завершённой верификации аннотация не показывает.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:1
+    quote: From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-balanced-dialogue
+  claim_en: The abstract closes by inviting a balanced scientific dialogue in which reincarnation is neither dogma nor a target
+    of criticism but an instrument for seeing the limits and possibilities of current knowledge about the human "I".
+  claim_ru: Аннотация завершается приглашением к сбалансированному научному диалогу, в котором реинкарнация не догма и не
+    мишень для критики, а инструмент, позволяющий увидеть пределы и возможности современного знания о человеческом «Я».
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:18
+    quote: The article invites a balanced scientific dialogue in which reincarnation appears not as a dogma or as a target
+      of criticism
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-issue-discrepancy
+  claim_en: The article's own header says "Issue No. 2" while the live site shows "Issue 1, Article 2"; the metadata records
+    this as unresolved and does not pick one.
+  claim_ru: Шапка самой статьи указывает «Issue No. 2», живой сайт показывает «Issue 1 · Article 2»; метаданные фиксируют
+    это как нерешённое и не выбирают один вариант.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Honest flagging; the open point is what "Issue" means for the journal.
+  scope_ru: Честная пометка; открыт вопрос, что в журнале означает «Issue».
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/content.en.md:5
+    quote: Theoretical Article | Issue No. 2 | May 2026
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/metadata.yaml:7
+    quote: CONFLICTS with PDF's own header
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/metadata.yaml:11
+    quote: Not reconciled pending clarification from the journal's editorial team.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06
+- id: f-reinc-crossref-verified
+  claim_en: The metadata records that the DOI was verified through the Crossref API on 2026-07-19 and the title matches exactly;
+    this checks the identifier and the title, not the quality or review of the article.
+  claim_ru: Метаданные фиксируют, что DOI сверен через API Crossref 2026-07-19 и название совпадает точно; это проверка идентификатора
+    и названия, а не качества или рецензирования статьи.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/metadata.yaml:12
+    quote: verified 2026-07-19 via api.crossref.org/works/10.66082/asrp-2026-002 — title matches exactly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b06
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b06

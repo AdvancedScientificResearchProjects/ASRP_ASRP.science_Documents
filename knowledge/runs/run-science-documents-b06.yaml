@@ -1,0 +1,17 @@
+standard: asrp-knowledge/1.2
+run_id: run-science-documents-b06
+date: '2026-12-13'
+corner: science-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs: []
+outputs:
+- path: knowledge/findings/inspira-x-b06.yaml
+  sha256: null
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b06.yaml
+  sha256: null
+counts:
+  findings: 27
+notes: Writer run; the model is not recorded in `origin`. Records about two hub pages that are no longer in the repository
+  were removed on 2026-12-22. 34 findings were checked on 2026-12-13 and 27 remain in the files; the other 7 were dropped later.

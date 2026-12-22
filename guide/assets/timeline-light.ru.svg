@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 314.8" width="800" height="314.8" role="img" aria-labelledby="t d" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, Segoe UI, sans-serif">
+<title id="t">Даты трёх статей</title>
+<desc id="d">2025-09-13: Дата, напечатанная в статье 001; 2026-01-25: Рамочная предрегистрация OSF, на неё ссылаются 002 и 003; 2026-04-11: Статья 001 в базе журнала; 2026-05-17: Статья 002 в базе журнала; 2026-06: Дата, напечатанная в статье 003; 2026-07-19: Статья 003 в базе журнала.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFD"/><stop offset="1" stop-color="#EAF1FA"/></linearGradient></defs>
+<rect x="1" y="1" width="798" height="312.8" rx="18" fill="url(#g)" stroke="#C3D0E4"/>
+<text x="28" y="55.1" font-size="26" fill="#0B1220" text-anchor="start" font-weight="700">Даты трёх статей</text>
+<text x="134" y="105.1" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2025-09-13</text>
+<text x="184" y="105.05" font-size="17" fill="#0B1220" text-anchor="start">Дата, напечатанная в статье 001</text>
+<text x="134" y="141.05" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2026-01-25</text>
+<text x="184" y="141" font-size="17" fill="#0B1220" text-anchor="start">Рамочная предрегистрация OSF, на неё ссылаются 002 и 003</text>
+<text x="134" y="177" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2026-04-11</text>
+<text x="184" y="176.95" font-size="17" fill="#0B1220" text-anchor="start">Статья 001 в базе журнала</text>
+<text x="134" y="212.95" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2026-05-17</text>
+<text x="184" y="212.9" font-size="17" fill="#0B1220" text-anchor="start">Статья 002 в базе журнала</text>
+<text x="134" y="248.9" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2026-06</text>
+<text x="184" y="248.85" font-size="17" fill="#0B1220" text-anchor="start">Дата, напечатанная в статье 003</text>
+<text x="134" y="284.85" font-size="17" fill="#0B1220" text-anchor="end" font-weight="700">2026-07-19</text>
+<text x="184" y="284.8" font-size="17" fill="#0B1220" text-anchor="start">Статья 003 в базе журнала</text>
+<line x1="160" y1="99.1" x2="160" y2="278.85" stroke="#C3D0E4" stroke-width="2"/>
+<circle cx="160" cy="99.1" r="8" fill="#0369A1"/>
+<circle cx="160" cy="135.05" r="8" fill="#45556F"/>
+<circle cx="160" cy="171" r="8" fill="#0369A1"/>
+<circle cx="160" cy="206.95" r="8" fill="#4F46E5"/>
+<circle cx="160" cy="242.9" r="8" fill="#92600A"/>
+<circle cx="160" cy="278.85" r="8" fill="#92600A"/>
+</svg>

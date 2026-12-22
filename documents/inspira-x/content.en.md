@@ -3,7 +3,7 @@
 **Authors:** Valeria Ovseannicova (0009-0005-5038-465X), Alexandr Ovseannicov (0009-0004-9842-2566), Galina Ovseannicova (0009-0000-8555-427X), Denis Banchenko (0000-0002-1286-2981), Ivan Savelev (0000-0002-7863-1377), Mykhailo Kapustin (0009-0004-6680-7349)
 
 Clinical Study | Issue No. 1 | Sept. 13, 2025 | DOI: [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)
-
+> **Hub note, not part of the article.** Inspira-X is not a medical device, and this article is not a clinical validation. It is a self-published 4-week pilot; peer review is not documented. It describes no comparison group and no statistical test, and contains no ethics, consent or safety statement, although children and elderly people took part. The breathing protocol below is not medical advice. [Article card](README.md)
 ## Abstract
 
 Dysfunctional breathing patterns represent one of the key issues leading to chronic health conditions and hindering recovery from comorbid pathological states. Relatively little is known about effective methods for correcting incorrect breathing patterns. In this article, we present the results of the clinical validation of the Inspira-X biofeedback system. The obtained results indicate high effectiveness of the device's corrective impact, which is most likely associated with the active biofeedback system and the recipient's conscious engagement.

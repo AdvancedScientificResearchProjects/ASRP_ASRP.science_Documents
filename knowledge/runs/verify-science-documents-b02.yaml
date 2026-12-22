@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b02
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/chrono-regulatory-hyperbolic-field
+  sha256: null
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b02.yaml
+  sha256: null
+counts:
+  findings_checked: 84
+  passed: 83
+  failed: 1
+  promoted_core: 12
+documents:
+- path: documents/chrono-regulatory-hyperbolic-field
+  findings_checked: 84
+  passed: 83
+  failed: 1
+  failed_ids:
+  - f-chrono-ru-plasma-confirmed-vs-multiplicity
+  promoted_core: 12
+  notes_en: 'All 84 quotes verbatim at their locators (EN claims checked against the RU report lines). One failure: a finding
+    typed as internal inconsistency where the text states only a tension. Sources part: no personal data, no prices or contract
+    terms; ORCIDs and the company registry number of the report are not recorded. study-text findings stay stated (K13); own-text/own-data
+    pass are proven (the document says this). 12 findings named in rests_on promoted to core.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

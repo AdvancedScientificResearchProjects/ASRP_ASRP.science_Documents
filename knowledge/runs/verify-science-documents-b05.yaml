@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b05
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/chrono-regulatory-hyperbolic-field
+  sha256: null
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b05.yaml
+  sha256: null
+counts:
+  findings_checked: 71
+  passed: 68
+  failed: 3
+  promoted_core: 11
+documents:
+- path: documents/chrono-regulatory-hyperbolic-field
+  findings_checked: 71
+  passed: 68
+  failed: 3
+  failed_ids:
+  - f-chronob5-plasma-lysis-ch19
+  - f-chronob5-plant-no-quant-vs-biomass
+  - f-chronob5-unifying-principle
+  promoted_core: 11
+  notes_en: '143/143 quotes verbatim at locators (quote_check 0 errors). 3 failures are claim-exceeds-quote and stay open.
+    proven set only on own-text author findings with source self (27). study-text and own-data stay stated. Sources part:
+    52 records, no personal data, no prices or contract terms (company registration number and author ORCIDs not recorded).
+    Report self-description: Issue No. 3 of ASRP.science, no review or editorial process described in the text (metadata marks
+    it published).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

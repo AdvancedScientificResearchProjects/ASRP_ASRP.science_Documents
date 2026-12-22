@@ -1,0 +1,235 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+type: content-hub
+counts:
+  documents: 3
+  findings: 730
+  sources: 456
+  sources_before_dedup: 676
+  sources_identified: 0
+  core: 33
+  runs: 22
+  record_status_proven: 323
+  record_status_stated: 386
+  record_status_open: 21
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-13'
+  by: agent:2026-12-13:assemble
+  tool: run/assemble.py
+not_extracted:
+- path: guide
+  reason: hub guide pages (journal, ethics, evidence, figures, navigation; EN and RU) written by the hub curators about the
+    articles, not journal articles; out of scope of this run (text exists)
+- path: documents/chrono-regulatory-hyperbolic-field/images/figures
+  reason: figure images are not text; their captions in figures/metadata.yaml were read (batch b02)
+source_aliases:
+  chrono-regulatory-hyperbolic-field-b01:
+    osf-prereg-plasma-framework: osf-chrono-framework-prereg
+    ref-08: cellpose-2021
+    ref-09: sam2-2024
+    ref-10: dinov2-2023
+    ref-11: siglip-2023
+    ref-12: turing-1952
+    ref-13: wolpert-1969
+    ref-14: gierer-meinhardt-1972
+    ref-15: kondo-miura-2010
+    ref-16: nakamasu-2009
+    ref-17: rietkerk-2004
+    ref-18: maini-2012
+    ref-19: penrose-1974
+    ref-20: shechtman-1984
+    ref-21: levine-steinhardt-1984
+    ref-23: sarraf-2020
+    ref-24: sarraf-2021
+    ref-25: mshenskaya-2023
+    ref-26: driessen-2020
+    ref-27: krylov-2025
+    ref-28: anton-leberre-2010
+    ref-29: novak-2007
+    ref-30: yusupov-2020
+    ref-31: cowan-2005
+    ref-32: ivanitskii-2002
+    ref-33: maddox-1981
+    ref-34: hurlbert-1984
+    ref-35: holman-2015
+    ref-37: ernst-2004
+    ref-38: good-1994
+    ref-39: cliff-1993
+    ref-42: olivares-marin-2018
+    ref-43: du-jardin-2015
+    ref-44: hore-mouritsen-2016
+    ref-45: hore-2019
+    ref-46: shine-2011
+    ref-47: baghel-2016
+    ref-48: perez-2007
+    ref-49: de-andrade-2021
+    ref-50: icnirp-2010
+    ref-52: biomedclip-2023
+    ref-53: haralick-1973
+  chrono-regulatory-hyperbolic-field-b02:
+    maccoun-2015: ref-36
+    macia-2022: ref-22
+    osf-framework: osf-chrono-framework-prereg
+    pieters-2019: ref-41
+    weisel-2017: ref-40
+  chrono-regulatory-hyperbolic-field-b04:
+    asrp-yeast-density-r7: asrp-yeast-r7
+    maccoun-perlmutter-2015: ref-36
+    macia-barber-2022: ref-22
+    osf-chrono-framework: osf-chrono-framework-prereg
+    osf-yeast-prereg: osf-prereg-yeast
+    pieters-wolberg-2019: ref-41
+    weisel-litvinov-2017: ref-40
+    who-ehc238-2007: ref-51
+  chrono-regulatory-hyperbolic-field-b05:
+    s-anton-leberre-2010: anton-leberre-2010
+    s-baghel-2016: baghel-2016
+    s-biomedclip-2023: biomedclip-2023
+    s-cellpose-2021: cellpose-2021
+    s-cliff-1993: cliff-1993
+    s-cowan-2005: cowan-2005
+    s-de-andrade-2021: de-andrade-2021
+    s-dinov2-2023: dinov2-2023
+    s-driessen-2020: driessen-2020
+    s-du-jardin-2015: du-jardin-2015
+    s-ernst-2004: ernst-2004
+    s-gierer-meinhardt-1972: gierer-meinhardt-1972
+    s-good-1994: good-1994
+    s-haralick-1973: haralick-1973
+    s-holman-2015: holman-2015
+    s-hore-2019: hore-2019
+    s-hore-mouritsen-2016: hore-mouritsen-2016
+    s-hurlbert-1984: hurlbert-1984
+    s-icnirp-2010: icnirp-2010
+    s-ivanitskii-2002: ivanitskii-2002
+    s-kondo-miura-2010: kondo-miura-2010
+    s-krylov-2025: krylov-2025
+    s-levine-steinhardt-1984: levine-steinhardt-1984
+    s-maccoun-perlmutter-2015: ref-36
+    s-macia-barber-2022: ref-22
+    s-maddox-1981: maddox-1981
+    s-maini-2012: maini-2012
+    s-mshenskaya-2023: mshenskaya-2023
+    s-nakamasu-2009: nakamasu-2009
+    s-novak-2007: novak-2007
+    s-olivares-marin-2018: olivares-marin-2018
+    s-osf-plasma-prereg: osf-chrono-framework-prereg
+    s-osf-yeast-prereg: osf-prereg-yeast
+    s-penrose-1974: penrose-1974
+    s-perez-2007: perez-2007
+    s-pieters-wolberg-2019: ref-41
+    s-rietkerk-2004: rietkerk-2004
+    s-sam2-2024: sam2-2024
+    s-sarraf-2020: sarraf-2020
+    s-sarraf-2021: sarraf-2021
+    s-shechtman-1984: shechtman-1984
+    s-shine-2011: shine-2011
+    s-siglip-2023: siglip-2023
+    s-turing-1952: turing-1952
+    s-weisel-litvinov-2017: ref-40
+    s-who-ehc238-2007: ref-51
+    s-wolpert-1969: wolpert-1969
+    s-yusupov-2020: yusupov-2020
+  reincarnation-interdisciplinary-research-b08:
+    asrp-osf-chrono-biochronal-prereg-2026: osf-chrono-framework-prereg
+    eghigian-2024-after-flying-saucers: eghigian-2024
+    grof-2000-psychology-future: ref211-grof-2000
+    hastings-1991-tongues-men-angels: ref212-hastings-1991
+    margulis-sagan-1986-microcosmos: margulis-sagan-1986
+    nelson-2015-nde-neuroscience: ref84-nelson-2015
+    pasulka-2019-american-cosmic: pasulka-american-cosmic-2019
+    pasulka-2023-encounters: pasulka-encounters-2023
+    prugger-2022-altered-states-database: ref86-prugger-2022
+    reincarnation-literature-implicit: reincarnation-literature-implicit-reinc
+  reincarnation-interdisciplinary-research-b09:
+    banchenko-forecast-2024: asrp-forecasting-banchenko-technology-2024
+    banchenko-lucid-2023: asrp-banchenko-algorithm-lucid-2023
+    bohm-1980: bohm-1980-implicate-order
+    brewer-2011: brewer-2011-meditation-dmn
+    dias-ressler-2014-nn: dias-ressler-2014-parental-olfactory
+    dops-uva: dops-uva-reinc21
+    friston-2019: friston-2019-free-energy-particular-physics
+    greyson-2022: greyson-2022-nde-past-life-memories
+    hameroff-penrose-2014: hameroff-penrose-2014-orch-or
+    jse-journal: jse-journal-reinc21
+    kirchhoff-2018: kirchhoff-2018-markov-blankets-life
+    lanza-berman-2009: lanza-berman-2009-biocentrism
+    lott-2021: lott-2021-tukdam-eeg
+    mack-abduction-1994: mack-1994-abduction
+    ostrander-1970: ostrander-schroeder-1970-psychic-discoveries
+    ramstead-2021: ramstead-2021-neural-phenotypic-representation
+    ring-omega-1992: ring-1992-omega-project
+    rubin-2020: rubin-2020-future-climates-markov-blankets
+    skinner-2022: skinner-2022-alien-abduction-enlightenment
+    stevenson-children-1987: stevenson-1987-children-previous-lives
+    strawson-2006: strawson-2006-realistic-monism
+    tidwell-2024: tidwell-2024-tukdam-decomposition
+    tidwell-2025: tidwell-2025-tukdam-protocol
+    tononi-2008: tononi-2008-integrated-information
+    tucker-return-to-life-2013: tucker-2013-return-to-life
+    vallee-dimensions-1988: vallee-1988-dimensions
+    vallee-magonia-1969: vallee-1969-passport-magonia
+    yehuda-2016: yehuda-2016-holocaust-fkbp5
+  reincarnation-interdisciplinary-research-b10:
+    ref103-blackiston-2008: blackiston-2008-memory-metamorphosis
+    ref104-levin-2021: levin-2021-bioelectric-signaling
+    ref105-pai-2012: pai-2012-transmembrane-voltage-eye
+    ref106-vanchurin-2020: vanchurin-2020-world-neural-network
+    ref107-vanchurin-2022: vanchurin-2022-quantum-gravity-neural-networks
+    ref182-xu-2023-gamma-dup: xu-2023-gamma-dying-brain
+    ref184-kaznacheev-1980: kaznacheev-1980-distant-interaction
+    ref185-burlakov-2000: burlakov-2000-distant-wave-interactions
+    ref206-mancia-2002: mancia-2002-self-or-selves
+    ref207-andrzejak-2022: andrzejak-2022-chimera-states
+    ref208-clune-2013: clune-2013-origins-modularity
+    ref209-meunier-2009: meunier-2009-hierarchical-modularity
+    ref65-lovelock-1990: lovelock-1990-gaia-hypothesis
+    ref66-onori-2012: onori-visconti-2012-gaia-theory
+    ref67-free-2007: free-barton-2007-gaia-hypothesis
+    ref68-vakulenko-2020: vakulenko-2020-planetary-climate-stability
+    ref69-nicholson-2018: nicholson-2018-exogaia
+    ref70-stolz-2017: stolz-2017-gaia-microbiome
+    ref71-leggett-2018: leggett-ball-2018-gaia-feedback-temperature
+    ref72-leggett-2020: leggett-ball-2020-temperature-control-system
+    ref73-fort-1919: fort-1919-book-of-the-damned
+    ref74-bullard-2016: bullard-2016-return-to-magonia-review
+    ref75-dines-2025: dines-2025-triangular-ufos-review
+    ref81-persinger-1983: persinger-1983-temporal-lobe
+    ref82-jalal-2018: jalal-2018-sleep-paralysis
+    ref83-nolan-2022: nolan-2022-aerospace-forensics
+    ref85-nader-2015: nader-2015-reconsolidation
+    ref88-waite-1910: waite-1910-pictorial-key-tarot
+    ref89-regardie-1937: regardie-1937-golden-dawn
+    ref90-jung-1953: jung-1953-psychology-alchemy
+    ref92-wittmann-2017: wittmann-2017-time-distortion-nde
+    ref93-cassol-2018: cassol-2018-nde-phenomenology
+    ref94-xu-2023-gamma: xu-2023-gamma-dying-brain
+    ref95-romand-2023: romand-ehret-2023-nde-modeling
+    ref96-wittmann-2017-blog: wittmann-2017-psychology-today
+    ref98-koch-2023: koch-2023-dying-brain-commentary
+    ref99-arcanum12th-platform: arcanum12th-platform
+notes_en: 'Assembled 2026-12-13 with run/assemble.py after a hub-specific pre-merge: this hub was extracted per file batch
+  (b01-b10), so one article had several writer records. The pre-merge (1) merged the batch document records into one record
+  per document (links and open questions as their union, process-only questions dropped); (2) kept findings files per batch
+  (findings/<document>-bNN.yaml), so source dedup and the alias map stay per batch; (3) kept one core set per document: the
+  chrono EN text of record (b01) keeps its 12 core findings, the RU text and both PDF readings, which quote the same article,
+  keep theirs as raw; the reincarnation article gets 12 core chosen across its five batch records; (4) split the verify records
+  per findings file. The 42 Inspira-X findings written in b03 had no semantic pass (the b03 verifier checked only the chrono
+  card); the assembler checked them (run verify-science-documents-b03-inspira-x: 40 pass, 2 fail). Reincarnation full text
+  exists only as a Russian PDF: its text extracts (PDF page markers ''=== PDF page N ==='') are in knowledge/files/reincarnation-interdisciplinary-research/,
+  and locators reach them through the document folder (documents/<slug>/../../knowledge/files/...:<line>) so that the checker
+  ties them to the document and checks the quote. Privacy sweep: ORCID identifiers removed from the text extract; no e-mails,
+  phones, addresses, prices or contract terms found. Revised 2026-12-22 for a public hub: see runs/run-science-documents-hub-public.yaml.'
+notes_ru: 'Собрано 2026-12-13 скриптом run/assemble.py после предварительного слияния для этого хаба: хаб извлекался пакетами
+  файлов (b01-b10), поэтому у одной статьи было несколько записей писателей. Слияние (1) объединило записи документов пакетов
+  в одну запись на документ (ссылки и открытые вопросы — объединение, чисто процессные вопросы убраны); (2) оставило файлы
+  выводов по пакетам, чтобы слияние источников и карта псевдонимов шли по пакетам; (3) оставило один набор ядра на документ:
+  английский текст хроно-отчёта (b01) сохраняет 12 выводов ядра, русский текст и оба чтения PDF, цитирующие ту же статью,
+  переведены в raw; для статьи о реинкарнации выбрано 12 выводов ядра из пяти пакетов; (4) разделило записи проверки по файлам
+  выводов. 42 вывода Inspira-X из b03 не имели семантической проверки (верификатор b03 проверил только карточку хроно); их
+  проверил сборщик (запуск verify-science-documents-b03-inspira-x: 40 прошли, 2 нет). Полный текст статьи о реинкарнации есть
+  только в русском PDF: текстовые выдержки (метки страниц ''=== PDF page N ==='') лежат в knowledge/files/reincarnation-interdisciplinary-research/,
+  а локаторы идут к ним через папку документа, чтобы проверка связала их с документом и сверила цитату. Проверка приватности:
+  идентификаторы ORCID удалены из выдержки; e-mail, телефонов, адресов, цен и условий договоров не найдено. Пересмотрено 2026-12-22
+  для публичного хаба: см. runs/run-science-documents-hub-public.yaml.'

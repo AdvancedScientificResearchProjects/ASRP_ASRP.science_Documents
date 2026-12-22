@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b09
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/reincarnation-interdisciplinary-research
+  sha256: null
+outputs:
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b09.yaml
+  sha256: null
+counts:
+  findings_checked: 72
+  passed: 71
+  failed: 1
+  promoted_core: 12
+documents:
+- path: documents/reincarnation-interdisciplinary-research
+  findings_checked: 72
+  passed: 71
+  failed: 1
+  failed_ids:
+  - f-reinc21-mexico-2024-reform
+  promoted_core: 12
+  notes_en: '135/135 quotes verbatim at locators (quote_check: no parse, id or quote errors; its only complaints are the writer-rule
+    message on proven/core set by this verifier). 1 failure stays open: f-reinc21-mexico-2024-reform adds "(Mexico City)"
+    to "the Congress of the State of Mexico"; the text says only "Конгресс штата Мехико" (the State of Mexico), so the claim
+    exceeds the text. proven set on own-text findings with source self (34): means only that the document says this. study-text
+    stay stated. Core promoted only among own-text findings (12; study-text core would need source appraisals, K15). Minor,
+    not failures: f-reinc21-lim-fc-telepathy is typed null-result but records a not-done limit, not a null result; f-reinc21-s8-conditional-premise
+    and similar are the authors'' own framing. Legal precedents of section 8 are recorded as what the article says, not checked
+    against the law. No personal data, prices or contract terms in the findings, sources or document parts (public authors
+    and ISBNs/DOIs only; the Savin video entry names a public speaker of a public video as a work, no private data). Self-description:
+    Issue No. 2 of ASRP.science per the PDF (Issue 1 on the live site, unresolved), no external review process described on
+    pages 21-28; section 7 labelled speculative, section 8 hypothetical, limits stated in section 10.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

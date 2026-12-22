@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.2
+run_id: run-science-docs-b10
+date: '2026-12-13'
+corner: science-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs: []
+outputs:
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b10.yaml
+  sha256: null
+counts:
+  findings: 20
+notes: Writer run; the model is not recorded in `origin`.
