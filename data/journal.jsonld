@@ -1,0 +1,252 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ror.org/03v7hjb52",
+   "name": "Advanced Scientific Research Projects LLC",
+   "legalName": "Advanced Scientific Research Projects LLC",
+   "alternateName": "ASRP",
+   "url": "https://asrp.tech",
+   "identifier": "https://ror.org/03v7hjb52",
+   "sameAs": "https://ror.org/03v7hjb52"
+  },
+  {
+   "@type": "Periodical",
+   "@id": "https://asrp.science/#journal",
+   "name": "ASRP.science",
+   "alternateName": [
+    "ASRP Journal of Ontology & Complex Systems",
+    "ASRP Science"
+   ],
+   "url": "https://asrp.science",
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "description": "Self-published journal of ASRP. Peer review is not documented."
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents#dataset",
+   "name": "ASRP.science journal documents",
+   "alternateName": "Документы журнала ASRP.science",
+   "description": "Texts, PDFs, metadata and knowledge records of the 3 articles of ASRP.science, the self-published journal of ASRP. Peer review is not documented; results are preliminary. Nothing here is medical advice.",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents",
+   "creator": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/NOTICE",
+   "version": "2026.12",
+   "dateModified": "2026-12-22",
+   "conditionsOfAccess": "CC BY 4.0 covers the articles, the hub's texts and metadata. Covers and third-party images are excluded (NOTICE).",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.66082/asrp-2026-001"
+    },
+    {
+     "@id": "https://doi.org/10.66082/asrp-2026-002"
+    },
+    {
+     "@id": "https://doi.org/10.66082/asrp-2026-003"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://doi.org/10.66082/asrp-2026-001",
+   "name": "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback",
+   "headline": "Inspira-X breathing biofeedback pilot",
+   "alternativeHeadline": "Клиническая апробация системы Inspira-X: методика коррекции паттернов дыхания с биологической обратной связью",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.66082/asrp-2026-001"
+   },
+   "url": "https://asrp.science/en/articles/inspira-x",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-001",
+   "datePublished": "2026-04-11",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Alexandr Ovseannicov"
+    },
+    {
+     "@type": "Person",
+     "name": "Galina Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelev"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    }
+   ],
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "isPartOf": {
+    "@id": "https://asrp.science/#journal"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/NOTICE",
+   "abstract": "A 4-week, single-group before/after pilot of the two-belt breathing sensor Inspira-X with 77 participants.",
+   "creativeWorkStatus": "Self-published by ASRP; peer review not documented",
+   "disambiguatingDescription": "Inspira-X is not a medical device, and despite its title the article is not a clinical validation. It describes no comparison group and no statistical test, and contains no ethics, consent or conflict-of-interest statement, although children and elderly people took part. Not medical advice.",
+   "encoding": [
+    {
+     "@type": "MediaObject",
+     "encodingFormat": "application/pdf",
+     "inLanguage": "en",
+     "contentUrl": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/inspira-x/pdf/inspira-x.en.pdf"
+    },
+    {
+     "@type": "MediaObject",
+     "encodingFormat": "application/pdf",
+     "inLanguage": "ru",
+     "contentUrl": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/inspira-x/pdf/inspira-x.ru.pdf"
+    }
+   ],
+   "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/inspira-x/README.md"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://doi.org/10.66082/asrp-2026-002",
+   "name": "Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the \"Mirror\" of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification",
+   "headline": "Reincarnation as an object of interdisciplinary research",
+   "alternativeHeadline": "Реинкарнация как объект междисциплинарного исследования и её правовые, социальные и политические импликации: научная парадигма в «Зеркале» Реинкарнации — от теорий и философских концепций к научному анализу, исследованию и верификации",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.66082/asrp-2026-002"
+   },
+   "url": "https://asrp.science/en/articles/reincarnation-interdisciplinary-research",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-002",
+   "datePublished": "2026-05-17",
+   "inLanguage": [
+    "ru"
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Kyryl Zmiienko"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelev"
+    },
+    {
+     "@type": "Person",
+     "name": "Nikolai Khorev"
+    },
+    {
+     "@type": "Person",
+     "name": "Uladzislau Semiletau"
+    }
+   ],
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "isPartOf": {
+    "@id": "https://asrp.science/#journal"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/NOTICE",
+   "abstract": "A theoretical essay in five aspects plus a legal and social section. It reports no experiment.",
+   "conditionsOfAccess": "Figure 1 (PDF page 16) contains an illustration adapted from Goran tek-en (Wikimedia Commons) and is under CC BY-SA 4.0, not CC BY 4.0; see NOTICE.",
+   "creativeWorkStatus": "Self-published by ASRP; peer review not documented",
+   "disambiguatingDescription": "The article itself says unambiguous empirical proof is absent and marks its fifth aspect as speculative. It is not evidence that reincarnation occurs.",
+   "encoding": [
+    {
+     "@type": "MediaObject",
+     "encodingFormat": "application/pdf",
+     "inLanguage": "ru",
+     "contentUrl": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf"
+    }
+   ],
+   "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/reincarnation-interdisciplinary-research/README.md"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://doi.org/10.66082/asrp-2026-003",
+   "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)",
+   "headline": "Hyperbolic field: plasma, yeast and plants",
+   "alternativeHeadline": "Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Объединённый отчёт по трём экспериментальным исследованиям)",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.66082/asrp-2026-003"
+   },
+   "url": "https://asrp.science/en/articles/hyperbolic-field-chrono-regulatory-effects",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-003",
+   "datePublished": "2026-07-19",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Kyryl Zmiienko"
+    }
+   ],
+   "publisher": {
+    "@id": "https://ror.org/03v7hjb52"
+   },
+   "isPartOf": {
+    "@id": "https://asrp.science/#journal"
+   },
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "usageInfo": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/NOTICE",
+   "abstract": "A combined report on three ASRP studies of the hyperbolic field, on blood plasma, yeast and plants.",
+   "creativeWorkStatus": "Self-published by ASRP; peer review not documented",
+   "disambiguatingDescription": "The report calls its result \"a reproducible but preliminary cross-system signal, not proof\". Its one significant blinded detector (p = 0.027) does not survive correction, and it says outside reproduction from the published data is precluded. It states that no ethics approval or donor consent is on record for the plasma line, and cites a patent application, not a granted patent. It is not evidence of any effect in patients.",
+   "mainEntityOfPage": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/main/documents/chrono-regulatory-hyperbolic-field/README.md"
+  }
+ ]
+}

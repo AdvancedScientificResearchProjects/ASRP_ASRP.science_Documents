@@ -1,0 +1,159 @@
+# Source of truth of this hub. README*, documents/**/README*, llms.txt, CITATION.cff and data/journal.jsonld
+# are generated from this file by tools/build_pages.py. Edit here, then run the tool; the tests check it with --check.
+hub:
+  name: ASRP_ASRP.science_Documents
+  github: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
+  visibility: public
+  articles_license: CC-BY-4.0    # owner decision, 2026-12-22; exceptions in NOTICE
+  version: '2026.12'
+  as_of: '2026-12-22'
+  title: {en: ASRP.science journal documents, ru: Документы журнала ASRP.science}
+  status: active
+organization:
+  id: https://ror.org/03v7hjb52
+  name: Advanced Scientific Research Projects LLC
+  alternate_name: ASRP
+  url: https://asrp.tech
+  email: info@asrp.tech
+journal:
+  name: ASRP.science
+  site: https://asrp.science
+  name_on_site: ASRP Journal of Ontology & Complex Systems   # as displayed on the article pages, 2026-07-19
+  crossref_container: ASRP Science
+  crossref_type: dataset                                     # record type of all three DOIs at api.crossref.org
+  crossref_checked: '2026-12-22'
+  doi_prefix: '10.66082'
+  issn: null
+  self_published: true
+  peer_review: not documented
+articles:
+- slug: inspira-x
+  number: '001'
+  doi: 10.66082/asrp-2026-001
+  title:
+    en: 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback'
+    ru: 'Клиническая апробация системы Inspira-X: методика коррекции паттернов дыхания с биологической обратной связью'
+  short: {en: Inspira-X breathing biofeedback pilot, ru: Пилот дыхательной биологической обратной связи Inspira-X}
+  label: {en: Clinical Study (the article's own label), ru: Clinical Study (так статья называет себя сама)}
+  issue: '1'
+  date_db: '2026-04-11'
+  date_printed: Sept. 13, 2025
+  url: https://asrp.science/en/articles/inspira-x
+  authors: [Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin]
+  markdown: {en: full text, ru: full text}
+  pdf: {en: pdf/inspira-x.en.pdf, ru: pdf/inspira-x.ru.pdf}
+  pdf_pages: 4
+  summary:
+    en: A 4-week, single-group before/after pilot of the two-belt breathing sensor Inspira-X with 77 participants.
+    ru: Четырёхнедельный пилот «до и после» в одной группе с двухканальным датчиком дыхания Inspira-X, 77 участников.
+  caveat:
+    en: >-
+      Inspira-X is not a medical device, and despite its title the article is not a clinical validation. It
+      describes no comparison group and no statistical test, and contains no ethics, consent or conflict-of-interest
+      statement, although children and elderly people took part. Not medical advice.
+    ru: >-
+      Inspira-X — не медицинское изделие, и, несмотря на заголовок, статья не является клинической апробацией или
+      валидацией. В ней не описаны группа сравнения и статистический тест, нет заявлений об этике, согласии и конфликте
+      интересов, хотя участвовали дети и пожилые. Это не медицинский совет.
+  editorial_notes:   # hub notes; the published version is not changed
+  - en: >-
+      This pilot does not establish therapeutic efficacy or superiority of the device.
+    ru: >-
+      Этот пилот не устанавливает лечебную эффективность или превосходство устройства.
+  - en: >-
+      Funding, the authors' ties with the developer of the device and their patent interests are not disclosed in the article.
+    ru: >-
+      Финансирование, связи авторов с разработчиком устройства и их патентные интересы в статье не раскрыты.
+  related:
+  - {name: Inspira-X in ASRP_Research_Hub, url: 'https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md'}
+- slug: reincarnation-interdisciplinary-research
+  number: '002'
+  doi: 10.66082/asrp-2026-002
+  title:
+    en: 'Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the "Mirror" of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification'
+    ru: 'Реинкарнация как объект междисциплинарного исследования и её правовые, социальные и политические импликации: научная парадигма в «Зеркале» Реинкарнации — от теорий и философских концепций к научному анализу, исследованию и верификации'
+  short: {en: Reincarnation as an object of interdisciplinary research, ru: Реинкарнация как объект междисциплинарного исследования}
+  label: {en: Theoretical Article, ru: Theoretical Article (теоретическая статья)}
+  issue: '2'
+  date_db: '2026-05-17'
+  date_printed: May 2026
+  url: https://asrp.science/en/articles/reincarnation-interdisciplinary-research
+  authors: [Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko, Ivan Savelev, Nikolai Khorev, Uladzislau Semiletau]
+  markdown: {en: abstract, ru: abstract}
+  pdf: {ru: pdf/reincarnation-interdisciplinary-research.ru.pdf}
+  pdf_pages: 34
+  summary:
+    en: A theoretical essay in five aspects plus a legal and social section. It reports no experiment.
+    ru: Теоретическое эссе в пяти аспектах с правовым и социальным разделом. Экспериментов в нём нет.
+  caveat:
+    en: >-
+      The article itself says unambiguous empirical proof is absent and marks its fifth aspect as speculative. It is not
+      evidence that reincarnation occurs.
+    ru: >-
+      Статья сама говорит, что однозначных эмпирических доказательств нет, и называет пятый аспект спекулятивным. Она не
+      свидетельствует о существовании реинкарнации.
+  editorial_notes:   # hub notes; the published version is not changed
+  - licence: true
+    en: >-
+      Figure 1 (PDF page 16) contains an illustration adapted from Goran tek-en (Wikimedia Commons) and is under CC BY-SA 4.0, not CC BY 4.0; see NOTICE.
+    ru: >-
+      Рисунок 1 (с. 16 PDF) содержит иллюстрацию, адаптированную из работы Goran tek-en (Wikimedia Commons), и распространяется по CC BY-SA 4.0, а не CC BY 4.0; см. NOTICE.
+  related: []
+- slug: chrono-regulatory-hyperbolic-field
+  number: '003'
+  doi: 10.66082/asrp-2026-003
+  title:
+    en: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)
+    ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Объединённый отчёт по трём экспериментальным исследованиям)
+  short: {en: 'Hyperbolic field: plasma, yeast and plants', ru: 'Гиперболическое поле: плазма, дрожжи, растения'}
+  label: {en: Experimental Report, ru: Экспериментальный отчёт}
+  issue: '3'
+  date_db: '2026-07-19'
+  date_printed: June 2026
+  url: https://asrp.science/en/articles/hyperbolic-field-chrono-regulatory-effects
+  authors: [Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko]
+  markdown: {en: full text, ru: full text}
+  pdf: {}
+  pdf_pages: 11
+  summary:
+    en: A combined report on three ASRP studies of the hyperbolic field, on blood plasma, yeast and plants.
+    ru: Объединённый отчёт о трёх исследованиях ASRP по гиперболическому полю на плазме крови, дрожжах и растениях.
+  caveat:
+    en: >-
+      The report calls its result "a reproducible but preliminary cross-system signal, not proof". Its one significant blinded
+      detector (p = 0.027) does not survive correction, and it says outside reproduction from the published data is precluded. It states that no ethics approval or donor consent is on record for
+      the plasma line, and cites a patent application, not a granted patent. It is not evidence of any effect in patients.
+    ru: >-
+      Отчёт называет свой результат воспроизводимым, но предварительным межсистемным сигналом, а не доказательством.
+      Единственный значимый ослеплённый детектор (p = 0,027) не выдерживает поправки, а внешнее воспроизведение по опубликованным данным отчёт называет исключённым. Он сообщает, что для плазменной линии
+      нет записей об одобрении этического комитета и согласии доноров, и ссылается на патентную заявку, а не на выданный патент. Это не свидетельство какого-либо эффекта у пациентов.
+  editorial_notes:   # hub notes; the published version is not changed
+  - en: >-
+      The cited number (KZ 2025/1095.1) identifies a patent application. This publication does not establish that a patent has been granted.
+    ru: >-
+      Указанный номер (KZ 2025/1095.1) относится к патентной заявке. Публикация не устанавливает факт выдачи патента.
+  - en: >-
+      Registration of the protocol followed the first plasma session; for that session it was not prospective. This says nothing about later stages.
+    ru: >-
+      Регистрация протокола последовала после первого сеанса с плазмой; для него она не была проспективной. О последующих этапах это ничего не говорит.
+  - en: >-
+      Naming another organisation in the article does not establish corporate control or ownership of patent rights.
+    ru: >-
+      Указание другой организации в статье не устанавливает корпоративный контроль или принадлежность патентных прав.
+  - en: >-
+      Figure 2 and the PDF are not kept in this repository. The published version is on the article page.
+    ru: >-
+      Рисунок 2 и PDF в этом репозитории не хранятся. Опубликованная версия — на странице статьи.
+  related:
+  - {name: Blood plasma study, url: 'https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study'}
+  - {name: Yeast study, url: 'https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study'}
+  - {name: Plant study, url: 'https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study'}
+ecosystem:
+- {repo: ASRP_Research_Hub, en: 'registry of ASRP studies, publications and patent applications', ru: 'реестр исследований, публикаций и патентных заявок ASRP'}
+- {repo: ASRP_Ecosystem_Marketing, en: 'the ASRP ecosystem, its directions and products', ru: 'экосистема ASRP, её направления и продукты'}
+- {repo: ASRP_ASRP.media_Documents, en: 'articles, interviews and media about ASRP', ru: 'статьи, интервью и медиа об ASRP'}
+- {repo: ASRP_ASRP.press_Documents, en: 'archive of press pieces and publications', ru: 'архив прессы и публикаций'}
+- {repo: ASRP_Arcanum12th_Documents, en: 'free materials of the Arcanum 12th school', ru: 'открытые материалы школы Arcanum 12th'}
+- {repo: ASRP_Courses_Catalog, en: 'catalogue of ASRP and Arcanum 12th courses', ru: 'каталог курсов ASRP и Arcanum 12th'}
+- {repo: ASRP_Patents_Hub, en: 'registry of ASRP patent applications and copyright records', ru: 'реестр патентных заявок и авторских свидетельств ASRP'}
+- {repo: ASRP_All_Memory, en: 'shared ASRP memory: sourced facts and links', ru: 'общая память ASRP: факты с источниками и связи'}
