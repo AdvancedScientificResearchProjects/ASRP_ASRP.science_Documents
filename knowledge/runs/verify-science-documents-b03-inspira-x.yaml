@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b03-inspira-x
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/inspira-x
+  sha256: null
+outputs:
+- path: knowledge/findings/inspira-x.yaml
+  sha256: null
+counts:
+  findings_checked: 42
+  passed: 40
+  failed: 2
+  promoted_core: 9
+documents:
+- path: documents/inspira-x
+  findings_checked: 42
+  passed: 40
+  failed: 2
+  failed_ids:
+  - f-inx-table2-subset-n31
+  - f-inx-publication-status
+  promoted_core: 9
+  notes_en: 'The b03 writer run produced findings/inspira-x.yaml, but the b03 verifier checked only the chrono card, so these
+    42 findings were still pending at assembly. Checked here by the corner assembler (research methodologist role; not the
+    writer): quote_check 0 errors (71 quotes); every claim read against content.en.md, with the arithmetic of Tables 1-4 recomputed
+    and EN/RU numbers compared token by token. 2 failures, both claim-exceeds-quote. Own-text and own-data passes set proven
+    (the document says this); study-text passes stay stated. Core: the 9 rests_on findings of the document record; the mechanism
+    finding got falsifiable_by, alternatives and assumptions.'
+  notes_ru: 'Запуск писателя b03 создал findings/inspira-x.yaml, но верификатор b03 проверил только карточку chrono, поэтому
+    42 вывода оставались непроверенными к сборке. Проверено здесь сборщиком уголка (роль методолога исследований; не писатель):
+    quote_check 0 ошибок (71 цитата); каждое утверждение сверено с content.en.md, арифметика таблиц 1-4 пересчитана, числа
+    EN/RU сравнены. 2 отказа, оба: утверждение шире цитаты. Прошедшие own-text и own-data получают proven (документ это говорит);
+    study-text остаётся stated. Ядро: 9 выводов из rests_on документа; для вывода о механизме записаны falsifiable_by, альтернативы
+    и допущения.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,40 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b01
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/chrono-regulatory-hyperbolic-field
+  sha256: null
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b01.yaml
+  sha256: null
+counts:
+  findings_checked: 89
+  passed: 84
+  failed: 5
+  promoted_core: 12
+documents:
+- path: documents/chrono-regulatory-hyperbolic-field
+  findings_checked: 89
+  passed: 84
+  failed: 5
+  failed_ids:
+  - f-chrono-status-self-description
+  - f-chrono-patent-vs-application-wording
+  - f-chrono-prereg-claim-vs-caveats
+  - f-chrono-cross-confirmed-line-wording
+  - f-chrono-method-tools-cited
+  promoted_core: 12
+  notes_en: 'All 163 quotes verbatim at locators (quote_check 0 errors). 5 failures: claim exceeds its quotes (status finding:
+    absence of review and README claim unsupported; patent wording, prereg and confirmed-line findings: part of the claim
+    stands at unquoted lines; tools finding: "original papers" not shown, ref [11] is SigLIP not SigLIP2). Own-text/own-data
+    passes set proven ("the document says this"); study-text passes stay stated. Core: the 12 rests_on findings of the document
+    record, all non-empirical types, all passed. No personal data, no prices, no contract terms; the company registration
+    number at content.en.md:149 was not recorded. Author names appear only in the document record as authors of a published
+    work. Sources part (1585 lines) and document record not line-audited beyond personal-data/price scan. Assembly on a scratch
+    copy gives no errors on b01 findings (remaining errors belong to other batches).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

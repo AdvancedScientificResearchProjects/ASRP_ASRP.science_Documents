@@ -1,0 +1,3474 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+findings:
+- id: f-reinc21-metaphysical-frame
+  claim_en: The article says its section 7.4 interpretation keeps the status of a metaphysical frame and makes no independent
+    empirical claim; its value, it says, is to place the findings of Aspects 1-4 in one ontological horizon without strengthening
+    any of them beyond its own source status.
+  claim_ru: Статья говорит, что интерпретация § 7.4 сохраняет статус метафизической рамки и не делает самостоятельного эмпирического
+    утверждения; её ценность, по тексту, в том, чтобы поместить находки Аспектов 1-4 в один онтологический горизонт, не усиливая
+    ни одну сверх её собственного исходного статуса.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:15
+    quote: Предложенная интерпретация сохраняет онтологический статус метафизической рамки и не претендует на самостоя- тельное
+      эмпирическое утверждение
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:20
+    quote: не утверждая ни одной из частных эмпирических находок в более силь- ной форме, чем это допускает их собственный
+      исходный авторский статус
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed section 7.4 text claims empirical status for the interpretation or
+    strengthens a finding of Aspects 1-4 beyond its source status.
+  falsifiable_by_ru: Запись неверна, если напечатанный текст § 7.4 заявляет для интерпретации эмпирический статус или усиливает
+    находку Аспектов 1-4 сверх её исходного статуса.
+  alternatives_en:
+  - The disclaimer could be read as a shield that keeps the frame outside any test, so the stated limit and the shielding
+    are two readings of one sentence.
+  alternatives_ru:
+  - Дисклеймер можно читать как щит, выводящий рамку из-под проверки, поэтому заявленный предел и экранирование — два прочтения
+    одной фразы.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-composite-carrier
+  claim_en: In the article's own multi-dimensional stratified ontology the stable set of levels (karmic core, supra-individual
+    'Allies', stable couplings with the Sephiroth) forms a composite carrier for which reincarnation is the normal mode of
+    distributed functioning, not a violation; the re-embedding of the 'monad' is described figuratively as 'capture rays'.
+  claim_ru: В авторской многомерно-стратифицированной онтологии устойчивая совокупность уровней (кармическое ядро, надындивидуальные
+    «Союзники», сопряжения с Сефирами) образует составной носитель, для которого реинкарнация — нормальный режим распределённого
+    функционирования, а не нарушение; повторное встраивание «монады» образно названо «лучами захвата».
+  type: hypothesis
+  polarity: null
+  scope_en: 'Speculative section: the article itself labels section 7 speculative and gives no test.'
+  scope_ru: 'Спекулятивный раздел: статья сама называет § 7 спекулятивным и не даёт проверки.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:9
+    quote: образует состав- ной носитель, для которого «реинкарнация» выступает не нарушением, а нормальным режимом распределённого
+      функ- ционирования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-capture-rays-esoteric
+  claim_en: A footnote says 'capture rays' is an esoteric term for which no academic correlate is offered; in academically
+    neutral wording it denotes the re-coupling of a stable information pattern with a new biological carrier.
+  claim_ru: Сноска говорит, что «лучи захвата» — эзотерический термин, академический коррелят которому не предлагается; в
+    академически нейтральной формулировке он означает повторное сопряжение устойчивого информационного паттерна с новым биологическим
+    носителем.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:114
+    quote: «Лучи захвата» — эзотерический термин; академического коррелята не предлагается
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-tarot-no-claim
+  claim_en: Section 7.5 presents the Tarot corpus as the most heterodox fragment of the authors' model (archetypal operators,
+    predictive-processing schemes, retrospective analysis, non-local correlation) and says no independent claim of predictive
+    power or empirical verifiability is made.
+  claim_ru: § 7.5 подаёт корпус Таро как наиболее гетеродоксный фрагмент авторской модели (архетипические операторы, схемы
+    предиктивной обработки, ретроспективный анализ, нелокальная корреляция) и заявляет, что утверждений о предсказательной
+    силе или эмпирической верифицируемости не делается.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:37
+    quote: никаких самосто- ятельных утверждений о предсказательной силе или эмпири- ческой верифицируемости такой интерпретации
+      в настоящей статье не делается
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-orphic-efremov
+  claim_en: Section 7.6 names the Orphic tradition as the historical-philosophical context and points to a Russian historical
+    novel as a rich reconstruction of the Orphic paradigm; it says this is a historical-philosophical orientation, not empirical
+    or physical-theoretical support, and does not raise the epistemic status of the ontology.
+  claim_ru: § 7.6 называет орфическую традицию историко-философским контекстом и указывает на русский исторический роман как
+    на богатую реконструкцию орфической парадигмы; говорит, что это историко-философский ориентир, а не эмпирическое или физико-теоретическое
+    подкрепление, и статус онтологии он не повышает.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: efremov-tais
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:50
+    quote: обширный реконструктивный взгляд на орфиче- скую парадигму содержится в романе И. А. Ефремова
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:60
+    quote: носит характер историко-философского ориентира, а не эмпирического или физико-теоретического подкрепления
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-s8-normative-only
+  claim_en: 'Section 8 says it is normative-prognostic, not ontologically speculative: it does not describe current law, does
+    not propose de lege ferenda reforms and gives no legal advice.'
+  claim_ru: '§ 8 говорит о себе, что он нормативно-прогностический, а не онтологически-спекулятивный: не описывает действующее
+    право, не предлагает реформ de lege ferenda и не даёт юридических консультаций.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:74
+    quote: Он не описывает действующее право, не предлагает de lege ferenda реформ и не формулирует юридических консультаций
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the text of section 8 elsewhere describes current law as such or gives legal advice.
+  falsifiable_by_ru: Запись неверна, если текст § 8 в другом месте описывает действующее право как таковое или даёт юридические
+    советы.
+  alternatives_en:
+  - Section 8.5 carries 'architectural proposals', which a reader may count as de lege ferenda; see the internal-inconsistency
+    finding.
+  alternatives_ru:
+  - В § 8.5 есть «архитектурные предложения», которые читатель может счесть de lege ferenda; см. находку о внутреннем противоречии.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-s8-hypothetical-scenario
+  claim_en: Section 8 reconstructs which existing international and national legal templates could structurally apply to a
+    hypothetical scenario in which reincarnation, in some form, gets scientific confirmation within the paradigm discussed.
+  claim_ru: § 8 реконструирует, какие из существующих международных и национальных правовых шаблонов структурно могли бы применяться
+    к гипотетическому сценарию, в котором реинкарнация в той или иной форме получает научное подтверждение в обсуждавшейся
+    парадигме.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:77
+    quote: Раздел реконструирует, какие из существую- щих международных и национальных правовых шаблонов структурно могут
+      быть примене- ны к гипотетическому сценарию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the opening of section 8 states the scenario as established rather than hypothetical.
+  falsifiable_by_ru: Запись неверна, если начало § 8 подаёт сценарий как установленный, а не гипотетический.
+  alternatives_en:
+  - The conditional framing may be read as a thought experiment only, with no claim about how courts would act.
+  alternatives_ru:
+  - Условную рамку можно читать как чисто мысленный эксперимент без утверждения о поведении судов.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-s8-source-date
+  claim_en: The article says all references to legal acts, court decisions and academic works are given in open versions as
+    of the time of preparing the text (May 2026).
+  claim_ru: Статья говорит, что все ссылки на нормативные акты, судебные решения и академические работы приведены в открытых
+    редакциях на момент подготовки текста (май 2026 г.).
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:86
+    quote: Все ссылки на нормативные акты, судебные решения и академические работы приведены в открытых редакциях на момент
+      подготовки текста (май 2026 г.)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-s8-conditional-premise
+  claim_en: 'Section 8.1 rests on one conditional assumption: while the ontological status of reincarnation stays uncertain,
+    the legal discussion of its consequences is already possible and productive as a form of ''legal futurology''.'
+  claim_ru: '§ 8.1 исходит из одного условного допущения: пока онтологический статус реинкарнации неопределён, правовая дискуссия
+    о её последствиях уже возможна и продуктивна как форма «юридической футурологии».'
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:96
+    quote: сама правовая дискуссия о её последствиях уже возможна и продуктивна как форма юридической футурологии
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-five-scenarios
+  claim_en: 'The article distinguishes five scenarios with different normative architecture: religious-cultural (Tibet, Bhutan,
+    Hindu region), documented past-life cases (Stevenson-Tucker), the biophysical tukdam scenario, digital continuity, and
+    the death of a non-human pilot on a state''s territory.'
+  claim_ru: 'Статья выделяет пять сценариев с различной нормативной архитектурой: религиозно-культурный (Тибет, Бутан, индуистский
+    регион), документированные случаи прошлых жизней (Стивенсон-Тукер), биофизический сценарий tukdam, цифровая континуальность
+    и гибель нечеловеческого пилота на территории государства.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:98
+    quote: Мы выделяем пять различных сценариев, для каждого из которых нормативная архитектура отличается
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-ccae-label
+  claim_en: '''CCAE'' (continuity of consciousness across embodiments) is used as a working label for a hypothetical legal
+    category; a footnote says the term was proposed by Ienca & Andorno [167] as the academic foundation of a ''right to psychological
+    continuity'' and is used here as a neutral umbrella label for all five scenarios.'
+  claim_ru: «CCAE» (continuity of consciousness across embodiments) используется как рабочее обозначение гипотетической правовой
+    категории; сноска говорит, что термин предложен Ienca & Andorno [167] как академический фундамент «права на психологическую
+    непрерывность» и используется здесь как нейтральный общий ярлык для пяти сценариев.
+  type: definition
+  polarity: null
+  scope_en: Whether the label 'CCAE' itself comes from the cited work or is the authors' is not settled by the text; the cited
+    work is said to give the 'right to psychological continuity'.
+  scope_ru: Из текста не ясно, принадлежит ли сам ярлык «CCAE» цитируемой работе или авторам; цитируемой работе приписано
+    «право на психологическую непрерывность».
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:123
+    quote: мы используем рабочее обо- значение CCAE
+    relation: supports
+  - source: ienca-andorno
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:235
+    quote: Термин предложен Ienca & Andorno [167] как академический фундамент концепта
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-te-urewera-awa-tupua
+  claim_en: The article says the Te Urewera Act 2014 was the first in world practice to recognise a natural area as a legal
+    person outside state ownership, and the Te Awa Tupua Act 2017 recognised the Whanganui River as an indivisible living
+    whole with all the rights and duties of a legal person.
+  claim_ru: Статья говорит, что закон Te Urewera Act 2014 впервые в мировой практике признал природную территорию юридическим
+    лицом вне государственной собственности, а Te Awa Tupua Act 2017 признал реку Уангануи неделимым живым целым со всеми
+    правами и обязанностями юридического лица.
+  type: review-statement
+  polarity: null
+  scope_en: '''First in world practice'' is the article''s own superlative; not checked in this batch.'
+  scope_ru: «Впервые в мировой практике» — собственное превосходное утверждение статьи; в этом пакете не проверялось.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: te-urewera-act-2014
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:138
+    quote: Закон Te Urewera Act 2014 [108] впервые в мировой прак- тике признал природную территорию
+    relation: supports
+  - source: te-awa-tupua-act-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:146
+    quote: наделил её «всеми правами, обязанностями, полномочиями и ответственностью юри- дического лица»
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-te-pou-tupua-model
+  claim_en: The article reads the Te Pou Tupua institution (guardians appointed by the Crown and by the iwi who act for the
+    river itself) as a working model of transitional representation for the period between biological death and a formally
+    confirmed reincarnation.
+  claim_ru: Статья трактует институт Te Pou Tupua (опекуны, назначенные Короной и иви, действуют в интересах самой реки) как
+    работающую модель переходного представительства на период между биологической смертью и формально подтверждённой реинкарнацией.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: te-awa-tupua-act-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:152
+    quote: это даёт работающую модель переходного представительства для периода меж- ду биологической смертью и формально
+      подтверждённой реинкарнацией
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-rights-of-nature-latam
+  claim_en: 'The article lists rights-of-nature precedents: Ecuador''s 2008 Constitution (arts 71-74) and the Los Cedros decision
+    (2021), Colombian court rulings recognising the Atrato River (T-622/16) and the Amazon (STC 4360-2018).'
+  claim_ru: 'Статья перечисляет прецеденты прав природы: Конституция Эквадора 2008 (ст. 71-74) и решение Los Cedros (2021),
+    решения судов Колумбии о реке Атрато (T-622/16) и об Амазонии (STC 4360-2018).'
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ecuador-constitution-2008
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:157
+    quote: Конституция Эквадора 2008
+    relation: supports
+  - source: los-cedros-2021
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:161
+    quote: Bosque Protector Los Cedros
+    relation: supports
+  - source: atrato-t622-2016
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:163
+    quote: признал реку Атрато субъектом права
+    relation: supports
+  - source: stc4360-2018
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:164
+    quote: STC 4360-2018 [114]
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-mexico-2024-reform
+  claim_en: The article says that on 22 April 2024 the Congress of the State of Mexico (Mexico City) unanimously approved
+    a constitutional reform of articles 5 and 18 recognising nature and biodiversity as 'subjects of rights on a par with
+    human rights', and that work on recognising specific rivers is under way.
+  claim_ru: Статья говорит, что 22 апреля 2024 г. Конгресс штата Мехико единогласно одобрил конституционную реформу статей
+    5 и 18, признающую природу и биоразнообразие «субъектами права на одном уровне с правами человека», и что идёт работа
+    по признанию правосубъектности конкретных рек.
+  type: review-statement
+  polarity: null
+  scope_en: The text places a state-level congress under the heading 'Mexico'; the level of the reform (state or national)
+    is not stated.
+  scope_ru: Текст относит конгресс на уровне штата к заголовку «Мексика»; уровень реформы (штат или страна) не указан.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mexico-city-reform-2024
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:166
+    quote: 22 апреля Конгресс штата Мехико единогласно
+    relation: supports
+  - source: mexico-river-personhood
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:169
+    quote: параллельно ведёт- ся работа по признанию правосубъектности конкретных рек
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-nature-relational-subject
+  claim_en: The article reads these precedents as a move from a biologically individual concept of the legal subject to a
+    relational-ontological one, which it says conceptually matches the model of Aspect 3.
+  claim_ru: Статья читает эти прецеденты как уход от биологически-индивидуальной концепции субъекта к реляционно-онтологической,
+    что, по её словам, концептуально соответствует модели Аспекта 3.
+  type: opinion
+  polarity: null
+  scope_en: The match with Aspect 3 is the article's interpretation; the cited legal acts do not mention reincarnation.
+  scope_ru: Соответствие Аспекту 3 — интерпретация статьи; цитируемые акты о реинкарнации не говорят.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: te-awa-tupua-act-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:170
+    quote: Все эти прецеденты уходят от биологически-индивидуальной концеп- ции субъекта
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:172
+    quote: что концептуально соответствует модели, сформулированной в Аспекте 3 настоящей статьи
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-tibet-china-recognition
+  claim_en: The article says the only operating precedent of state verification of reincarnation is a 2007 PRC religious-affairs
+    order formalising recognition of living Buddhas (tulku), that a 2005 Bhutanese National Assembly resolution sets a similar
+    but less strict regime, and that a 1935-36 British India inquiry is a historical, administrative (not judicial) reference
+    close to multi-factor verification.
+  claim_ru: Статья говорит, что единственный действующий прецедент государственной верификации реинкарнации — приказ КНР 2007
+    г. о признании живых будд (тулку); резолюция Национальной ассамблеи Бутана 2005 г. устанавливает аналогичный, но менее
+    формализованный режим; расследование 1935-36 гг. в Британской Индии — исторический административный (не судебный) ориентир,
+    близкий к многофакторной верификации.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: china-order-5-2007
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:177
+    quote: Единственным действующим прецедентом государ- ственной верификации реинкарнации остаётся постановле- ние Г осударственного
+      управления по делам религий КНР
+    relation: supports
+  - source: bhutan-assembly-2005
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:182
+    quote: Резолюция Национальной ассамблеи Бутана 2005
+    relation: supports
+  - source: shanti-devi-inquiry
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:186
+    quote: административное, а не судебное по статусу, но методологически близкое к мультифакторной верификации
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-india-rivers-reversal
+  claim_en: 'The article says the 2017 Uttarakhand decision recognising two rivers as legal persons was suspended by India''s
+    Supreme Court within four months, and takes it as a negative precedent: expansion of legal personality also needs consistency
+    with administrative and civil-law infrastructure.'
+  claim_ru: 'Статья говорит, что решение Уттаракханда 2017 г., признавшее две реки юридическими лицами, было приостановлено
+    Верховным судом Индии в течение четырёх месяцев, и считает это отрицательным прецедентом: расширение правосубъектности
+    требует согласованности с административной и гражданско-правовой инфраструктурой.'
+  type: observation
+  polarity: negative
+  scope_en: The heading says 'cancellation' while the body says 'suspended'; the text is the article's reading of the case.
+  scope_ru: Заголовок говорит «отмена», тело — «приостановлено»; это прочтение дела самой статьёй.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: mohd-salim-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:190
+    quote: Mohd. Salim v. State of Uttarakhand (2017) [115]
+    relation: supports
+  - source: mohd-salim-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:191
+    quote: было приостановлено Верховным судом Индии в течение четырёх месяцев
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-freedom-of-belief
+  claim_en: The article says the right to believe in and publicly profess reincarnation is protected by article 18 of the
+    ICCPR (with General Comment No. 22), and that academic discussion [167] considers extending the 2006 disability convention
+    to 'new forms of subjectivity' for anti-discrimination purposes.
+  claim_ru: Статья говорит, что право верить в реинкарнацию и публично признаваться в этом защищено ст. 18 МПГПП (с Общим
+    комментарием № 22), а в академической дискуссии [167] обсуждается распространение Конвенции о правах инвалидов 2006 г.
+    на «новые формы субъектности» для целей антидискриминационных гарантий.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: iccpr-art18
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:201
+    quote: защищено статьёй 18 МПГПП
+    relation: supports
+  - source: crpd-2006
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:202
+    quote: Конвенции о правах инвалидов 2006
+    relation: supports
+  - source: ienca-andorno
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:203
+    quote: На уровне академической дискуссии [ 167] обсуждает- ся
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-uap-pilot-scenario
+  claim_en: 'The article builds a hypothetical case in which biological injuries documented in a DIA reference document (DIRD
+    #26) in close contact with anomalous objects are accompanied by the death of a non-human pilot, and lists treaties it
+    says would apply: Outer Space Treaty (arts V-VIII, ''envoy of mankind''), Rescue Agreement, Refugee Convention art. 33,
+    Geneva Conventions, plus US and French/Chilean disclosure protocols, the metalaw corpus and IAA post-detection protocols.'
+  claim_ru: 'Статья строит гипотетический случай, в котором биологические травмы при близком контакте с аномальными объектами,
+    задокументированные в справочном документе DIA (DIRD #26), сопровождаются гибелью нечеловеческого пилота, и перечисляет
+    применимые, по её словам, договоры: Договор по космосу (ст. V-VIII, «посланник человечества»), Соглашение о спасании,
+    Конвенция о беженцах ст. 33, Женевские конвенции, а также американские и французско-чилийские протоколы раскрытия, корпус
+    metalaw и протоколы IAA.'
+  type: hypothesis
+  polarity: null
+  scope_en: 'A thought experiment: the article does not claim that any such pilot death occurred; what DIRD #26 says is taken
+    from the article, not read.'
+  scope_ru: 'Мысленный сценарий: статья не утверждает, что такая гибель пилота была; содержание DIRD #26 взято из статьи,
+    не из документа.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: dia-dird-26
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:208
+    quote: 'Если документированные в DIA DIRD #26 (см. § 6.4 (DIA DIRD #26)) биологические травмы'
+    relation: supports
+  - source: outer-space-treaty-1967
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:214
+    quote: Outer Space Treaty 1967 [132]
+    relation: supports
+  - source: refugee-convention-1951
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:217
+    quote: Конвенция о статусе беженцев 1951
+    relation: supports
+  - source: iaa-post-detection-2025
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:225
+    quote: пересмотренный проект IAA Post-Detection Protocols 2025
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-composite-legal-agent
+  claim_en: 'If the Stevenson/Tucker case material and the differences between embodiments (sex, phenotype, culture, character)
+    are accepted as independent material, the article says a reincarnating subject is no longer a ''natural person'' in the
+    standard sense but a ''composite legal agent'': a set of embodiments forming a stable continuous whole.'
+  claim_ru: 'Если материал случаев Стивенсона/Тукера и различия между воплощениями (пол, фенотип, культура, характер) принять
+    как самостоятельный, то, по статье, реинкарнируемый не сводится к «физическому лицу» в стандартной форме, а есть «составной
+    правовой агент»: совокупность воплощений, образующая устойчивую преемственную целостность.'
+  type: hypothesis
+  polarity: null
+  scope_en: 'Conditional: the claim holds only if the case material is accepted; the text does not appraise that material
+    here.'
+  scope_ru: 'Условное: утверждение верно лишь при принятии материала случаев; текст здесь его не оценивает.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: stevenson-tucker-cases
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:233
+    quote: Если эмпирический материал случаев Стивенсона/Т укера и наблюдаемые
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:245
+    quote: Структурно более точная квалификация — составной правовой агент
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-pluralis-majestatis-analogy
+  claim_en: The article uses the royal 'we' (pluralis majestatis) and the doctrine of the King's Two Bodies (body natural
+    and body politic) as a historical linguistic and legal reference for a subject that is not reducible to one biological
+    individual, and compares multi-faced Hindu deities as a visualisation of one subject through many aspects.
+  claim_ru: Статья использует царское «мы» (pluralis majestatis) и доктрину Двух тел Короля (body natural и body politic)
+    как историческую лингвистическую и правовую отсылку к субъекту, не сводимому к одному биологическому индивиду, и сопоставляет
+    многоликие индуистские божества как визуализацию одной субъектности через множественность аспектов.
+  type: opinion
+  polarity: null
+  scope_en: An analogy offered as an orientation; the cited works are named by number only and not read here.
+  scope_ru: Аналогия как ориентир; цитируемые работы названы только номерами и здесь не читались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: pluralis-majestatis
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:250
+    quote: служит pluralis majestatis — царское и королевское «мы»
+    relation: supports
+  - source: kings-two-bodies
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:256
+    quote: Двух тел Короля (King’s Two Bodies) [198]
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-ccae-subject-term
+  claim_en: The authors propose the operational term 'complex subject of the CCAE regime' for this legal status and leave
+    the mechanism of institutionalisation (a new legal class, an extension of legal personhood, or a persona ficta route)
+    outside the review.
+  claim_ru: Авторы предлагают операциональное обозначение «комплексный субъект CCAE-режима» для такого правового статуса и
+    оставляют механизм институциализации (новый правовой класс, расширение юридического лица или persona ficta) за рамками
+    обзора.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:265
+    quote: комплексный субъект CCAE-режима
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:266
+    quote: выходит за рамки настоящего обзора и относится к de lege ferenda
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-personality-assembly-terms
+  claim_en: The authors' concepts of 'personality assembly' (aggregation of embodiments into one continuous structure) and
+    'full consciousness' (the state in which it is done) are given without an ontological claim, as candidates for later normative
+    operationalisation.
+  claim_ru: Авторские понятия «сборки личности» (агрегация воплощений в единую преемственную структуру) и «полного сознания»
+    (состояние, в котором она осуществлена) приводятся без онтологического утверждения, как кандидаты на нормативную операционализацию.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:273
+    quote: приводятся здесь без онтологического утверждения и описываются как кандидаты на нормативную операционализацию
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-sublink-evidence-filter
+  claim_en: The article says that if law stays within mainstream psychiatric interpretation (severe trauma, dissociation),
+    a patient's claim of an activated sub-personality of a previous embodiment is cut off at the evidence stage; if a qualified
+    alternative expertise were admitted, a verified sub-personality could claim succession to the previous embodiment's property
+    and obligations, and the evidence filter logically precedes the substantive question.
+  claim_ru: Статья говорит, что если право остаётся в рамке mainstream-психиатрической интерпретации (тяжёлая травма, диссоциация),
+    утверждение пациента об активированной субличности прошлого воплощения отсекается на доказательственном этапе; если бы
+    допускалась квалифицированная альтернативная экспертиза, верифицированная субличность могла бы претендовать на правопреемство
+    по имуществу и обязательствам, а вопрос о доказательственном фильтре логически предшествует материально-правовому.
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mainstream-did-psychiatry
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:281
+    quote: остаются полностью в рамке mainstream-психиатрической интерпретации
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:290
+    quote: верифицированная активированная субличность
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-chile-neurorights
+  claim_en: The article says Chile, through Ley 21.383 (2021), was the first in the world to add to its Constitution the protection
+    of 'brain activity and information derived from it', leaving the operational content to future legislation, and reads
+    this as protecting the information, not the neural substrate, and as mandating implementing law into which a CCAE regime
+    could be built.
+  claim_ru: Статья говорит, что Чили первой в мире законом Ley 21.383 (2021) внесла в Конституцию защиту «мозговой активности
+    и информации, производной от неё», оставив наполнение будущему законодательству, и трактует это как защиту информации,
+    а не нейронного субстрата, и как мандат на имплементирующее законодательство, в которое мог бы быть встроен CCAE-режим.
+  type: review-statement
+  polarity: null
+  scope_en: '''First in the world'' and the reading as ''distributed-noumenal'' are the article''s own; not checked in this
+    batch.'
+  scope_ru: «Первой в мире» и прочтение как «distributed-noumenal» — собственные утверждения статьи; в этом пакете не проверялись.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: chile-ley-21383
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:312
+    quote: Чили первой в ми- ре — через закон Ley 21.383 (2021) [122] — внесла в Кон- ституцию защиту
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-eu-ai-act-art5
+  claim_en: The article says article 5 of the EU AI Act (2024/1689) prohibits 'subliminal techniques distorting behaviour
+    that bypass conscious awareness' and that this directly applies to hypothetical technologies of targeted intervention
+    in the trajectories of consciousness.
+  claim_ru: Статья говорит, что ст. 5 Регламента ЕС AI Act (2024/1689) запрещает «субсознательные техники, искажающие поведение,
+    минующие сознательное осознание», и что это напрямую применимо к гипотетическим технологиям направленного вмешательства
+    в траектории сознания.
+  type: review-statement
+  polarity: null
+  scope_en: The extension to technologies acting on 'trajectories of consciousness' is the article's own; the act is not said
+    to mention them.
+  scope_ru: Распространение на технологии воздействия на «траектории сознания» — собственное; о таких технологиях акт, по
+    тексту, не говорит.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: eu-ai-act-2024
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:324
+    quote: прямо запрещает «субсознательные техники, искажающие поведение, минующие сознательное осознание»
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-reincarnation-engineering-term
+  claim_en: A footnote says some esoteric and theoretical works use the phrase 'reincarnation engineering' for this idea,
+    and the authors prefer a neutral wording to avoid prematurely qualifying the phenomenon as an engineering process.
+  claim_ru: Сноска говорит, что в ряде эзотерических и теоретических работ для этой идеи используется выражение «реинкарнационная
+    инженерия», а авторы предпочитают нейтральную формулировку, чтобы не квалифицировать феномен преждевременно как инженерный
+    процесс.
+  type: definition
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:357
+    quote: мы предпочитаем нейтральную формулировку, чтобы избежать преждевременной квалификации феномена как инженерного
+      процесса
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-digital-replicas-california
+  claim_en: The article says California acts AB 2602 and AB 1836 (2024) set a regime for digital replicas of living and deceased
+    persons and are directly relevant where digital continuity could be seen as a form of CCAE.
+  claim_ru: Статья говорит, что калифорнийские акты AB 2602 и AB 1836 (2024) вводят режим цифровых реплик при жизни и после
+    смерти и прямо релевантны там, где цифровая континуальность могла бы рассматриваться как форма CCAE.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: california-ab2602-ab1836
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:329
+    quote: вводят режим цифровых реплик при жизни и после смерти
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-bioethics-instruments
+  claim_en: The article lists a 2025 UNESCO neurotechnology recommendation, Council of Europe CM/Rec(2023)3, the Oviedo Convention
+    and the 2005 UNESCO bioethics declaration as a framework layer in which a CCAE regime could be placed without a fundamentally
+    new architecture.
+  claim_ru: Статья перечисляет рекомендацию ЮНЕСКО по нейротехнологиям 2025, CM/Rec(2023)3 Совета Европы, Конвенцию Овьедо
+    и Декларацию ЮНЕСКО по биоэтике 2005 как рамочный слой, в который CCAE-режим можно поместить без принципиально новой архитектуры.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: unesco-neurotech-2025
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:333
+    quote: Рекомендация ЮНЕСКО об этике нейротехнологий 2025
+    relation: supports
+  - source: coe-cm-rec-2023-3
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:333
+    quote: Рекомендация Совета Европы CM/Rec(2023)3
+    relation: supports
+  - source: oviedo-1997
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:335
+    quote: Конвенция Овьедо 1997
+    relation: supports
+  - source: udbhr-2005
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:336
+    quote: Всеобщая декларация ЮНЕСКО о биоэтике и правах человека 2005
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-postmortem-data-assets
+  claim_en: The article summarises existing rules on heirs' rights to personal data (Italian, Spanish, French) as compiled
+    in a cited review, the US Revised Uniform Fiduciary Access to Digital Assets Act 2015 as adopted by 47 states, and the
+    European eIDAS 2.0 regulation as a digital-identity framework potentially extendable to persistent identifiers of a CCAE
+    subject.
+  claim_ru: Статья сводит действующие нормы о правах наследников на персональные данные (Италия, Испания, Франция) по цитируемому
+    обзору, американский Revised Uniform Fiduciary Access to Digital Assets Act 2015, принятый 47 штатами, и европейский eIDAS
+    2.0 как каркас цифровой идентичности, потенциально расширяемый на персистентные идентификаторы CCAE-субъекта.
+  type: review-statement
+  polarity: null
+  scope_en: The count '47 states' is as printed; not checked in this batch.
+  scope_ru: Число «47 штатов» — как напечатано; в этом пакете не проверялось.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: postmortem-data-review
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:345
+    quote: сведены и проанализированы в [130]
+    relation: supports
+  - source: rufadaa-2015
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:346
+    quote: при- нятый 47 штатами
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-psychological-continuity-right
+  claim_en: The article takes Ienca & Andorno's [167] right to psychological continuity (protection of personal identity and
+    continuity of mental life from non-consensual external change) as the academic base of a CCAE regime and says this wording
+    serves as legal cover for any CCAE regime without recourse to speculative ontologies.
+  claim_ru: Статья берёт право на психологическую непрерывность Ienca & Andorno [167] (защита личностной идентичности и непрерывности
+    ментальной жизни от несогласованного внешнего изменения) как академическую базу CCAE-режима и говорит, что эта формулировка
+    служит правовым прикрытием для любого CCAE-режима без обращения к спекулятивным онтологиям.
+  type: opinion
+  polarity: null
+  scope_en: The cited right concerns protection against external alteration of identity; its application to continuity across
+    embodiments is the article's extension.
+  scope_ru: Цитируемое право касается защиты от внешнего изменения идентичности; применение к непрерывности между воплощениями
+    — расширение статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: ienca-andorno
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:353
+    quote: право на психологическую непрерывность
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:364
+    quote: служит правовым прикрытием для любого CCAE-режима без обращения к спекулятивным онтологиям
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-bona-fide-purchaser
+  claim_en: The article says good-faith purchaser rules (civil-law articles and common-law statutes in the US, UK, India,
+    Japan, Canada, Australia) imply that any claim of a reincarnated subject is limited to property not alienated to third
+    parties before identity verification, and that compensation could come only through a special fund.
+  claim_ru: Статья говорит, что нормы о добросовестном приобретателе (гражданско-правовые статьи и статуты общего права США,
+    Великобритании, Индии, Японии, Канады, Австралии) означают, что претензия реинкарнированного субъекта ограничена имуществом,
+    не отчуждённым третьим лицам до верификации тождества, а компенсация возможна лишь через специальный фонд.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: bona-fide-purchaser-statutes
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:383
+    quote: всякая претензия реинкарнированного субъекта ограничена объёмом имущества, не отчуждённого третьим лицам до момента
+      верификации тождества
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-ne-bis-in-idem
+  claim_en: 'The article says common-law limitation statutes form a prohibitive frame for most property claims, and that the
+    answer to whether embodiment N+1 is the same subject for ne bis in idem, consistent with personal responsibility (mens
+    rea), is negative: criminal liability does not transfer and civil liability is limited to the property passed on.'
+  claim_ru: 'Статья говорит, что статуты сроков давности общего права образуют запретительный каркас для большинства имущественных
+    претензий, а ответ на вопрос, является ли воплощение N+1 тем же субъектом для ne bis in idem, согласно принципу личной
+    ответственности (mens rea), отрицательный: уголовная ответственность не переносится, гражданско-деликтная ограничивается
+    объёмом перешедшего имущества.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: limitation-statutes
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:389
+    quote: статуты ограничения исков формируют запретительный кар- кас для большинства имущественных претензий
+    relation: supports
+  - source: double-jeopardy-cases
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:395
+    quote: Blockburger v. United States 1932
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:402
+    quote: уголовная ответственность не переносится, гражданско-деликтная — ограничивается объёмом перешедшего имущества
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-gender-identity-frame
+  claim_en: The article says that if the Stevenson/Tucker case material records gender mismatch between predecessor and reincarnated
+    person, existing case law (ECtHR, US, Indian and Australian decisions, Yogyakarta Principles plus 10) offers a working
+    frame.
+  claim_ru: Статья говорит, что если материал случаев Стивенсона/Тукера фиксирует гендерное несоответствие между предшественником
+    и реинкарнантом, действующее прецедентное право (ЕСПЧ, решения США, Индии и Австралии, Принципы Йогьякарты +10) даёт работающую
+    рамку.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: stevenson-tucker-cases
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:405
+    quote: Если эмпирический материал случаев Стивенсона/Т укера фик- сирует феномен гендерного несоответствия
+    relation: supports
+  - source: gender-identity-cases
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:408
+    quote: Goodwin v. United Kingdom 2002 [161]
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-no-court-accepts-memory
+  claim_en: The article says that, as of the time of writing, no common-law court has accepted past-life memory evidence as
+    reliable proof of legal identity or property rights, which makes any CCAE claim fall outside the evidence field until
+    verification standards are operationalised.
+  claim_ru: Статья говорит, что на момент подготовки текста ни один суд общего права не принимал свидетельства о памяти прошлой
+    жизни как достоверное доказательство юридической идентичности или имущественных прав, поэтому любая CCAE-претензия остаётся
+    вне доказательственного поля, пока не операционализированы стандарты верификации.
+  type: observation
+  polarity: negative
+  scope_en: A universal negative given without a cited survey of case law.
+  scope_ru: Универсальное отрицательное утверждение без цитируемого обзора судебной практики.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:296
+    quote: На сегодняшний день, как зафиксировано в § 8.4 ниже, ни один common-law суд такие свидетельства как достоверные
+      не принимал
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:418
+    quote: ни один common-law судне принимал свидетельства о памяти прошлой жизни как достоверное доказательство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed text does not say that no common-law court has accepted past-life
+    memory evidence; the underlying legal fact is not checked here.
+  falsifiable_by_ru: Запись неверна, если в напечатанном тексте нет утверждения, что ни один суд common law не принимал свидетельства
+    о памяти прошлой жизни; сама правовая реальность здесь не проверяется.
+  alternatives_en:
+  - A court decision unknown to the authors could exist; the statement rests on the authors' survey, shown in section 8.4
+    without named case search.
+  alternatives_ru:
+  - Могло существовать решение суда, неизвестное авторам; утверждение опирается на обзор авторов без названного поиска по
+    делам.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-trusts-instrument
+  claim_en: The article says that if a CCAE regime were constitutionalised, the technical tool of inter-life management of
+    property would be closest to dynastic trusts (Delaware, South Dakota, Cayman STAR trusts, Jersey and BVI VISTA trusts,
+    Singapore, UK 2013 Act).
+  claim_ru: Статья говорит, что при конституционализации CCAE-режима технический механизм межжизненного управления имуществом
+    был бы ближе всего к династическим трастам (Делавэр, Южная Дакота, STAR-трасты Каймановых островов, VISTA-трасты Джерси
+    и BVI, Сингапур, британский акт 2013).
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: dynastic-trust-regimes
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:428
+    quote: наиболее близок к суще- ствующим конструкциям династических трастов
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-ultra-long-instruments
+  claim_en: The article predicts that a CCAE regime would naturally give rise to ultra-long financial instruments with a horizon
+    of 100+ years ('reincarnation bonds', 'continuity trusts') and a new class of 'ontological insurance' covering verification
+    failures and temporal gaps.
+  claim_ru: Статья предполагает, что CCAE-режим естественно породил бы ультра-долгие финансовые инструменты с горизонтом 100+
+    лет («реинкарнационные облигации», «трасты непрерывности») и новый класс «онтологического страхования», покрывающего сбои
+    верификации и временные разрывы.
+  type: prediction
+  polarity: null
+  scope_en: Conditional on the hypothetical regime; no market or instrument is described as existing.
+  scope_ru: Условно к гипотетическому режиму; существование рынка или инструмента не утверждается.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:438
+    quote: CCAE-режим естествен- но порождает класс ультра-долгих финансовых инструмен- тов с горизонтом 100+ лет
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:444
+    quote: новый класс онтологического стра- хования
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-consciousness-sovereignty
+  claim_en: 'The article proposes a ''principle of sovereignty of consciousness'' as the central norm of a CCAE architecture:
+    third parties may not intervene in trajectories of consciousness, by analogy with national self-determination, and the
+    subject at majority with verified identity keeps full autonomy limited only by good-faith purchasers and third-party rights.'
+  claim_ru: 'Статья предлагает «принцип суверенитета сознания» как центральную норму CCAE-архитектуры: запрет направленного
+    вмешательства третьих лиц в траектории сознания по аналогии с самоопределением наций; субъект при совершеннолетии и верифицированной
+    идентичности сохраняет автономию, ограниченную лишь добросовестными приобретателями и правами третьих лиц.'
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:447
+    quote: запрет на направленное вмешательство в траектории сознания со стороны третьих лиц
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-ontological-privilege-risk
+  claim_en: The article warns that automatic inheritance of political or sacral authority by predecessors would create structural
+    inequality and says constitutions should explicitly forbid automatic restoration of power through CCAE verification, with
+    a verification filter for state offices modelled on security clearance.
+  claim_ru: Статья предупреждает, что автоматическое наследование политических или сакральных полномочий предшественниками
+    создало бы структурное неравенство, и говорит, что конституции должны прямо запрещать автоматическое восстановление властных
+    полномочий через CCAE-верификацию, с верификационным фильтром для госдолжностей по образцу допуска к государственной тайне.
+  type: opinion
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:457
+    quote: автоматическое наследование политических или сакральных полномочий предшественниками формирует структурное неравенство
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-institution-proposals
+  claim_en: 'The article proposes, in the authors'' own terminology, an international register of reincarnation claims (MRRP)
+    modelled on the UNHCR structure with cryptographic verification, accredited centres of multi-factor verification (ACPV:
+    mnemonic, behavioural, epigenetic and possibly post-quantum criteria) and a specialised chamber at existing international
+    courts; a footnote says the names refer to no existing institution and are meant as a terminological frame, not a de lege
+    ferenda structure.'
+  claim_ru: 'Статья предлагает в авторской терминологии международный реестр реинкарнационных претензий (МРРП) по образцу
+    УВКБ ООН с криптографической верификацией, аккредитованные центры многофакторной верификации (АЦПВ: мнемонический, поведенческий,
+    эпигенетический и, возможно, постквантовый критерий) и специализированную палату при существующих международных судах;
+    сноска говорит, что названия не отсылают к существующим институтам и служат терминологическим каркасом, а не de lege ferenda
+    структурой.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:466
+    quote: междуна- родный реестр претензий, моделируемый по структуре УВКБ ООН с криптографической верификацией
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:479
+    quote: предложена в рамках настоящей статьи и не отсылает к существующим институтам
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-proposals-vs-no-reform
+  claim_en: Section 8 opens by saying it proposes no de lege ferenda reforms, yet section 8.5 carries a paragraph headed 'architectural
+    proposals' (an international register, verification centres, a specialised chamber); a footnote softens this by calling
+    the names a terminological frame.
+  claim_ru: § 8 начинается с заявления, что реформ de lege ferenda не предлагается, однако § 8.5 содержит абзац «Архитектурные
+    предложения» (международный реестр, центры верификации, специализированная палата); сноска смягчает это, называя обозначения
+    терминологическим каркасом.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The two statements may be reconciled by the footnote's wording; recorded for the verifier.
+  scope_ru: Утверждения можно согласовать формулировкой сноски; записано для верификатора.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:75
+    quote: не предлагает de lege ferenda реформ
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:465
+    quote: Архитектурные предложения. Для целей координации возможны следующие международные институциональные элементы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if section 8 opening does not say it makes no de lege ferenda proposals, or if section
+    8.5 has no proposals paragraph.
+  falsifiable_by_ru: Запись неверна, если вступление § 8 не говорит об отсутствии предложений de lege ferenda или если в §
+    8.5 нет абзаца с предложениями.
+  alternatives_en:
+  - The footnote calls the names a terminological frame, so the authors may mean a thought experiment, not a reform proposal.
+  alternatives_ru:
+  - Сноска называет названия терминологическим каркасом, поэтому авторы могут иметь в виду мысленный эксперимент, а не предложение
+    реформы.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-knowledge-transfer-regime
+  claim_en: 'If verified CCAE knowledge transfer occurred (described as historically unprecedented but methodologically separable),
+    the article suggests a two-track legal regime: expedited examination of patent applications at WIPO, academic inviolability
+    at primary disclosure, and mandatory licensing through international open-research funds to prevent concentration of knowledge.'
+  claim_ru: 'Если бы верифицированная CCAE-передача знаний имела место (названа исторически беспрецедентной, но методологически
+    отделимой), статья предлагает двухтрековый правовой режим: ускоренное рассмотрение патентных заявок в WIPO, академическую
+    неприкосновенность при первичном раскрытии и обязательное лицензирование через международные фонды открытых исследований,
+    чтобы предотвратить концентрацию знаний.'
+  type: hypothesis
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:485
+    quote: 'целесообразен двухтрековый правовой режим: ускоренное рассмотрение патентных заявок в WIPO'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-s9-separate-status
+  claim_en: Section 9 says its predictions are derived only from the empirical Aspects 2-4, not from the speculative section
+    7, and are formulated so that experimental refutation is possible.
+  claim_ru: § 9 говорит, что его предсказания выводятся только из эмпирических Аспектов 2-4, а не из спекулятивного § 7, и
+    сформулированы в виде, допускающем экспериментальное опровержение.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:494
+    quote: излагаемые ниже предсказания выводятся только из эмпирических Ас- пектов 2–4 и сформулированы в виде, допускающем
+      экспе- риментальное опровержение
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if section 9 derives a prediction from section 7, or if the text does not say experimental
+    refutation is possible.
+  falsifiable_by_ru: Запись неверна, если § 9 выводит предсказание из § 7 или если текст не говорит о возможности экспериментального
+    опровержения.
+  alternatives_en:
+  - Section 9 states this about itself; whether P1 really follows only from Aspects 2-4 is a separate check outside this record.
+  alternatives_ru:
+  - § 9 говорит это о себе; следует ли P1 только из Аспектов 2-4, — отдельная проверка вне этой записи.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-p1-upe-tukdam
+  claim_en: 'Prediction P1: in experienced tukdam practitioners with a recorded decomposition delay of 7 days or more relative
+    to the forensic norm for the same climate class, a statistically significant difference in ultra-weak photon emission
+    (UPE) from non-tukdam controls is expected in the first 72 hours post mortem; measured with a photomultiplier tube, 24/7
+    recording over the cardiothoracic and cerebral regions, paired design with n of at least 6 per group.'
+  claim_ru: 'Предсказание P1: у опытных практиков tukdam с зафиксированной задержкой разложения не менее 7 дней относительно
+    судебно-медицинской нормы для того же климатического класса в первые 72 часа post mortem ожидается статистически значимая
+    разница в параметрах сверхслабого фотонного излучения (UPE) относительно контроля без tukdam; измерение фотоумножителем,
+    запись 24/7 над кардиоторакальной и церебральной областями, парный дизайн n не менее 6 в каждой группе.'
+  type: prediction
+  polarity: null
+  scope_en: No data are shown; the prediction is stated as a protocol sketch. Three time windows are named; no multiplicity
+    handling is stated.
+  scope_ru: Данных нет; предсказание дано как набросок протокола. Названы три временных окна; про поправку на множественность
+    не сказано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tidwell-2024-tukdam-decomposition
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:499
+    quote: с зафиксирован- ной декомпозиционной задержкой ≥ 7 дней
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:503
+    quote: ожидается статистически значимая разница в параметрах UPE относительно non-tukdam контроля
+    relation: supports
+  - source: upe-measurement-protocol
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:502
+    quote: Про- токол измерения — photomultiplier-tube по [ 179]
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:507
+    quote: парный дизайн n ≥ 6 в каждой группе
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-p1-falsification
+  claim_en: P1 is declared falsified by the absence of a significant difference at p < 0.05 (two-sided test) in all three
+    time windows (0-24, 24-48, 48-72 h) at achieved power.
+  claim_ru: P1 объявляется опровергнутым при отсутствии значимой разницы при p < 0,05 (двусторонний тест) во всех трёх временных
+    окнах (0-24, 24-48, 48-72 ч) при достигнутой мощности.
+  type: method
+  polarity: null
+  scope_en: Falsification needs a null result in all three windows at achieved power; no power calculation is given.
+  scope_ru: Опровержение требует нулевого результата во всех трёх окнах при достигнутой мощности; расчёта мощности нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:508
+    quote: У словие фальсификации — отсутствие значимой разницы при p < 0,05
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed falsification condition differs from p < 0.05, two-sided, in all three
+    windows at achieved power.
+  falsifiable_by_ru: Запись неверна, если напечатанное условие фальсификации отличается от p < 0,05, двусторонний тест, во
+    всех трёх окнах при достигнутой мощности.
+  alternatives_en:
+  - The text gives no power calculation or multiplicity handling, so the condition may be hard to meet or to fail in practice.
+  alternatives_ru:
+  - Текст не даёт расчёта мощности и поправки на множественность, поэтому условие на практике трудно выполнить или нарушить.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-p1-open-limits
+  claim_en: 'The article lists open limits of P1: equipment sensitivity (quoting Lott et al.: signals may be too weak to be
+    detected on the scalp surface), between-individual variation of baseline level, and cross-cultural limits of the observation
+    protocol.'
+  claim_ru: 'Статья перечисляет открытые ограничения P1: чувствительность оборудования (с цитатой Lott et al.: сигналы могут
+    быть слишком слабыми для регистрации на поверхности кожи головы), межиндивидуальную вариацию исходного уровня и кросс-культурные
+    ограничения наблюдательного протокола.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lott-2021-tukdam-eeg
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:512
+    quote: signals may be too weak to be detected on the scalp surface
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:511
+    quote: чувствительность оборудования
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-p2-p4-not-developed
+  claim_en: P1 is given as a preliminary example; three further directions (P2 interbrain network model on the authors' preregistered
+    plan, P3 atypical communication in a double-blind protocol excluding facilitated-communication confounds, P4 epigenetic
+    memory via replication of the Stevenson corpus in a modern cohort) are not developed, each needing independent operationalisation,
+    power calculation and a primary meta-analytic metric.
+  claim_ru: 'P1 приведено как предварительный пример; ещё три направления (P2 — сетевая модель межмозгового контура по предрегистрированному
+    плану авторов, P3 — атипическая коммуникация в double-blind протоколе с исключением FC-конфаундов, P4 — эпигенетическая
+    память через репликацию корпуса Стивенсона в современной когорте) не разворачиваются: каждому нужны независимая операционализация,
+    расчёт мощности и первичная метааналитическая метрика.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:515
+    quote: P1 приведено как предварительный пример
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:519
+    quote: здесь не разворачиваются
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-positive-not-proof
+  claim_en: The article says positive results of P1-P4 would not prove the ontological interpretation of reincarnation but
+    only establish reproducibility of the corresponding regularities.
+  claim_ru: Статья говорит, что положительные результаты P1-P4 не доказывают онтологическую интерпретацию реинкарнации, а
+    лишь фиксируют воспроизводимость соответствующих закономерностей.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:525
+    quote: Положительные результаты P1–P4 не доказывают онто- логическую интерпретацию реинкарнации, а лишь фиксиру- ют воспроизводимость
+      соответствующих закономерностей
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed text says positive results of P1-P4 would prove the ontological interpretation.
+  falsifiable_by_ru: Запись неверна, если напечатанный текст говорит, что положительные результаты P1-P4 доказали бы онтологическую
+    интерпретацию.
+  alternatives_en:
+  - Stated about future results; no data exist, so the statement is a commitment of the authors, not a finding.
+  alternatives_ru:
+  - Сказано о будущих результатах; данных нет, поэтому утверждение — обязательство авторов, а не находка.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-negative-not-refute-frame
+  claim_en: The article says negative results would not refute the section 7 frame (by epistemic status it lies outside their
+    scope) but would narrow the empirical claims admissible in Aspects 2-4.
+  claim_ru: Статья говорит, что отрицательные результаты не опровергают рамку § 7 (по эпистемическому статусу она не входит
+    в их область), но ограничивают область допустимых эмпирических утверждений в Аспектах 2-4.
+  type: epistemic-stance
+  polarity: null
+  scope_en: The section 7 frame is placed outside the reach of any empirical outcome by the article's own wording.
+  scope_ru: Рамка § 7 формулировкой самой статьи выведена из-под любого эмпирического исхода.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:528
+    quote: Отрицательные не опровергают рамку § 7 (она по эпистеми- ческому статусу не входит в их область)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed text says negative results would refute the section 7 frame.
+  falsifiable_by_ru: Запись неверна, если напечатанный текст говорит, что отрицательные результаты опровергли бы рамку § 7.
+  alternatives_en:
+  - A frame that no outcome can touch is outside empirical testing; the text itself says so, which a reader may read as shielding.
+  alternatives_ru:
+  - Рамка, которой не касается ни один исход, лежит вне эмпирической проверки; текст сам это говорит, что читатель может понять
+    как экранирование.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-lim-fc-telepathy
+  claim_en: The article says controlled-protocol autistic communication was only flagged in section 5.2; a full replication
+    in a peer-reviewed double-blind design excluding facilitated-communication confounds, a peer-reviewed analysis of the
+    Telepathy Tapes material and a comparison with Lilienfeld's critique are not done.
+  claim_ru: Статья говорит, что аутистическая коммуникация под контролируемым протоколом лишь обозначена в § 5.2; полноценная
+    репликация в рецензируемом double-blind дизайне с исключением FC-конфаундов, рецензируемый разбор материала Telepathy
+    Tapes и сопоставление с критикой Lilienfeld не выполнены.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:541
+    quote: полноценная репликация в рецензи- руемом double-blind дизайне с исключением FC-конфаундов
+    relation: supports
+  - source: lilienfeld-fc
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:545
+    quote: развёрнутое сопоставление с критикой Lilienfeld [ 190]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-lim-biophoton-programme
+  claim_en: The article says biophoton studies of post-mortem states (Nghiem et al.; Xu, Borjigin et al.) open measurable
+    parameters physically linked to the tukdam line and to gamma dynamics of the dying brain, and that turning them into a
+    research programme with its own primary hypotheses is only pointed to, not done.
+  claim_ru: Статья говорит, что биофотонные исследования посмертных состояний (Nghiem et al.; Xu, Borjigin et al.) открывают
+    для измерения параметры, физически связанные с линией tukdam и с гамма-динамикой умирающего мозга, а превращение их в
+    исследовательскую программу с собственными гипотезами лишь указано, но не выполнено.
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: nghiem-biophoton
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:548
+    quote: Работы Nghiem et al. [ 181]
+    relation: supports
+  - source: xu-borjigin-gamma
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:549
+    quote: Xu, Borjigin et al. [ 182]
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:554
+    quote: настоящий обзор только указывает
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-lim-formalisation
+  claim_en: The article says the network model (section 5), the stratified ontology (section 7) and the Sephiroth-tree cycle
+    model (section 7.4) admit a category-theoretic and topological description, that the work is under way in parallel, and
+    that it is deliberately not included.
+  claim_ru: Статья говорит, что сетевая модель (§ 5), стратифицированная онтология (§ 7) и модель цикла через Древо Сефирот
+    (§ 7.4) допускают теоретико-категорное и топологическое описание, что работа ведётся параллельно и в обзор сознательно
+    не включена.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:559
+    quote: допускают теоретико-категорное и топологическое описание
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-lim-quantum-word
+  claim_en: The article admits that the word 'quantum' in the interdisciplinary literature is often an underspecified label;
+    where its own language points to concrete constructions (Orch-OR, Bohm's implicate order, the biocentric position, QED
+    domains of structured water) the original wording is kept, and a systematic lexical edit tying each use to a specific
+    theoretical frame is left as a separate task.
+  claim_ru: Статья признаёт, что слово «квантовый» в междисциплинарной литературе нередко работает как недостаточно специфицированный
+    ярлык; где её язык отсылает к конкретным конструкциям (Orch-OR, импликативный порядок Бома, биоцентрическая позиция, QED-домены
+    структурированной воды), исходные формулировки сохранены, а систематическая лексическая редакция с привязкой каждого употребления
+    к теоретической рамке оставлена отдельной задачей.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:564
+    quote: в современной междисциплинарной литературе оно неред- ко работает как недостаточно специфицированный ярлык
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:569
+    quote: исходные формулировки сохранены
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-conclusion-five-contours
+  claim_en: The conclusion says reincarnation was treated as a cross-disciplinary question admitting at least five independent
+    but complementary descriptive contours, none of them asserted as the only correct one.
+  claim_ru: Заключение говорит, что реинкарнация рассмотрена как кросс-дисциплинарная постановка вопроса, допускающая не менее
+    пяти самостоятельных, но взаимодополнительных контуров описания, ни один из которых не утверждён как единственно верный.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:579
+    quote: ни один из этих контуров мы не утвердили в качестве единственно правильного
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-conclusion-coherence-argument
+  claim_en: The article argues that the very possibility of describing the phenomenon coherently from five sides, using open
+    scientific, academic and state sources, indicates that the problem contains structurally stable material worth further
+    scientific discussion.
+  claim_ru: Статья доказывает, что сама возможность связно и непротиворечиво описать феномен с пяти сторон на открытых научных,
+    академических и государственных источниках говорит о том, что в основании проблематики есть структурно-устойчивый материал,
+    заслуживающий дальнейшего научного обсуждения.
+  type: opinion
+  polarity: null
+  scope_en: An argument from internal coherence of the description; the article gives no external test for it.
+  scope_ru: Аргумент от внутренней связности описания; внешней проверки статья не даёт.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:584
+    quote: говорит о том, что в основании рассматриваемой пробле- матики действительно содержится структурно-устойчивый материал
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the conclusion does not draw from coherent description from five sides that the
+    problem contains structurally stable material.
+  falsifiable_by_ru: Запись неверна, если заключение не выводит из связного описания с пяти сторон наличие структурно-устойчивого
+    материала.
+  alternatives_en:
+  - A coherent description can be built from mutually consistent but unsupported premises, so coherence alone does not show
+    that the material is real; this is the authors' argument, recorded as an opinion.
+  alternatives_ru:
+  - Связное описание можно построить из согласованных, но не подкреплённых посылок, поэтому связность сама не показывает реальности
+    материала; это аргумент авторов, записанный как мнение.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect1-basis
+  claim_en: The conclusion says Aspect 1 reinterprets reincarnation narratives as 'overflow' and 'underflow' effects between
+    individual psyche and archetypal unconscious, and rests mainly on classic false-memory data, epigenetic effects of transgenerational
+    trauma and the Stevenson-Tucker programme.
+  claim_ru: Заключение говорит, что Аспект 1 переосмысляет реинкарнационные нарративы как эффекты «перелива» и «недолива»
+    во взаимодействии индивидуальной психики с архетипическим бессознательным и опирается на классические данные о ложной
+    памяти, эпигенетические эффекты трансгенерационной травмы и программу Стивенсона-Тукера.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: loftus-1995
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:592
+    quote: на классические данные о ложной памяти [23]
+    relation: supports
+  - source: dias-ressler-2014-parental-olfactory
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:593
+    quote: на эпигенетические эффекты трансге- нерационной травмы [21, 24]
+    relation: supports
+  - source: yehuda-2016-holocaust-fkbp5
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:591
+    quote: трансге- нерационной травмы [21, 24]
+    relation: supports
+  - source: stevenson-1987-children-previous-lives
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:594
+    quote: на стивенсоновско-тукерскую программу [2, 7]
+    relation: supports
+  - source: tucker-2013-return-to-life
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:594
+    quote: стивенсоновско-тукерскую программу [2, 7]
+    relation: supports
+  independence:
+    independent_sources: 5
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect1-support-moderate
+  claim_en: The article rates empirical support for Aspect 1 as moderate and leaves open the specific explanatory power of
+    the archetypal frame relative to narrative alternatives.
+  claim_ru: Статья оценивает эмпирическую поддержку Аспекта 1 как умеренную и оставляет открытым вопрос о специфической объясняющей
+    силе архетипической рамки относительно нарративных альтернатив.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:595
+    quote: уровень эмпирической поддержки здесь умеренный
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect2-frame
+  claim_en: The conclusion says Aspect 2 places the discussion in a horizon of quantum-biological, epigenetic and holographic
+    models of an information carrier, explicitly limits the cognitome of K. V. Anokhin to a single brain and leaves the interbrain
+    loop as a separate theoretical step.
+  claim_ru: Заключение говорит, что Аспект 2 помещает обсуждение в горизонт квантово-биологических, эпигенетических и голографических
+    моделей информационного носителя, явно ограничивает когнитом К. В. Анохина пределами одного мозга и оставляет межмозговой
+    контур самостоятельным теоретическим шагом.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hameroff-penrose-2014-orch-or
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:603
+    quote: квантово-биологических, эпигенетиче- ских и голографических моделей информационного носите- ля [18, 27, 28, 17]
+    relation: supports
+  - source: anokhin-2021
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:605
+    quote: явно ограничивая когнитом К. В. Анохи- на [30]
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-tukdam-divergence
+  claim_en: The conclusion says that for tukdam (cited [37]-[43]) an observed divergence from the thanatological norm is recorded,
+    with strict authorial discipline of wording and explicit caveats on equipment sensitivity, and rates this strand as TIER
+    1 empirical support with interpretation kept open.
+  claim_ru: Заключение говорит, что для tukdam (ссылки [37]-[43]) зафиксировано наблюдаемое расхождение с танатологической
+    нормой при строгой дисциплине формулировок и явных оговорках о чувствительности оборудования, и оценивает этот сюжет как
+    эмпирическую поддержку TIER 1 при открытой интерпретации.
+  type: observation
+  polarity: null
+  scope_en: The meaning of 'TIER 1' is not defined on these pages. The cited field EEG study is a null-result report (no detectable
+    EEG after death declaration); the 'divergence' is the delayed decomposition of a forensic study.
+  scope_ru: Значение «TIER 1» на этих страницах не определено. Цитируемое полевое ЭЭГ-исследование — отчёт о нулевом результате
+    (нет регистрируемой ЭЭГ после объявления смерти); «расхождение» — задержка разложения из судебно-медицинской работы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tidwell-2024-tukdam-decomposition
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:610
+    quote: зафиксировано наблюдаемое расхож- дение с танатологической нормой
+    relation: supports
+  - source: lott-2021-tukdam-eeg
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:611
+    quote: при сохранении строгой авторской дисциплины формулировок и явных оговорок относительно чувствительности оборудования
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:611
+    quote: уровень эм- пирической поддержки этого сюжета TIER 1
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect3-asrp-attribution
+  claim_en: The conclusion says Aspect 3 develops a network model in which reincarnation is a reconnection to a supra-individual
+    network architecture of experience; the single-brain part is supported by IIT [29] and the cognitome [30], while the interbrain
+    distributed loop is attributed to the ASRP cycle hypothesis (Banchenko et al. [46], also a 2023-2024 series), with its
+    empirical status hedged.
+  claim_ru: Заключение говорит, что Аспект 3 развивает сетевую модель, в которой реинкарнация — переподключение к надындивидуальной
+    сетевой архитектуре опыта; индивидуально-мозговая часть поддержана IIT [29] и когнитомом [30], а межмозговой распределённый
+    контур атрибутирован цикл-гипотезе ASRP (Banchenko et al. [46], серия 2023-2024) с оговорками о её эмпирическом статусе.
+  type: review-statement
+  polarity: null
+  scope_en: The interbrain contour rests on the authors' own prior publications; the cited [46] is printed as a paper on forecasting
+    events.
+  scope_ru: Межмозговой контур держится на прежних публикациях самих авторов; цитируемая [46] напечатана как работа о прогнозировании
+    событий.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: tononi-2008-integrated-information
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:620
+    quote: получает теоретическую поддерж- ку в IIT [ 29] и в когнитоме [ 30]
+    relation: supports
+  - source: asrp-forecasting-banchenko-technology-2024
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:622
+    quote: корректно ат- рибутирован цикл-гипотезе ASRP (Banchenko et al. [ 46]
+    relation: supports
+  - source: banchenko-dream-sync-2023
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:624
+    quote: см. также серию работ 2023–2024
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect3-open-operationalisation
+  claim_en: The article says that operationalising testable distinguishing predictions of the interbrain cycle hypothesis
+    remains open, and that the plan is moved to a separate preregistered study [47].
+  claim_ru: Статья говорит, что операционализация проверяемых отличительных предсказаний межмозговой цикл-гипотезы остаётся
+    открытой, а план вынесен в отдельное предрегистрированное исследование [47].
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:625
+    quote: Открытым остаётся во- прос об операционализации проверяемых отличительных предсказаний этой гипотезы
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect4-literature
+  claim_en: The conclusion says Aspect 4 draws on academic UAP literature, an empirical comparison of near-death and UAP-encounter
+    experiences, and state-documented material on biological injuries explicitly separated from any claim about consciousness;
+    the Russian theoretical strand is kept apart from memoir-grade Russian UAP literature.
+  claim_ru: Заключение говорит, что Аспект 4 включает академическую UAP-литературу, эмпирическое сравнение NDE и UAP-встреч
+    и государственно-документированный материал о биологических травмах, явно отделённый от утверждений о феноменах сознания;
+    российский теоретический контур отделён от российской UAP-литературы уровня мемуаров.
+  type: review-statement
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: vallee-1969-passport-magonia
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:628
+    quote: включает в обсуждение академическую UAP-литературу [ 48, 49, 50,
+    relation: supports
+  - source: ring-1992-omega-project
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:633
+    quote: '[ 51, 52] и государственно-документированный материал о биологических травмах'
+    relation: supports
+  - source: dia-dird-26
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:633
+    quote: государственно-документированный материал о биологических травмах [ 58]
+    relation: supports
+  - source: kaznacheev-1992
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:637
+    quote: литературы memoir-grade [ 57, 26]
+    relation: supports
+  independence:
+    independent_sources: 4
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect4-no-extraction
+  claim_en: The article says the most significant result of Aspect 4 is not a claim that 'extraction of consciousness' is
+    real (which, it says, is not recorded in open academic circulation, see section 6.5) but that NDE and UAP data admit one
+    phenomenological description which raises the question of rethinking time and what survives biological death, citing [52].
+  claim_ru: Статья говорит, что самый существенный итог Аспекта 4 — не утверждение реальности «извлечения сознания» (которое,
+    по тексту, в открытом академическом обороте не зафиксировано, см. § 6.5), а то, что данные NDE и UAP допускают единое
+    феноменологическое описание, ставящее вопрос о переосмыслении времени и состава того, что переживает биологическую смерть,
+    со ссылкой на [52].
+  type: observation
+  polarity: negative
+  scope_en: Reference [52] is printed with a title on near-death experiences and past-life memory claims; whether it covers
+    UAP encounters is for a verifier to check.
+  scope_ru: Ссылка [52] напечатана с названием о околосмертных переживаниях и утверждениях о памяти прошлых жизней; охватывает
+    ли она UAP-встречи, должен проверить верификатор.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:639
+    quote: которое в открытом академическом обороте не зафиксировано
+    relation: supports
+  - source: greyson-2022-nde-past-life-memories
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:641
+    quote: допускают единое феноменологи- ческое описание
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-savin-source-status
+  claim_en: The reference entry for a public video interview of a Russian general (cited for time codes on a 'Setka' programme,
+    hypnotic past-life regression experiments and a holographic energy-information medium) says the source has the status
+    of a public self-report and that primary protocols and archive materials are not in open reviewed circulation.
+  claim_ru: Запись списка о публичном видео-интервью российского генерала (цитируются тайм-коды о программе «Сетка», гипнотических
+    экспериментах с регрессией в прошлые жизни и голографической энерго-информационной среде) говорит, что источник имеет
+    статус публичного самоотчёта, а первичные протоколы и архивные материалы не введены в открытый рецензируемый оборот.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: savin-video-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:783
+    quote: Источник имеет статус публичного самоотчё- та
+    relation: supports
+  - source: savin-video-2017
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:784
+    quote: первичные протоколы и архивные материалы не введены в открытый рецензируемый оборот
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect5-speculative
+  claim_en: 'The article says Aspect 5 is separated in epistemic status from all others: its multi-dimensional stratified
+    ontology makes no empirical claim, proposes no experimentally testable statement, and its only declared function is to
+    give a coherent ontological horizon in which the findings of Aspects 1-4 can be seen as complementary.'
+  claim_ru: 'Статья говорит, что Аспект 5 принципиально отделён по эпистемическому статусу от остальных: его многомерно-стратифицированная
+    онтология не претендует на эмпирическое утверждение, не предлагает экспериментально проверяемого положения, а её единственная
+    заявленная функция — дать внутренне согласованный онтологический горизонт, в котором находки Аспектов 1-4 рассматриваются
+    как взаимодополнительные.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: The only declared function is internal coherence, not explanation or prediction.
+  scope_ru: Единственная заявленная функция — внутренняя согласованность, а не объяснение или предсказание.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:648
+    quote: не претендует на эмпириче- ское утверждение и не предлагает экспериментально прове- ряемого положения
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:651
+    quote: предоставить внутренне согласованный онтологический го- ризонт
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the conclusion claims empirical or testable status for the stratified ontology.
+  falsifiable_by_ru: Запись неверна, если заключение заявляет для стратифицированной онтологии эмпирический или проверяемый
+    статус.
+  alternatives_en:
+  - Presented as a horizon, not a claim; yet the other aspects are read within it, which a reader may weigh differently.
+  alternatives_ru:
+  - Подана как горизонт, а не утверждение; но остальные аспекты читаются внутри неё, что читатель может оценить иначе.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect5-academic-frame
+  claim_en: The article says the section 7 constructions can be embedded, without leaving open reviewed literature, in active-inference
+    and Markov-blanket models of the biosphere, including a formalised reading of Gaia as an agent with a Markov blanket [60].
+  claim_ru: Статья говорит, что построения § 7 могут быть встроены, не выходя за пределы открытой рецензируемой литературы,
+    в модели active inference и Markov blanket ecology биосферы, включая формализованную в [60] интерпретацию Геи как агента
+    с марковским одеялом.
+  type: review-statement
+  polarity: null
+  scope_en: The cited works are on Markov blankets and active inference in ecology; that they accommodate the section 7 ontology
+    is the article's reading.
+  scope_ru: Цитируемые работы касаются марковских одеял и active inference в экологии; что они вмещают онтологию § 7, — прочтение
+    статьи.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: rubin-2020-future-climates-markov-blankets
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:657
+    quote: модели active inference и Markov blanket ecology биосферы
+    relation: supports
+  - source: friston-2019-free-energy-particular-physics
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:658
+    quote: '[ 60, 61, 62, 63, 66]'
+    relation: supports
+  - source: rubin-2020-future-climates-markov-blankets
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:659
+    quote: интерпретация Г еи как агента с марковским одеялом
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-aspect5-disclaimer
+  claim_en: The article says esoteric terms are kept in the authors' original wording under one disclaimer, placed at the
+    start of section 7 to separate it from the reviewed empirical material, and each subsection restates its speculative status.
+  claim_ru: Статья говорит, что эзотерические термины сохранены в исходной формулировке авторской модели под общим дисклеймером,
+    помещённым в начале § 7 для отделения от рецензируемого эмпирического материала, и каждый подраздел повторно фиксирует
+    свой спекулятивный статус.
+  type: epistemic-stance
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:662
+    quote: в начале раздела помещён обязательный дисклеймер, отделя- ющий эту часть текста от рецензируемого эмпирического
+      материала
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-next-prereg-hyperbolic
+  claim_en: The article says the authors' next line is a preregistered study of biophysical effects of hyperbolic fields on
+    biological samples [47], which operationalises 'hypothesis 2' of the Banchenko cycle and whose empirical results will
+    be published in a form allowing independent verification.
+  claim_ru: Статья говорит, что следующая линия авторов — предрегистрированное исследование биофизических эффектов гиперболических
+    полей на биологические образцы [47], операционализирующее «гипотезу 2» цикла Banchenko, результаты которого будут опубликованы
+    в форме, допускающей независимую проверку.
+  type: prediction
+  polarity: null
+  scope_en: 'A plan, not a result: the article shows no data from this study.'
+  scope_ru: 'План, а не результат: данных этого исследования в статье нет.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: osf-chrono-framework-prereg
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:669
+    quote: предрегистрированное исследование биофизических эф- фектов гиперболических полей на биологические образ- цы [ 47]
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:671
+    quote: операционализуется гипотеза 2 цикла Banchenko и сами эмпирические результаты будут опуб- ликованы в форме, допускающей
+      независимую проверку
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-prereg-47-descriptions
+  claim_en: 'Reference [47] is described three ways: as the separate preregistered study that holds the plan for distinguishing
+    predictions of the interbrain hypothesis, as a preregistered study of biophysical effects of hyperbolic fields on biological
+    samples, and in the reference list as an OSF preregistration titled as a framework for temporal regulation in human physiology.'
+  claim_ru: 'Ссылка [47] описана тремя способами: как отдельное предрегистрированное исследование с планом отличительных предсказаний
+    межмозговой гипотезы, как предрегистрированное исследование биофизических эффектов гиперболических полей на биологические
+    образцы и в списке литературы — как предрегистрация OSF с названием о рамке темпоральной регуляции в физиологии человека.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The descriptions may be compatible if the registration covers several aims; another document of this corner calls
+    the same registration a framework registration.
+  scope_ru: Описания могут сочетаться, если регистрация охватывает несколько целей; другой документ этого корпуса называет
+    ту же регистрацию рамочной.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:627
+    quote: соответствующий план си- стематически вынесен в отдельное предрегистрированное исследование [47]
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:669
+    quote: предрегистрированное исследование биофизических эф- фектов гиперболических полей на биологические образ- цы [ 47]
+    relation: supports
+  - source: osf-chrono-framework-prereg
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:878
+    quote: Хроно- регуляторная и биохрональная терапия
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-further-lines
+  claim_en: 'The authors name further parallel lines of work: a separate paper on the contact-anomalous contour (Aspect 4)
+    separating biological, phenomenological and speculative layers; a more detailed formal network model contrasting intra-brain
+    and inter-brain versions; and formal modelling of the Sephiroth-tree cycle as a topological or category-theoretic object.'
+  claim_ru: 'Авторы называют дальнейшие параллельные линии работы: отдельную статью о контактно-аномологическом контуре (Аспект
+    4) с разделением биологического, феноменологического и спекулятивного слоёв; более детальную формальную сетевую модель
+    с различением внутримозговой и межмозговой версий; формальное моделирование цикла через Древо Сефирот как топологического
+    или теоретико-категорного объекта.'
+  type: observation
+  polarity: null
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:674
+    quote: Вторая — отдельная самостоятельная работа, посвящённая контактно-аномологическому контуру (Аспект 4)
+    relation: supports
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:682
+    quote: приоритетом на формулирование различи- тельных предсказаний между внутримозговой и межмозго- вой версиями этой
+      архитектуры
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09
+- id: f-reinc21-publication-channel
+  claim_en: The article says its institutional channel of cross-disciplinary expertise is mainly the Division of Perceptual
+    Studies of the University of Virginia and the editorial board of the Journal of Scientific Exploration, and that for publications
+    of the authors' cycle the channel is the authors' own journal ASRP.science, where this article appears as Issue No. 2;
+    on these pages it does not describe any external peer review of itself.
+  claim_ru: Статья говорит, что институциональный канал кросс-дисциплинарной экспертизы — прежде всего DOPS Университета Вирджинии
+    и редакция Journal of Scientific Exploration, а для публикаций авторского цикла собственным каналом служит журнал ASRP.science,
+    в котором эта статья выходит как Issue № 2; на этих страницах она не описывает внешнего рецензирования самой себя.
+  type: review-statement
+  polarity: null
+  scope_en: '''Own channel'' is the article''s wording; no reviewer, review date or review outcome is given on pp 21-28.'
+  scope_ru: «Собственный канал» — формулировка статьи; рецензент, дата и результат рецензирования на с. 21-28 не названы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:693
+    quote: собственным ка- налом является журнал ASRP .science, в котором настоящая статья выходит как Issue № 2
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the printed text names a different channel, issue or an external reviewer for
+    this article.
+  falsifiable_by_ru: Запись неверна, если напечатанный текст называет другой канал, выпуск или внешнего рецензента для этой
+    статьи.
+  alternatives_en:
+  - The PDF says Issue No. 2 while the live site shows Issue 1; the pages do not describe a review process, so the absence
+    of review text is not evidence of no review.
+  alternatives_ru:
+  - PDF говорит Issue № 2, а живой сайт показывает Issue 1; страницы не описывают рецензирование, поэтому отсутствие текста
+    о нём не доказывает отсутствия.
+  assumptions_en:
+  - The text on pages 21-28 of the PDF is the article's text of record.
+  assumptions_ru:
+  - Текст страниц 21-28 PDF — текст статьи, принятый за основу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:2026-12-13:verify-science-documents-b09
+    verified_at: '2026-12-13'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] tier core → raw at assembly (2026-12-13): one core set of at most 12 is chosen for the whole article
+      across its five batch records. The verifier''s pass stands.'
+  external: 'no'
+  as_of: '2026-12-13'
+  checked: '2026-12-13'
+  origin: agent:2026-12-13:run-science-docs-b09

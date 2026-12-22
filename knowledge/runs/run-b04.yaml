@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.2
+run_id: run-b04
+date: '2026-12-13'
+corner: science-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs: []
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b04.yaml
+  sha256: null
+counts:
+  findings: 67
+notes: Writer run; the model is not recorded in `origin`.

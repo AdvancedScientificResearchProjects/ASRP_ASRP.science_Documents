@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b07
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/reincarnation-interdisciplinary-research
+  sha256: null
+outputs:
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b07.yaml
+  sha256: null
+counts:
+  findings_checked: 124
+  passed: 120
+  failed: 4
+  promoted_core: 9
+documents:
+- path: documents/reincarnation-interdisciplinary-research
+  findings_checked: 124
+  passed: 120
+  failed: 4
+  failed_ids:
+  - f-reincpdf-study-may-discover
+  - f-reincpdf-quasi-scientific-label
+  - f-reincpdf-quantum-biology-photosynthesis
+  - f-reincpdf-hyperbolic-theoretical-only
+  promoted_core: 9
+  notes_en: '190/190 quotes verbatim (quote_check 0 errors); locators sit up to 3 lines before the quoted text (inside the
+    checker window). 4 failures are claim-exceeds-quote (writer evaluation added) and stay open. proven set only on own-text
+    findings with source self (44). study-text stays stated. Hypothesis-type rests_on findings were not promoted to core (no
+    falsifiability fields written). Sources part: 52 records, no personal data, no prices or contract terms (author ORCIDs
+    on page 1 not recorded). Article self-description on PDF pp 1-10: Theoretical Article, Issue No 2, May 2026 (metadata
+    says Issue 1, flagged unresolved); no review process of its own is described; it separates peer-reviewed empirical material
+    from speculative Aspect 5.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

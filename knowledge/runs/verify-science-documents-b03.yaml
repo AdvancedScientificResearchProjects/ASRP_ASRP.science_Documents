@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b03
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/chrono-regulatory-hyperbolic-field
+  sha256: null
+outputs:
+- path: knowledge/findings/chrono-regulatory-hyperbolic-field-b03.yaml
+  sha256: null
+counts:
+  findings_checked: 10
+  passed: 8
+  failed: 2
+  promoted_core: 0
+documents:
+- path: documents/chrono-regulatory-hyperbolic-field
+  findings_checked: 10
+  passed: 8
+  failed: 2
+  failed_ids:
+  - f-chb-coi-patent-application
+  - f-chb-publication-date-mismatch
+  promoted_core: 0
+  notes_en: 'All quotes verbatim at locators; 2 failures are claim-exceeds-quote. Sources part: 3 records, no personal data,
+    no prices; resolution probable/unopened is accurate. No core promotion (no document record for b03 yet).'
+notes: Strict default-reject semantic verifier; not the writer of the records.
