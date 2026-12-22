@@ -17,6 +17,10 @@ The repository carries these statements as the authors wrote them; notes on what
 - **001.** The article contains no ethics, consent or conflict-of-interest statement for the pilot (<!--n:a001_n-->77<!--/n--> participants, including children and elderly people), and reports nothing on adverse events. Funding, the authors' ties with the developer of the device and their patent interests are not disclosed in the article. A patent application on the device, KZ 2025/0914.1, was filed on 2025-09-20; its last documented status is of 2025-12-17 ([record](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2025-0914-1.md)). It is an application, not a granted patent. This hub does not record whether any author is an applicant.
 - **Participants' data.** The repository holds no names or contact details of participants or donors. Article 003 contains coded per-donor results and photographs of samples.
 
+**Limits on reuse.** The material for article 001 does not let readers verify ethics review or the basis for children’s participation. Consent for one study does not establish permission for another study or for secondary use. Codes alone do not establish anonymity. Use aggregate results in public summaries.
+
+Do not send potentially identifiable photographs to external AI services without first establishing the basis for processing, the recipient’s role and the terms of handling. Review any past transfer separately without uploading the images again.
+
 ## Medical note
 
 Inspira-X is not a medical device. None of the articles is a clinical validation, and nothing here is medical advice. The breathing protocol in article 001 describes the pilot and is not a recommendation for anyone, including children, elderly people and people with respiratory conditions.
