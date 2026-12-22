@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: verify-science-documents-b06
+date: '2026-12-13'
+corner: science-documents
+step: semantic
+models:
+  verifier: '2026-12-13'
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/inspira-x
+  sha256: null
+- path: documents/reincarnation-interdisciplinary-research
+  sha256: null
+outputs:
+- path: knowledge/findings/inspira-x-b06.yaml
+  sha256: null
+- path: knowledge/findings/reincarnation-interdisciplinary-research-b06.yaml
+  sha256: null
+counts:
+  findings_checked: 34
+  passed: 34
+  failed: 0
+  promoted_core: 1
+documents:
+- path: documents/inspira-x
+  findings_checked: 7
+  passed: 7
+  failed: 0
+  promoted_core: 0
+- path: documents/reincarnation-interdisciplinary-research
+  findings_checked: 27
+  passed: 27
+  failed: 0
+  promoted_core: 1
+notes: Strict default-reject semantic verifier; not the writer of the records. Records about two hub pages that are no longer
+  in the repository were removed on 2026-12-22. 34 findings were checked on 2026-12-13 and 27 remain in the files; the other 7 were dropped later.
