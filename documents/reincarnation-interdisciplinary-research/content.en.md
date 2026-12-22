@@ -5,7 +5,7 @@
 Theoretical Article | Issue No. 2 | May 2026 | DOI: [10.66082/asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)
 
 > **Note:** this file holds the abstract only. The full 34-page text exists in Russian only, as a
-> [PDF](pdf/reincarnation-interdisciplinary-research.ru.pdf).
+> [PDF](pdf/reincarnation-interdisciplinary-research.ru.pdf). Hub note: a self-published theoretical essay; it reports no experiment and is not evidence that reincarnation occurs.
 
 ## Abstract
 

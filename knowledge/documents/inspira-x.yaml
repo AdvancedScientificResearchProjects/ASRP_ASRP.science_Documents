@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+document:
+  id: d-inspira-x-clinical-validation
+  path: documents/inspira-x
+  title_en: 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback'
+  title_ru: 'Клиническая апробация системы Inspira-X: методика коррекции паттернов дыхания с биологической обратной связью'
+  genre: research-report
+  topic: journal-articles
+  thesis_en: A 77-person, 4-week, single-group pilot of the dual-channel biofeedback pneumograph Inspira-X reports improved
+    SpO2, respiratory rate, heart rate, spirometry and quality of life, and the article concludes that Inspira-X outperforms
+    other breathing-correction systems, most of all in the elderly, because real-time visual feedback makes diaphragmatic
+    breathing objectively controlled.
+  thesis_ru: 'Пилот на 77 участниках, 4 недели, одна группа, двухканальный пневмограф с биологической обратной связью Inspira-X:
+    сообщается об улучшении SpO2, частоты дыхания, ЧСС, спирометрии и качества жизни; статья заключает, что Inspira-X превосходит
+    другие системы коррекции дыхания, сильнее всего у пожилых, поскольку визуальная обратная связь в реальном времени делает
+    диафрагмальное дыхание объективно контролируемым.'
+  rests_on:
+  - finding: f-inx-abstract-high-effectiveness
+    relation: supports
+  - finding: f-inx-table1-values
+    relation: supports
+  - finding: f-inx-comparison-better
+    relation: supports
+  - finding: f-inx-elderly-values
+    relation: supports
+  - finding: f-inx-conclusion-best-of-all
+    relation: supports
+  - finding: f-inx-discussion-main-source-of-errors
+    relation: hypothesis_source
+  - finding: f-inx-pilot-observational-design
+    relation: qualifies
+  - finding: f-inx-no-test-shown
+    relation: undermines
+  - finding: f-inx-table4-vs-table1
+    relation: undermines
+  source_base_en: 'The article rests mainly on its own data: a before/after pilot of N=77 reported as means and standard deviations
+    in four tables, with no control group, no named statistical test and no device output (belt trace, chest/abdomen ratio)
+    shown. The Introduction cites five of the 29 listed references ([1], [2], [3], [7], [8]) as background on breathing and
+    mindfulness; none is a study of the device or of the measurements used. The Discussion''s mechanism leans on an unnamed
+    link between breathing and the autonomic nervous system. The article is fair on some points: it labels itself a pilot
+    observational study, words its mechanism as a hypothesis (''most likely'', ''one can hypothesize''), and Table 1''s percent
+    column is arithmetically coherent. It is weaker on others: wording such as ''statistically significant'', ''unattainable''
+    and ''most expressively positive'' is not backed by shown tests or comparison data, and Tables 2-4 contain inconsistencies
+    recorded as findings.'
+  source_base_ru: 'Статья опирается в основном на собственные данные: пилот «до/после» на N=77, средние и стандартные отклонения
+    в четырёх таблицах, без контрольной группы, названного статистического теста и вывода самого устройства (запись пояса,
+    соотношение грудь/живот). Введение цитирует пять из 29 перечисленных источников ([1], [2], [3], [7], [8]) как фон о дыхании
+    и осознанности; ни один не исследует устройство или использованные измерения. Механизм в Обсуждении опирается на неназванную
+    связь дыхания с автономной нервной системой. В статье есть и сильные стороны: она сама называет себя пилотным наблюдательным
+    исследованием, формулирует механизм как гипотезу («скорее всего», «можно предположить»), процентный столбец таблицы 1
+    арифметически согласован. Слабее другое: формулировки «статистически значимое», «недостижимое», «наиболее выраженное»
+    не подкреплены показанными тестами или данными сравнения, а в таблицах 2-4 есть несогласованности, записанные как выводы.'
+  author_en: Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin
+  author_ru: Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/chrono-regulatory-hyperbolic-field
+    relation: related
+    note_en: Same journal and same ASRP author group (Banchenko, Kapustin) in the journal's issue sequence; no textual link.
+    note_ru: Тот же журнал и та же группа авторов ASRP (Banchenko, Kapustin) в нумерации выпусков журнала; текстовой связи
+      нет.
+    evidence: thematic
+  links_research:
+  - target: inspira-x:(private finding)
+    relation: disputed_by
+    strength: unknown
+  - target: research-hub:(private finding)
+    relation: disputed_by
+    strength: unknown
+  - target: inspira-x:(private finding)
+    relation: qualifies
+    strength: unknown
+  links_other_hubs:
+  - target: 'product: Inspira-X biofeedback pneumograph'
+    relation: promotes
+    note_en: The article presents the product's results; the text declares no conflict of interest.
+    note_ru: Статья представляет результаты продукта; конфликт интересов в тексте не заявлен.
+  open_questions_en:
+  - Which participants and how many are behind Tables 2 and 4, and how were the percent-change columns computed?
+  - Is there a statistical analysis behind the claim of significance, and where is it?
+  - Is any review or ethics approval documented outside the article?
+  open_questions_ru:
+  - Какие участники и сколько их стоит за таблицами 2 и 4, и как считались проценты изменения?
+  - Есть ли статистический анализ за заявлением о значимости и где он?
+  - Задокументированы ли рецензирование или этическое одобрение вне статьи?
+  origin: agent:2026-12-09:run-science-documents-b03

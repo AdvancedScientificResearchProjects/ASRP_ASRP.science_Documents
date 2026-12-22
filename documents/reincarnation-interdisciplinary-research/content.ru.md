@@ -5,7 +5,7 @@
 Theoretical Article | Issue №2 | May 2026 | DOI: [10.66082/asrp-2026-002](https://doi.org/10.66082/asrp-2026-002)
 
 > **Примечание:** этот файл содержит только аннотацию. Полный 34-страничный текст существует только
-> на русском языке, в [PDF](pdf/reincarnation-interdisciplinary-research.ru.pdf).
+> на русском языке, в [PDF](pdf/reincarnation-interdisciplinary-research.ru.pdf). Примечание хаба: самоизданное теоретическое эссе; экспериментов в нём нет, и оно не свидетельствует о существовании реинкарнации.
 
 ## Аннотация
 

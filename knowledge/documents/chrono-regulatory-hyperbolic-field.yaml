@@ -1,0 +1,274 @@
+standard: asrp-knowledge/1.2
+corner: science-documents
+document:
+  id: d-chrono-regulatory-hyperbolic-field
+  path: documents/chrono-regulatory-hyperbolic-field
+  outlet: ASRP.science, Experimental Report, Issue No. 3
+  published: 2026-06
+  url: https://doi.org/10.66082/asrp-2026-003
+  byline_asrp: 'yes'
+  title_en: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three
+    experimental studies)
+  title_ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (сводный отчёт о трёх экспериментальных
+    исследованиях)
+  genre: research-report
+  topic: asrp-research
+  thesis_en: Exposure to the ASRP hyperbolic field may shift the tempo of biological processes in the same direction per channel
+    (CH19 faster, CH21 slower) in blood plasma, yeast and plants; the report presents this as a reproducible but preliminary
+    cross-system signal, not proof, and says its results are partly inconsistent between systems.
+  thesis_ru: Воздействие гиперболического поля ASRP может сдвигать темп биологических процессов в одном направлении по каналам
+    (CH19 быстрее, CH21 медленнее) в плазме крови, дрожжах и растениях; отчёт подаёт это как воспроизводимый, но предварительный
+    межсистемный сигнал, а не доказательство, и сам признаёт частичную несогласованность между системами.
+  rests_on:
+  - finding: f-chrono-plasma-gemini-blinded
+    relation: supports
+  - finding: f-chrono-yeast-ch17-density
+    relation: supports
+  - finding: f-chrono-plasma-order-robust-claim
+    relation: supports
+  - finding: f-chrono-plant-dinov2-92
+    relation: supports
+  - finding: f-chrono-cross-signal-not-proof
+    relation: qualifies
+  - finding: f-chrono-cross-ch19-partly-consistent
+    relation: qualifies
+  - finding: f-chrono-plasma-multiplicity
+    relation: qualifies
+  - finding: f-chrono-yeast-ch19-morphology-not-confirmed
+    relation: undermines
+  - finding: f-chrono-yeast-cycle1-inversion
+    relation: undermines
+  - finding: f-chrono-plant-leakage-pseudoreplication
+    relation: qualifies
+  - finding: f-chrono-context-scale-gap
+    relation: qualifies
+  - finding: f-chrono-emitter-reproduction-precluded
+    relation: qualifies
+  source_base_en: 'The report rests on three ASRP sub-studies (plasma, yeast, plants), four of whose internal reports are
+    cited as GitHub-hosted ASRP reports, and on two OSF preregistrations (one framework-level, one not public). Its own data
+    are image-based readings by language and vision models; plant data are self-reported masses and phone microscopy. 46 external
+    works are cited explicitly for methods and context (pattern formation, weak-field bioeffects, blinding, statistics), none
+    of which tests the ASRP emitter. The emitter''s physics is withheld. The text is candid about limits: unblinded readings
+    flagged as unreliable, multiplicity, pseudoreplication, a scale gap against the radical-pair bound, no ethics record.
+    Not supported: a mechanism, a physical field specification, independent replication.'
+  source_base_ru: 'Отчёт опирается на три подисследования ASRP (плазма, дрожжи, растения), четыре внутренних отчёта которых
+    приведены как отчёты ASRP на GitHub, и на две пререгистрации OSF (рамочную и непубличную). Собственные данные — чтение
+    изображений языковыми и зрительными моделями; по растениям — самоотчётные массы и микроскопия на телефон. Явно цитируются
+    46 внешних работ для методов и контекста (формирование паттернов, биоэффекты слабых полей, слепота, статистика); ни одна
+    не проверяет излучатель ASRP. Физика излучателя скрыта. Текст откровенен об ограничениях: неслепые чтения помечены ненадёжными,
+    множественность, псевдорепликация, разрыв масштабов с границей радикальных пар, нет этической записи. Не подкреплены:
+    механизм, физическая спецификация поля, независимая репликация.'
+  author_en: Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko
+  series: null
+  shielding_en: The text itself says the closed emitter (undisclosed parameters, proprietary channel semantics) precludes
+    independent reproduction from the published data; it states this openly as its principal limitation.
+  shielding_ru: Сам текст говорит, что закрытый излучатель (нераскрытые параметры, проприетарная семантика каналов) исключает
+    независимое воспроизведение по опубликованным данным; это названо открыто главным ограничением.
+  links_internal:
+  - document: documents/inspira-x
+    relation: related
+    note_en: Another ASRP.science journal article (Issue No. 1) by an overlapping author group; no textual link.
+    note_ru: Другая статья журнала ASRP.science (выпуск № 1) пересекающейся группы авторов; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:(private finding)
+    relation: explains
+    strength: unknown
+  - target: research-hub:(private finding)
+    relation: qualifies
+    strength: unknown
+  - target: research-hub:c-unblinded-llm-image-analysis-label-primed
+    relation: explains
+    strength: direct
+    note_en: The report shows and names label priming in unblinded language-model readings.
+    note_ru: Отчёт показывает и называет прайминг метками в неслепых чтениях языковыми моделями.
+    finding: f-chrono-plasma-priming
+  - target: research-hub:c-blind-llm-panels-near-chance-on-field-images
+    relation: explains
+    strength: direct
+    note_en: Most blinded runs (GPT-5, CLIP models) stayed at or below chance, as the report says.
+    note_ru: Большинство слепых прогонов (GPT-5, модели CLIP) остались на уровне случайного или ниже, как говорит отчёт.
+    finding: f-chrono-plasma-gpt5-not-stable
+  - target: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+    relation: disputed_by
+    strength: direct
+    note_en: The report calls the order robust to blinding while using a fixed A/B/C mapping (B = CH19), which the research
+      claim says can mimic channel selection.
+    note_ru: Отчёт называет порядок устойчивым к слепоте, но использует фиксированное соответствие A/B/C (B = CH19), которое,
+      по клейму исследований, может имитировать выбор канала.
+    finding: f-chrono-plasma-order-robust-claim
+  - target: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    relation: explains
+    strength: direct
+    note_en: The report says p = 0.027 is uncorrected and per-field yeast p-values are descriptive.
+    note_ru: Отчёт говорит, что p = 0.027 не скорректировано, а p по полям дрожжей описательные.
+    finding: f-chrono-plasma-multiplicity
+  - target: research-hub:c-percipient-sessions-lack-blinding-and-baseline
+    relation: explains
+    strength: direct
+    note_en: The percipient layer gave chance results with n = 1 and is presented as hypothesis generation only.
+    note_ru: Слой перципиента дал случайные результаты при n = 1 и подан лишь как порождение гипотез.
+    finding: f-chrono-plant-percipient-chance
+  - target: research-hub:(private finding)
+    relation: disputed_by
+    strength: unknown
+  - target: research-hub:c-smartphone-photo-capture-not-standardised
+    relation: same_topic
+    strength: thematic
+    note_en: Plasma and microscopy data are smartphone or phone-through-eyepiece photographs; the report names uncontrolled
+      imaging as a confound.
+    note_ru: Данные по плазме и микроскопии — снимки смартфоном или телефоном через окуляр; отчёт называет неконтролируемую
+      съёмку смешивающим фактором.
+  - target: research-hub:(private finding)
+    relation: same_topic
+    strength: unknown
+  - target: hyperbolic-blood-plasma:t-main
+    relation: explains
+    strength: thematic
+    note_en: The plasma line of the report retells this study's exploratory pilot.
+    note_ru: Линия плазмы в отчёте пересказывает исследовательский пилот этого исследования.
+  - target: hyperbolic-saccharomyces:t-main
+    relation: explains
+    strength: thematic
+    note_en: The yeast line of the report retells this study's analysed batch.
+    note_ru: Линия дрожжей в отчёте пересказывает проанализированную партию этого исследования.
+  - target: hyperbolic-agricultural:t-main
+    relation: explains
+    strength: thematic
+    note_en: The plant part of the report touches the planned trial and pilot layer of this study.
+    note_ru: Часть о растениях в отчёте касается планового испытания и пилотного слоя этого исследования.
+  - target: research-hub:c-smartphone-photo-capture-not-standardised
+    relation: explains
+    strength: direct
+    finding: f-chrono-ru-micro-dataset
+    note_en: Epidermis frames were phone photos through an eyepiece without scale calibration; plasma was smartphone photography.
+    note_ru: Кадры эпидермиса — снимки телефоном через окуляр без калибровки масштаба; плазма снималась смартфоном.
+  - target: research-hub:(private finding)
+    relation: supports
+    strength: unknown
+  - target: hyperbolic-blood-plasma:p-best-llm-run-confounded
+    relation: disputed_by
+    strength: thematic
+    finding: f-chrono4-plasma-robust-claim
+    note_en: The research hub's plasma study reads the best blinded run as confounded by a fixed letter map; the report calls
+      the order robust to blinding.
+    note_ru: Исследование плазмы в исследовательском хабе читает лучший слепой прогон как искажённый фиксированной схемой
+      букв; отчёт называет порядок устойчивым к ослеплению.
+  - target: hyperbolic-saccharomyces:p-ch19-division-not-supported
+    relation: explains
+    strength: direct
+    finding: f-chrono4-yeast-ch19-morphology-null
+    note_en: Both the report and the yeast study say the CH19 division-rate hypothesis is not supported.
+    note_ru: И отчёт, и исследование дрожжей говорят, что гипотеза о скорости деления CH19 не подтверждена.
+  - target: hyperbolic-agricultural:p-no-rct-data
+    relation: supports
+    strength: direct
+    finding: f-chrono4-plants-rct-empty
+    note_en: The report says all 13 cells of the planned trial are empty.
+    note_ru: Отчёт говорит, что все 13 ячеек запланированного испытания пусты.
+  links_other_hubs:
+  - target: 'patent: KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System)'
+    relation: mentions
+    note_en: Names the application as the protection of the exposure system and discloses a conflict of interest around it.
+    note_ru: Называет заявку защитой системы воздействия и раскрывает связанный с ней конфликт интересов.
+  - target: 'school: arcanum12th.education laboratory study (April 2026 cohort)'
+    relation: mentions
+    note_en: The yeast density analysis is attributed to a laboratory study at this site.
+    note_ru: Анализ плотности дрожжей отнесён к лабораторному исследованию на этом сайте.
+  - target: 'journal: ASRP.science Issue No. 3'
+    relation: part_of
+    note_en: The report is published in the journal as Issue No. 3.
+    note_ru: Отчёт опубликован в журнале как выпуск № 3.
+  - target: 'patent application: KZ 2025/1095.1'
+    relation: mentions
+    note_en: Emitter named as covered by the patent application; the report says no patent is issued.
+    note_ru: Излучатель назван охваченным патентной заявкой; отчёт говорит, что патент не выдан.
+  - target: 'OSF registry: gwa9e and vxkum'
+    relation: cites
+    note_en: Two preregistration records, a framework and a non-public one.
+    note_ru: 'Две записи предрегистрации: рамочная и непубличная.'
+  - target: 'journal: ASRP.science Issue 3, DOI 10.66082/asrp-2026-003'
+    relation: part_of
+    note_en: The report is published in the ASRP.science journal, Issue 3.
+    note_ru: Отчёт опубликован в журнале ASRP.science, выпуск 3.
+  - target: 'organisation: ASRP LLP (named as rights holder in the report)'
+    relation: mentions
+    note_en: Named as rights holder of application KZ 2025/1095.1 in the conflict-of-interest section.
+    note_ru: Названа правообладателем заявки KZ 2025/1095.1 в разделе о конфликте интересов.
+  - target: 'preregistration: osf.io/gwa9e'
+    relation: cites
+    note_en: Plasma framework registration, reference [1].
+    note_ru: Рамочная регистрация по плазме, ссылка [1].
+  - target: 'preregistration: osf.io/vxkum'
+    relation: cites
+    note_en: Yeast registration, reference [2].
+    note_ru: Регистрация по дрожжам, ссылка [2].
+  - target: 'patent application: KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System)'
+    relation: cites
+    note_en: The emitter is named as the subject of this application; the report says no patent is granted.
+    note_ru: Излучатель назван предметом этой заявки; отчёт говорит, что патент не выдан.
+  - target: 'journal: ASRP.science, Issue No. 3'
+    relation: part_of
+    note_en: The report describes itself as Issue No. 3 of the journal.
+    note_ru: Отчёт описывает себя как выпуск №3 журнала.
+  open_questions_en:
+  - Do the OSF registrations (osf.io/gwa9e, osf.io/vxkum) fix the primary outcomes before the first data, and are they readable?
+  - Does the fixed A/B/C mapping (B = CH19) in the blinded plasma pass allow a position preference to mimic CH19 selection?
+  - Which plant study do the biomass pilot, microscopy set and trial protocol v8.3 belong to, since none is cited?
+  - Is the journal's review process documented anywhere? The text states none.
+  - Do the two other journal issues cite or relate to this report? No textual link was found.
+  - Does the English text (content.en.md, batch b01) match this Russian text in substance, in particular the limitations paragraph
+    on the unit of replication?
+  - Figure 1 is said (repository note) to show a Groq bar that the text does not name; check against the PDF.
+  - Section 2 says the emitter is protected by a patent and reference [3] lists a patent, while section 11 says only an application
+    exists; a human should decide the wording.
+  - The three plasma passes and the yeast report are internal GitHub reports not opened here; the numbers are the report's
+    own retelling.
+  - 'The plant results (biomass, microscopy, percipient survey) have no reference: which sub-study or report do they come
+    from?'
+  - The report says three experiments are independent, yet they share authors, a protocol and an emitter. In what sense are
+    they independent?
+  - The report gives p = 0.027 for the blinded Gemini result; the research hub's plasma study gives about 0.024 and notes
+    a fixed letter map. Which analysis does each rest on?
+  - Figure content was not recorded; seven figures sit in images/figures and were not read in this run.
+  - Do the ASRP plasma, yeast and plant reports match what this report says about them (reports 4-7 not opened)?
+  - 'Which analysis produced the 78/65/41 clotting frequencies: the abstract says blinded, the body says unblinded.'
+  - Is there any record of ethics approval or donor consent for the plasma line, beyond the report's statement that none was
+    found?
+  - The Russian abstract omits the +55% figure; check whether the Russian PDF differs elsewhere.
+  open_questions_ru:
+  - Фиксируют ли регистрации OSF (osf.io/gwa9e, osf.io/vxkum) первичные исходы до первых данных и читаются ли они?
+  - Позволяет ли фиксированное соответствие A/B/C (B = CH19) в слепом проходе по плазме предпочтению позиции имитировать выбор
+    CH19?
+  - К какому исследованию растений относятся пилот по биомассе, набор микроскопии и протокол испытания v8.3, если ни одно
+    не процитировано?
+  - Задокументирован ли где-либо процесс рецензирования журнала? Текст такого не называет.
+  - Ссылаются ли другие выпуски журнала на этот отчёт или связаны с ним? Текстовой связи не найдено.
+  - Совпадает ли английский текст (content.en.md, пакет b01) с этим русским по существу, в частности абзац об ограничениях
+    про единицу репликации?
+  - По заметке репозитория, на рисунке 1 есть столбец Groq, которого нет в тексте; сверить с PDF.
+  - Раздел 2 говорит, что излучатель защищён патентом, а ссылка [3] называет патент, тогда как раздел 11 говорит только о
+    заявке; формулировку должен решить человек.
+  - Три плазменных прохода и дрожжевой отчёт — внутренние отчёты на GitHub, здесь не открывались; числа — пересказ самого
+    отчёта.
+  - 'Результаты по растениям (биомасса, микроскопия, опрос перципиента) без ссылки: из какого подисследования или отчёта они
+    взяты?'
+  - Отчёт говорит, что три эксперимента независимы, но у них общие авторы, протокол и излучатель. В каком смысле они независимы?
+  - Отчёт даёт p = 0,027 для слепого результата Gemini; исследование плазмы хаба даёт около 0,024 и отмечает фиксированную
+    схему букв. На каком анализе основан каждый результат?
+  - Содержание рисунков не записано; семь рисунков лежат в images/figures и в этом прогоне не читались.
+  - Совпадают ли отчёты ASRP по плазме, дрожжам и растениям с тем, что о них говорит этот отчёт (отчёты 4–7 не открывались)?
+  - 'Какой анализ дал частоты сгустков 78/65/41: аннотация говорит «ослеплённый», текст — «без ослепления».'
+  - Есть ли записи об одобрении этики или согласии доноров по линии плазмы, кроме заявления отчёта, что их не нашли?
+  - В русской аннотации нет цифры +55%; проверить, различается ли русский PDF в других местах.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] merged at assembly (2026-12-13) from the batch records document-chrono-regulatory-hyperbolic-field-b01.yaml,
+      document-b02.yaml, document-chrono-regulatory-hyperbolic-field-b04.yaml, document-chrono-regulatory-hyperbolic-field-b05.yaml;
+      links and open questions are their union. [assemble] links_research to hyperbolic-saccharomyces:p-ch19-division-not-supported:
+      supports → explains (K22: the report retells ASRP research). [assemble] open questions at assembly: batch-process items
+      answered by the merge and duplicates across batch records removed.'
+  as_of: '2026-12-13'
+  origin: agent:2026-12-13:run-science-documents-b01
