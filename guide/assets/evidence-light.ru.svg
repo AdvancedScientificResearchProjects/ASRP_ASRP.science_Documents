@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 576" width="1200" height="576" role="img" aria-labelledby="t d" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, Segoe UI, sans-serif">
+<title id="t">Что заявлено и что показано</title>
+<desc id="d">001 · Inspira-X: заявляет: Статистически значимое улучшение, лучше других методов дыхания; показывает: Средние «до» и «после» в одной группе, N=77, 4 недели. Не медицинское изделие; не хватает: Группы сравнения, статистического теста, заявлений об этике, согласии и конфликте интересов. 002 · Реинкарнация: заявляет: Научная парадигма для изучения реинкарнации; показывает: Обзорное эссе; по его словам, однозначных эмпирических доказательств нет; не хватает: Эксперимента и полного текста на английском. 003 · Гиперболическое поле: заявляет: Направленный отклик в плазме и дрожжах; показывает: Плазма: один ослеплённый детектор, p = 0,027 до поправки. Дрожжи: 2 цикла из 3, 1 обратный. Растения: вывод не подтверждающий. «Не доказательство»; не хватает: Значимости после поправки, записей об этике и согласии, внешнего повторения.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFD"/><stop offset="1" stop-color="#EAF1FA"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="574" rx="18" fill="url(#g)" stroke="#C3D0E4"/>
+<text x="40" y="54" font-size="26" fill="#0B1220" text-anchor="start" font-weight="700">Что заявлено и что показано</text>
+<text x="260" y="92" font-size="14" fill="#45556F" text-anchor="start" font-weight="700" letter-spacing="1">ЗАЯВЛЯЕТ</text>
+<text x="560" y="92" font-size="14" fill="#45556F" text-anchor="start" font-weight="700" letter-spacing="1">ПОКАЗЫВАЕТ</text>
+<text x="860" y="92" font-size="14" fill="#45556F" text-anchor="start" font-weight="700" letter-spacing="1">НЕ ХВАТАЕТ</text>
+<rect x="40" y="106" width="1120" height="118.4" rx="12" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.5"/>
+<text x="60" y="140.95" font-size="17" fill="#0369A1" text-anchor="start" font-weight="700">001 · Inspira-X</text>
+<text x="260" y="139.6" font-size="16" fill="#0B1220" text-anchor="start">Статистически значимое</text>
+<text x="260" y="161.2" font-size="16" fill="#0B1220" text-anchor="start">улучшение, лучше других</text>
+<text x="260" y="182.8" font-size="16" fill="#0B1220" text-anchor="start">методов дыхания</text>
+<text x="560" y="139.6" font-size="16" fill="#0B1220" text-anchor="start">Средние «до» и «после» в</text>
+<text x="560" y="161.2" font-size="16" fill="#0B1220" text-anchor="start">одной группе, N=77, 4 недели.</text>
+<text x="560" y="182.8" font-size="16" fill="#0B1220" text-anchor="start">Не медицинское изделие</text>
+<text x="860" y="139.6" font-size="16" fill="#0B1220" text-anchor="start">Группы сравнения,</text>
+<text x="860" y="161.2" font-size="16" fill="#0B1220" text-anchor="start">статистического теста,</text>
+<text x="860" y="182.8" font-size="16" fill="#0B1220" text-anchor="start">заявлений об этике, согласии</text>
+<text x="860" y="204.4" font-size="16" fill="#0B1220" text-anchor="start">и конфликте интересов</text>
+<rect x="40" y="236.4" width="1120" height="96.8" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+<text x="60" y="271.35" font-size="17" fill="#4F46E5" text-anchor="start" font-weight="700">002 ·</text>
+<text x="60" y="294.3" font-size="17" fill="#4F46E5" text-anchor="start" font-weight="700">Реинкарнация</text>
+<text x="260" y="270" font-size="16" fill="#0B1220" text-anchor="start">Научная парадигма для</text>
+<text x="260" y="291.6" font-size="16" fill="#0B1220" text-anchor="start">изучения реинкарнации</text>
+<text x="560" y="270" font-size="16" fill="#0B1220" text-anchor="start">Обзорное эссе; по его словам,</text>
+<text x="560" y="291.6" font-size="16" fill="#0B1220" text-anchor="start">однозначных эмпирических</text>
+<text x="560" y="313.2" font-size="16" fill="#0B1220" text-anchor="start">доказательств нет</text>
+<text x="860" y="270" font-size="16" fill="#0B1220" text-anchor="start">Эксперимента и полного</text>
+<text x="860" y="291.6" font-size="16" fill="#0B1220" text-anchor="start">текста на английском</text>
+<rect x="40" y="345.2" width="1120" height="204.8" rx="12" fill="#FFFFFF" stroke="#92600A" stroke-width="1.5"/>
+<text x="60" y="380.15" font-size="17" fill="#92600A" text-anchor="start" font-weight="700">003 ·</text>
+<text x="60" y="403.1" font-size="17" fill="#92600A" text-anchor="start" font-weight="700">Гиперболическое</text>
+<text x="60" y="426.05" font-size="17" fill="#92600A" text-anchor="start" font-weight="700">поле</text>
+<text x="260" y="378.8" font-size="16" fill="#0B1220" text-anchor="start">Направленный отклик в</text>
+<text x="260" y="400.4" font-size="16" fill="#0B1220" text-anchor="start">плазме и дрожжах</text>
+<text x="560" y="378.8" font-size="16" fill="#0B1220" text-anchor="start">Плазма: один ослеплённый</text>
+<text x="560" y="400.4" font-size="16" fill="#0B1220" text-anchor="start">детектор, p = 0,027 до</text>
+<text x="560" y="422" font-size="16" fill="#0B1220" text-anchor="start">поправки.</text>
+<text x="560" y="443.6" font-size="16" fill="#0B1220" text-anchor="start">Дрожжи: 2 цикла из 3,</text>
+<text x="560" y="465.2" font-size="16" fill="#0B1220" text-anchor="start">1 обратный.</text>
+<text x="560" y="486.8" font-size="16" fill="#0B1220" text-anchor="start">Растения: вывод не</text>
+<text x="560" y="508.4" font-size="16" fill="#0B1220" text-anchor="start">подтверждающий.</text>
+<text x="560" y="530" font-size="16" fill="#0B1220" text-anchor="start">«Не доказательство»</text>
+<text x="860" y="378.8" font-size="16" fill="#0B1220" text-anchor="start">Значимости после поправки,</text>
+<text x="860" y="400.4" font-size="16" fill="#0B1220" text-anchor="start">записей об этике и согласии,</text>
+<text x="860" y="422" font-size="16" fill="#0B1220" text-anchor="start">внешнего повторения</text>
+</svg>
