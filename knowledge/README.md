@@ -10,7 +10,7 @@ Inspira-X is not a medical device. No article here is a clinical validation, and
 |---|---|
 | Document records (`documents/`) | 3: 2 research reports, 1 hypothesis essay |
 | Findings (`findings/`, one file per extraction batch) | 730 (33 core, 697 raw) |
-| Record status | 323 proven, 386 stated, 21 open |
+| Record status | 323 documented, 386 stated, 21 open |
 | Basis | 392 study-text, 304 own-text, 34 own-data |
 | Sources (`sources.yaml`) | 456, merged from 676 written. Resolution: 265 resolved, 141 probable, 50 unresolved |
 | Hub claims (`claims.yaml`) | 8: 7 hold as worded, 1 awaits its check |
@@ -29,9 +29,9 @@ Check: `python3 tools/check_knowledge.py .` (add `--corners` to resolve links to
 3. **Assembly**: a hub-specific pre-merge merged the batch records into one record per document and kept one core set per document. Then `run/assemble.py` merged duplicate sources, applied the mechanical fixes and wrote the runs and the manifest. A privacy sweep followed.
 4. **Hub level**: `claims.yaml` and `hub.md` hold the cross-document claims, each checked against its members.
 
-## What `proven` means here
+## What *documented* (stored as `proven`) means here
 
-There are two axes. `record_status` says whether the **record** is right. `evidence_level` (E0–E4) says how strong the **claim** is. For `own-text` and `own-data`, `proven` means only that the document really says this, as confirmed by a verifier who did not write the record. It does not mean the claim is true: no finding here is above E1. A retelling (`study-text`), for example the chrono report retelling the ASRP plasma and yeast reports, is never `proven`.
+There are two axes. `record_status` says whether the **record** is right. `evidence_level` (E0–E4) says how strong the **claim** is. For `own-text` and `own-data`, *documented* means only that the document really says this, as confirmed by a verifier who did not write the record. It does not mean the claim is true: no finding here is above E1. A retelling (`study-text`), for example the chrono report retelling the ASRP plasma and yeast reports, is never *documented*. The data keeps the value `proven`.
 
 ## Locators
 

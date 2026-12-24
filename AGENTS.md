@@ -9,7 +9,7 @@ Entry point for any agent or person who opens this repository. It holds the arti
 - Quote an article together with its caveat (`articles[].caveat` in `metadata.yaml`).
 - Never write "peer-reviewed", "proven" or "clinically validated" about these articles. Inspira-X is not a medical device.
 - Patent items are applications, not granted patents.
-- In `knowledge/`, `proven` means that the document really says the sentence, not that the sentence is true.
+- In `knowledge/`, *documented* (stored as `proven`) means that the document really says the sentence, not that the sentence is true.
 
 ## Changing
 
