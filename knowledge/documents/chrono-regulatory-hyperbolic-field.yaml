@@ -71,10 +71,10 @@ document:
     note_ru: Другая статья журнала ASRP.science (выпуск № 1) пересекающейся группы авторов; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: explains
     strength: unknown
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
     strength: unknown
   - target: research-hub:c-unblinded-llm-image-analysis-label-primed
@@ -109,7 +109,7 @@ document:
     note_en: The percipient layer gave chance results with n = 1 and is presented as hypothesis generation only.
     note_ru: Слой перципиента дал случайные результаты при n = 1 и подан лишь как порождение гипотез.
     finding: f-chrono-plant-percipient-chance
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
     strength: unknown
   - target: research-hub:c-smartphone-photo-capture-not-standardised
@@ -119,7 +119,7 @@ document:
       imaging as a confound.
     note_ru: Данные по плазме и микроскопии — снимки смартфоном или телефоном через окуляр; отчёт называет неконтролируемую
       съёмку смешивающим фактором.
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
     strength: unknown
   - target: hyperbolic-blood-plasma:t-main
@@ -143,7 +143,7 @@ document:
     finding: f-chrono-ru-micro-dataset
     note_en: Epidermis frames were phone photos through an eyepiece without scale calibration; plasma was smartphone photography.
     note_ru: Кадры эпидермиса — снимки телефоном через окуляр без калибровки масштаба; плазма снималась смартфоном.
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: supports
     strength: unknown
   - target: hyperbolic-blood-plasma:p-best-llm-run-confounded

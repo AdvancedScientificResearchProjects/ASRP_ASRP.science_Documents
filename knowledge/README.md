@@ -44,5 +44,5 @@ There are two axes. `record_status` says whether the **record** is right. `evide
 - `guide/` (the hub's own pages about the journal, ethics and evidence) was not extracted. See `manifest.yaml`.
 - Patent items are recorded as what a document says, for example "an application under examination, no patent granted". They are never a registry fact.
 - Personal data: authors of published works appear as printed bylines. ORCID identifiers were removed from the text extract. There are no e-mails, phone numbers, addresses, prices or contract terms.
-- Links to studies that are not public show only that a link exists, as `<study>:(private finding)`.
+- Links to studies that are not public show only that a link exists, as `<study>:(closed ASRP materials)`.
 - On 2026-12-22 the corner was revised for a public hub: findings that quoted only rewritten hub pages were removed (`runs/run-science-documents-hub-public.yaml`).
