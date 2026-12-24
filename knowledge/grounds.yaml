@@ -27,7 +27,7 @@ marks:
   sha: {en: 'h1:b907c1938a003b04ccc51455b9854f38afb1332a697669a1641880303a7d6645', ru: 'h1:edca75291e29b1fe2bdb4407c0b325ae981c3acab26bee9163b123e13d54e5e7'}
 - id: f-inx-table1-values
   at: documents/inspira-x/content.en.md
-  sha: {en: 'h1:3f45b54ca39cced071add9c606b0dbcbd22082708da4e14afa4963af31620423', ru: 'h1:3f45b54ca39cced071add9c606b0dbcbd22082708da4e14afa4963af31620423'}
+  sha: {en: 'h1:f3ddc0a6ba0082311a8d275fa4719b7e19e97b63db424668ad7658bf91999ebf', ru: 'h1:0021d95e4739a2075af0098d0ea942173077e3eb3a4a19cacc0a51ae3dcce56d'}
 - id: f-inx-interpretation-restructuring
   at: documents/inspira-x/content.en.md
   sha: {en: 'h1:51f9684b3c2cf372925d2aa76d9cdada897b90fdd57276f444ef782c008ef5f9', ru: 'h1:ef82d21321b74ffe6b9b4fe7c36995415c125e9443ee9d59b08448cc00c83bea'}
@@ -126,7 +126,7 @@ marks:
   sha: {en: 'h1:21ee47077eef44285f324cec50d799a70eaec749e8abc14e1ee0186b141e01a1', ru: 'h1:d36acbf5e1a54b95fd7ad2b63e7f94dec8ec9a80bdaae09f49cdad2434c67315'}
 - id: f-chrono-plasma-cv-clot-metrics
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
-  sha: {en: 'h1:9142ffc92bc28b6455396bb50a7ef6177aacc792ee5c63cb3a8ffd77a08d7326', ru: 'h1:20b3f5b5f91687adb8f27bb431589164411eb498442d6ff4ce31d1847b57ca5f'}
+  sha: {en: 'h1:595d51285db9320ac215e633c0d17658cbe92bb4660e9016bb9a6c02a8a1b26c', ru: 'h1:c4426e4bc73e88109adc4edd52f3576118b11e32654b935c55867fb0f2f65dca'}
 - id: f-chrono-plasma-dinov2-classifier
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   sha: {en: 'h1:1e6f6fa8c0acb62c4b583a9efd009822f8d05cbbf73967d24ae9b076da74fbb5', ru: 'h1:1d3385318a3c6e977d108ca2c8c99c748435c4fb9ce5bf4234332d0ab38de0d1'}
@@ -168,7 +168,7 @@ marks:
   sha: {en: 'h1:397f56228144e223f55a100cc8b45cb1b140fc98c75657e8056cebf4667d2d56', ru: 'h1:35a0f053ecd3c0899160cbfb6c1ec3943be9ac0d89ea6dea84ce38e09fa31ab2'}
 - id: f-chrono-plant-photos-no-weight
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
-  sha: {en: 'h1:f4adeec78caa04b5fb9d702f2c0de9bccd1ba300ceafd1dd542e1749902e28e7', ru: 'h1:79f00b7bec84067e952a9253b8d953812260a5649796a1106d72b3edafb23d1c'}
+  sha: {en: 'h1:ada2080d1b6c701d65a2be1b357a101ab5bf24acd909cc30e43e80d6519bedf3', ru: 'h1:9e3161e771bdd9fb6ec884a224b080b0c4de4155a65f773651ee165e3adcdbae'}
 - id: f-chrono4-plants-photos-no-weight
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   sha: {en: 'h1:6cf52aee2817ea9ee273e95fc674f0d136d5d28f040ff53fd66ca5c16276a8db', ru: 'h1:b5e58755a23d089b33fb9c7ce4e40432d82a3597ec13c2a8696f56dfee1e6765'}
@@ -183,7 +183,7 @@ marks:
   sha: {en: 'h1:65214fcc3f001864327b9fd09ceb71bcf861a1ceae4fd810fc2e47b903543b41', ru: 'h1:a0002c40c450aba800734cf3b8f198bb71ad343d7261ea70ad3d5b7675308df2'}
 - id: f-chrono-plant-pattern-metrics
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
-  sha: {en: 'h1:81ce6642bd0cd14908a6311454d82c1be06b3dc7671ebd5e0ce30c2eac1e314b', ru: 'h1:58cfd4cb2e9ea30cb0beaecc55e4c842ea465341527123fe6dcebc07e6c5accd'}
+  sha: {en: 'h1:3c04def64e60083baf403d10c41c1b7159529989809c37ba91c6aced7cab099d', ru: 'h1:185b1593d3b163510e52ce583083c4227b50cf29483f8ef823da6ef9fee9a4d8'}
 - id: f-chrono-plant-blind-llm-chance
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   sha: {en: 'h1:666cf4cfb556c9093d1ed91c25bc5f9cc1f0ec0b4f7eb5f6072c90503e67b324', ru: 'h1:a28c8a6f4c3ac046cf2c763eff7fd93fe779abe394f65b2e33abd82362db8f19'}
@@ -232,19 +232,15 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: relies_on
-    target: memory:pub-inspira-x-validation.c18-validated
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8', ru: null}}
+  - rel: contradicts
+    target: memory:inspira-x.k-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: s-inx-abstract-present-clinical-validation
   at: documents/inspira-x/content.en.md
   kind: claim
   basis: missing
   grounds:
-  - rel: relies_on
-    target: memory:pub-inspira-x-validation.c18-validated
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: contradicts
     target: memory:inspira-x.k-3
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425', ru: null}}
@@ -405,8 +401,8 @@ statements:
   basis: own
   grounds:
   - rel: qualifies
-    target: memory:hyperbolic-blood-plasma.k-thesis
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: null}}
+    target: hyperbolic-blood-plasma:t-main
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: 'h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: s-chr-emitter-patent-protected
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
@@ -420,13 +416,13 @@ statements:
 - id: s-chr-plasma-sample-prep
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-blood-plasma.s-blp-1
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ef11fd1ca5ddf19d760a8e678f51bf9a8bc8ecb606abb3d690ce70edacd67d08', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: 2000 rpm, 5 min centrifugation and pooling.'
+    note_en: 'Not covered: 2000 rpm for 5 min, pooling, the four samples, controls at 1.5 m, CH19 and CH21; only the seven donors are covered.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.oq-blp-1
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:367d913df4f621d3ec0aa60add41df969cfd6ecfe529143516e2964a2bc291c8', ru: null}}
@@ -451,13 +447,13 @@ statements:
 - id: s-chr-yeast-school-cohort
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.imaging-2026-04-19
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3bdf118bf95143e7d919fbdba4f93a5ba60fcd257b986263c0c2557667455f96', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: laboratory arcanum12th.education, cohort, three cycles, method independence.'
+    note_en: 'Not covered: the three cycles, triangulation of density, independence of the methods, the laboratory; only the April 2026 date is covered.'
 - id: s-chr-epidermis-not-overfitting
   at: documents/chrono-regulatory-hyperbolic-field/content.en.md
   kind: claim
@@ -521,10 +517,11 @@ edges:
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-inx-interpretation-restructuring
   grounds:
-  - rel: contradicts
+  - rel: qualifies
     target: memory:pub-inspira-x-validation.text-table-mismatches
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:bb19d66efac07d5b52aed780ea8a653c4d52521094b028e2f42296facc02a7bc', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Only "more than 25%" is concerned: Table 1 gives -24.70 %. The interpretation of ventilation is not addressed.'
 - id: f-inx-elderly-unattainable
   grounds:
   - rel: qualifies
@@ -596,23 +593,9 @@ edges:
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: plant germination part.'
-  - rel: contradicts
-    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: contradicts
-    target: memory:hyperbolic-agricultural.k-no-rct-data
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: qualifies
     target: memory:hyperbolic-agricultural.c21-no-results
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-- id: f-reinc-asrp-rate-not-perception
-  grounds:
-  - rel: contradicts
-    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-reinc21-next-prereg-hyperbolic
   grounds:
@@ -626,24 +609,16 @@ edges:
     target: memory:hyperbolic-blood-plasma.comparative-llm-2026-03-12
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6cfa6d49064389d513050c271b87d52ec3f39484e51232d9ce4df025a016ddc8', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: p = 0.027 and 7 donors.'
+    note_en: 'Not covered: p = 0.027, 7 donors, the 512 px run (47.4 %).'
   - rel: contradicts
     target: memory:hyperbolic-blood-plasma.comparative-llm-p-exact
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9ed61254d0c9e68459c5c06a7af8b2c32fd84092e7a228039312bee9f21135ec', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: qualifies
-    target: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:2c54703a50e2ea5d01a9760775a3030f23229b8d45bfed3df4b9a96fa59e646e', ru: 'h1:d2ee68471ee64755662e5e13f1ceab285c502de24a515e80a03569f8b93e2aa8'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: relies_on
     target: memory:hyperbolic-blood-plasma.s-blp-2
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8c301457f805b7e758a5bc56e8e4f98a742c13877d116dd091a9d5b5432be40d', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: p = 0.027, full resolution, 512px 47.4%.'
-  - rel: qualifies
-    target: memory:hyperbolic-blood-plasma.k-best-llm-run-confounded
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: p = 0.027, 7 donors, full resolution, the 512 px run (47.4 %).'
 - id: f-chrono-yeast-ch17-density
   grounds:
   - rel: relies_on
@@ -652,15 +627,15 @@ edges:
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: consistency across three independent methods.'
   - rel: relies_on
-    target: memory:hyperbolic-saccharomyces.k-density-order
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b1a47d15d371641143e57e571a6f94c39583350b7a260d0067431ce28d0f99b', ru: null}}
+    target: hyperbolic-saccharomyces:p-density-order
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:0b1a47d15d371641143e57e571a6f94c39583350b7a260d0067431ce28d0f99b', ru: 'h1:d775285cc0561c2424cc4a8ef90d03ea1a946b98c6a95e97a17e7ca2d6e46346'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: independence of the methods.'
+    note_en: 'Not covered: independence of the three methods.'
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.c20-n2
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fb5ea8f6c82c792758b80d2579df2203dbaea0b34ead84cd98c98993bec25d61', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: means 205/112 and medians.'
+    note_en: 'Not covered: means and medians, agreement of the three methods, rank in both cycles.'
   - rel: qualifies
     target: memory:hyperbolic-saccharomyces.focus-covaries-recomputed
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:267bf6585540f9646b3d79815de0674225784277826a519301a40ab2153c0a56', ru: null}}
@@ -671,33 +646,15 @@ edges:
     target: memory:hyperbolic-agricultural.s-agr-3
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f07a0db30a17b8282b6d947784614b87deb4aedec59e560d1096615207edee10', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: DINOv2 naming; nucleus prominence +55% and structural orderliness.'
+    note_en: 'Not covered: nucleus prominence +55 %, structural orderliness, and 0.90 after subtracting brightness, magnification and colour.'
   - rel: relies_on
     target: memory:hyperbolic-agricultural.pattern-embedding-2026-07-03
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:86044be98843094a4f0867755fa6bc2d1fd27f8eb6450d7b76716ed5a0c120e1', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: nucleus prominence +55% and structural orderliness.'
+    note_en: 'Not covered: nucleus prominence +55 %, structural orderliness, and 0.90 after subtracting brightness, magnification and colour.'
   - rel: qualifies
     target: memory:hyperbolic-agricultural.reanalysis-classifier
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:210f9f5f2e978f7b07f44339e9e8114b188f6b6c5ca1a28e63288979c68877e0', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-- id: f-chrono-cross-signal-not-proof
-  grounds:
-  - rel: qualifies
-    target: memory:hyperbolic-saccharomyces.k-status-preliminary
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: qualifies
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: qualifies
-    target: memory:hyperbolic-saccharomyces.k-ch19-division-not-supported
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: qualifies
-    target: memory:hyperbolic-agricultural.k-no-rct-data
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-chrono-prereg-claim
   grounds:
@@ -710,10 +667,6 @@ edges:
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c97a72de1763b18f6d99b95ae37c327c76a8d6cbf1ac2b6c60322c526df7df19', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: contradicts
-    target: research-hub:c-preregistration-did-not-fix-analysis-before-data
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:418c9d9bee0e366421936300f68e130da38625987230b69134e1ffed738c2614', ru: 'h1:03dbbdd04946360ce255f9c4f8dab416d4d3d53534c46be3af989ca6a56e40c6'}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: contradicts
     target: memory:hyperbolic-blood-plasma.data-collection-2026-01-24
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e2fc782ec77df4f5b8f0c5b435efec7427881c3f4ff3157f61076c5c87796e7c', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
@@ -723,7 +676,7 @@ edges:
     target: memory:hyperbolic-saccharomyces.protocol-emitter-observable
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9089d4ccf9af11bcc747bc71d7655288ce391b56cbff188eab88ac2cdea12086', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: fixed working zone; same source in plasma and plant studies.'
+    note_en: 'Not covered: channels as software identifiers, the fixed zone and sample positions, the control at 1.5 m; the target is the yeast protocol.'
 - id: f-chrono-plasma-sample-method
   grounds:
   - rel: qualifies
@@ -736,6 +689,7 @@ edges:
     target: memory:hyperbolic-blood-plasma.s-blp-7
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9032a2d6f5e516a38b35ecf0928e88d838a33e2d16809a2ec91464a96f05c8e9', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: Contradicts only "one frame per 5 min".
 - id: f-chrono-plasma-dataset
   grounds:
   - rel: relies_on
@@ -753,6 +707,7 @@ edges:
     target: memory:hyperbolic-blood-plasma.c19-claim
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: the single operator; the target covers "reproduced" only, and memory has refuted it.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.c19-data-unlocated
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1e0f3733df66ed55b90b30adfee212291f71973bc46334fbcf1ebc984cd23e31', ru: null}}
@@ -764,33 +719,11 @@ edges:
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a215bfa0eeb904a769d48bf2bce3bd314fa93b563997c4eedc8d990d1dea1f09', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: providers, three repeats, 164 verdicts, resolution.'
-  - rel: qualifies
-    target: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:fcc98441ec4d00990786128fac441459d173c136c13bff11c2605479a2277799', ru: 'h1:1017bac4e3ec639ec67e8736f6931d12cc073b4408c25faba28aadc5a51a3928'}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-chrono-plasma-order-robust-claim
   grounds:
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: contradicts
-    target: memory:hyperbolic-blood-plasma.k-other-models-at-chance
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: contradicts
-    target: memory:hyperbolic-blood-plasma.k-best-llm-run-confounded
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: contradicts
-    target: research-hub:c-blind-llm-panels-near-chance-on-field-images
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:76ddaaaf092fb3218a53ba29d7c23d45672cb20dd01983c8b0d0c3214903aa13', ru: 'h1:33d474bf3822d37be88f8669cf3417dcad364d6a74a697062b067e7084a79f78'}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-- id: f-chrono-plasma-unblinded-frequencies
-  grounds:
-  - rel: qualifies
-    target: research-hub:c-unblinded-llm-image-analysis-label-primed
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e5b5c45d2f0bad684b55aea3e0158e249d5373a8c0f7b08400575b2a38e2a839', ru: 'h1:0689e9ee9ba9a922f193e2b21e223445e8d1e70a7decd52031b68b0ef5132bbc'}}
+    target: memory:hyperbolic-blood-plasma.s-blp-7
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9032a2d6f5e516a38b35ecf0928e88d838a33e2d16809a2ec91464a96f05c8e9', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-chrono-plasma-cv-clot-metrics
   grounds:
@@ -798,13 +731,10 @@ edges:
     target: memory:hyperbolic-blood-plasma.s-blp-4
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9f96412ceb7e543cf204324673362899c337f4e40d6516d81ded0188eee815a6', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: the -37 % and -42 % clot metrics; the target covers lysis only.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.c19-detector
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:83486a2d162e8c6b769841a8dea4367c980dde270fe34a2ced7f7a269e731455', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: qualifies
-    target: memory:hyperbolic-blood-plasma.k-image-metrics-not-a-test
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e0e466521cb70b6a4f0ef86fb25698f0d8eaeab3ecccaac3082c88d54b8a7705', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-chrono-plasma-dinov2-classifier
   grounds:
@@ -822,8 +752,8 @@ edges:
 - id: f-chrono-plasma-clip-at-chance
   grounds:
   - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.k-other-models-at-chance
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: null}}
+    target: hyperbolic-blood-plasma:p-other-models-at-chance
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: 'h1:93a8db5a5527faf3ff8bd1fe1ba9df3db40bd9f7569edd828055b581da0863ce'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: per-model CLIP figures.'
 - id: f-chrono4-plasma-segmentation-context
@@ -833,19 +763,13 @@ edges:
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: HSV crop 32.8% and 98/98 coverage.'
-- id: f-chrono-plasma-multiplicity
-  grounds:
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.readme-no-coagulation-measure
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:384c2d40feaa03a8ac7a8e522ca0a0cee98c4fe9cbab6dbc1310137112e1224d', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: multiplicity rationale and requirements for confirmation.'
 - id: f-chrono-yeast-methods
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.field-counts-by-measure
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f3af68e3c68d21b36e9c6a6a4cbc7eefe5cacea4623b73095649304870fdd6b1', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: Cellpose cyto2 and its undercount of about 40 %, the Otsu and Canny method.'
 - id: f-chrono-yeast-method-agreement
   grounds:
   - rel: relies_on
@@ -863,7 +787,7 @@ edges:
     target: memory:hyperbolic-saccharomyces.s-sac-1
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5923db748b95f4b8577993433f60c81a2a09cdf383bf15c24ff7fc81ee03cd3a', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: median 78.'
+    note_en: 'Not covered: the median; rank 4 by all methods.'
 - id: f-chrono-yeast-ch19-cell-number-neutral
   grounds:
   - rel: relies_on
@@ -874,42 +798,46 @@ edges:
 - id: f-chrono-yeast-ch19-morphology-not-confirmed
   grounds:
   - rel: relies_on
-    target: memory:hyperbolic-saccharomyces.k-ch19-division-not-supported
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: null}}
+    target: hyperbolic-saccharomyces:p-ch19-division-not-supported
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: 'h1:fb196e359c96f67a3cc5a3b83a5c51824c9934b966276e23997119a1d2ef9edb'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: eccentricity, axis ratio, the budding profile.'
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.morphometry-area
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8be9d8981167eec2d97e679e70403ac466691f9dfe788a84e15e6a25d88cb2aa', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: eccentricity, axis ratio, the flat budding profile.'
 - id: f-chrono-yeast-cycle1-inversion
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.c20-flip
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ac471ff5f540e0ace2b9bfad401a872302defd9f5ca001cba9f1e262cc6a4486', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: occupancy values 0.246/0.141.'
+    note_en: 'Not covered: the values 0.246 and 0.141, CH17 at rank 2, the different imaging protocol of cycle 1.'
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.s-sac-2
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:89c47e243edc86ae5f4477375a21f9f4acc55530467f8336c7ec4db946ebd07e', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: CH17 at rank 2, the different imaging protocol of cycle 1.'
 - id: f-chrono4-yeast-needs-five-cycles
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.s-sac-2
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:89c47e243edc86ae5f4477375a21f9f4acc55530467f8336c7ec4db946ebd07e', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
+    note_en: 'Not covered: that the count rests on two cycles.'
 - id: f-chrono-plant-photos-no-weight
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-agricultural.photo-set-labelled-pair
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:23601d37bf9fb5dd0ef45016916464423f045f2eeda310f714d70755ec1506d3', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: date window.'
+    note_en: 'Not covered: the dates; that no protocols or randomisation records were kept.'
   - rel: relies_on
     target: memory:hyperbolic-agricultural.photo-window-2026
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ccb865c08519d1e81425a9484586801db6208e0d787833ea53a4191dcf4261a4', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: count 23 and subjects.'
+    note_en: 'Not covered: the count and the subjects; that no protocols or randomisation records were kept.'
 - id: f-chrono-plant-microscopy-set
   grounds:
   - rel: relies_on
@@ -923,7 +851,7 @@ edges:
     target: memory:hyperbolic-agricultural.microscopy-07-03-details
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fc908b542aa322a342e0613bf33068f288ebe98c956c43b478ecd2045294d46b', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: Cliff delta, p.'
+    note_en: 'Not covered: Cliff delta and p; coherence +6.4 %, fractal dimension +12.6 %, lacunarity -26.6 %.'
   - rel: qualifies
     target: memory:hyperbolic-agricultural.reanalysis-area
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:006534d1c7ed793f59351757fe2f28f995d274b420884da04633104e7ef3606e', ru: null}}
@@ -939,25 +867,15 @@ edges:
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c16e567679198e0e1a9399084b5f18c3198653ed117117832289043e2a3c4227', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
     note_en: 'Not covered: weak shift, colour and size.'
-  - rel: relies_on
-    target: research-hub:c-blind-llm-panels-near-chance-on-field-images
-    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:76ddaaaf092fb3218a53ba29d7c23d45672cb20dd01983c8b0d0c3214903aa13', ru: 'h1:33d474bf3822d37be88f8669cf3417dcad364d6a74a697062b067e7084a79f78'}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: specific 51 %, colour and size.'
 - id: f-chrono-plant-leakage-pseudoreplication
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-agricultural.pattern-embedding-2026-07-03
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:86044be98843094a4f0867755fa6bc2d1fd27f8eb6450d7b76716ed5a0c120e1', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: p inflation and leakage mechanism.'
+    note_en: 'Not covered: the leakage mechanism, inflation of p; that exposure cannot be separated from sample or session.'
 - id: f-chrono4-plants-rct-empty
   grounds:
-  - rel: relies_on
-    target: memory:hyperbolic-agricultural.k-no-rct-data
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: CH19/CH21 replicates, protocol details.'
   - rel: relies_on
     target: memory:hyperbolic-agricultural.s-agr-1
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e8288555dcf33633c4afb5ef9dd53e5f916e7172238ce00d1addc474681135f7', ru: null}}
@@ -965,37 +883,24 @@ edges:
     note_en: 'Not covered: that all 13 cells are empty.'
 - id: f-chrono4-synthesis-confirmed-line
   grounds:
-  - rel: contradicts
-    target: memory:hyperbolic-blood-plasma.k-other-models-at-chance
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
   - rel: qualifies
     target: memory:asrp-science.s-jrn-4
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:964e2d9c4316036bb4edaac5bb77dd5d7b02b654e1b3be43e71d30cafe5291d1', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: yeast line.'
-  - rel: contradicts
-    target: memory:hyperbolic-saccharomyces.k-status-preliminary
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: null}}
-    checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
 - id: f-chrono-cross-ch19-partly-consistent
   grounds:
   - rel: relies_on
-    target: memory:hyperbolic-saccharomyces.k-ch19-division-not-supported
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: null}}
+    target: hyperbolic-saccharomyces:p-ch19-division-not-supported
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: 'h1:fb196e359c96f67a3cc5a3b83a5c51824c9934b966276e23997119a1d2ef9edb'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: plasma side and CH21 agreement.'
+    note_en: 'Not covered: the plasma side, the unchanged cell number in yeast.'
 - id: f-chrono-limit-small-samples-and-no-reference
   grounds:
   - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
-    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
+    target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: yeast reference.'
+    note_en: 'Not covered: the small samples, the missing yeast reference.'
 - id: f-chrono-coi-disclosed
   grounds:
   - rel: contradicts

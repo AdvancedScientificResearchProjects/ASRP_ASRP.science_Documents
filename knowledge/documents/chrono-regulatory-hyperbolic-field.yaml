@@ -184,6 +184,76 @@ document:
     finding: f-chrono4-plants-rct-empty
     note_en: The report says all 13 cells of the planned trial are empty.
     note_ru: Отчёт говорит, что все 13 ячеек запланированного испытания пусты.
+  - target: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:2c54703a50e2ea5d01a9760775a3030f23229b8d45bfed3df4b9a96fa59e646e', ru: 'h1:d2ee68471ee64755662e5e13f1ceab285c502de24a515e80a03569f8b93e2aa8'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-plasma-gemini-blinded
+  - target: hyperbolic-blood-plasma:p-best-llm-run-confounded
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: 'h1:d3fea9a5bfd1b538da9978b14d8c41c631422989ff630a4181beb786ffcff82a'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-plasma-gemini-blinded
+  - target: hyperbolic-saccharomyces:p-status-preliminary
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-cross-signal-not-proof
+  - target: hyperbolic-saccharomyces:p-ch19-division-not-supported
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: 'h1:fb196e359c96f67a3cc5a3b83a5c51824c9934b966276e23997119a1d2ef9edb'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-cross-signal-not-proof
+  - target: hyperbolic-agricultural:p-no-rct-data
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-cross-signal-not-proof
+  - target: research-hub:c-preregistration-did-not-fix-analysis-before-data
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:418c9d9bee0e366421936300f68e130da38625987230b69134e1ffed738c2614', ru: 'h1:03dbbdd04946360ce255f9c4f8dab416d4d3d53534c46be3af989ca6a56e40c6'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono-prereg-claim
+  - target: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:fcc98441ec4d00990786128fac441459d173c136c13bff11c2605479a2277799', ru: 'h1:1017bac4e3ec639ec67e8736f6931d12cc073b4408c25faba28aadc5a51a3928'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-plasma-blind-letter-map
+  - target: hyperbolic-blood-plasma:p-other-models-at-chance
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: 'h1:93a8db5a5527faf3ff8bd1fe1ba9df3db40bd9f7569edd828055b581da0863ce'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono-plasma-order-robust-claim
+  - target: hyperbolic-blood-plasma:p-best-llm-run-confounded
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: 'h1:d3fea9a5bfd1b538da9978b14d8c41c631422989ff630a4181beb786ffcff82a'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono-plasma-order-robust-claim
+  - target: research-hub:c-blind-llm-panels-near-chance-on-field-images
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:76ddaaaf092fb3218a53ba29d7c23d45672cb20dd01983c8b0d0c3214903aa13', ru: 'h1:33d474bf3822d37be88f8669cf3417dcad364d6a74a697062b067e7084a79f78'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono-plasma-order-robust-claim
+  - target: research-hub:c-unblinded-llm-image-analysis-label-primed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e5b5c45d2f0bad684b55aea3e0158e249d5373a8c0f7b08400575b2a38e2a839', ru: 'h1:0689e9ee9ba9a922f193e2b21e223445e8d1e70a7decd52031b68b0ef5132bbc'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-plasma-unblinded-frequencies
+  - target: hyperbolic-blood-plasma:p-image-metrics-not-a-test
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:e0e466521cb70b6a4f0ef86fb25698f0d8eaeab3ecccaac3082c88d54b8a7705', ru: 'h1:87deb44c7f36a64b95bfc12a486b5829e7c84fdeee44f66f6e98d47f29ac3aea'}}
+    relation: qualifies
+    strength: direct
+    finding: f-chrono-plasma-cv-clot-metrics
+  - target: hyperbolic-blood-plasma:p-other-models-at-chance
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3', ru: 'h1:93a8db5a5527faf3ff8bd1fe1ba9df3db40bd9f7569edd828055b581da0863ce'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono4-synthesis-confirmed-line
+  - target: hyperbolic-saccharomyces:p-status-preliminary
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-chrono4-synthesis-confirmed-line
   links_other_hubs:
   - target: 'patent: KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System)'
     relation: mentions

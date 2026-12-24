@@ -60,12 +60,12 @@ Table 1 presents the summary data for all subjects over 4 weeks.
 
 | Parameter | Pre (M±SD) | Post (M±SD) | Change % |
 | --- | --- | --- | --- |
-| <!-- claim:f-inx-table1-values -->SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03<!-- /claim:f-inx-table1-values --> |
+| <!-- claim:f-inx-table1-values -->SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03 |
 | RR, breaths/min | 16.6 ± 3.2 | 12.5 ± 2.6 | -24.70 |
 | HR, bpm | 78.4 ± 9.8 | 71.6 ± 8.9 | -8.67 |
 | FEV1, % | 81.1 ± 14.7 | 86.8 ± 13.9 | +7.03 |
 | FVC, % | 87.5 ± 13.8 | 92.8 ± 13.2 | +6.06 |
-| FEV1/FVC, % | 72.4 ± 9.1 | 76.6 ± 8.5 | +5.80 |
+| FEV1/FVC, % | 72.4 ± 9.1 | 76.6 ± 8.5 | +5.80<!-- /claim:f-inx-table1-values --> |
 
 *Figure 1: Changes in physiological parameters (absolute change in %).*
 
