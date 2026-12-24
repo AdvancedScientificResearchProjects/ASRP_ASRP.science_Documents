@@ -184,7 +184,7 @@ document:
       исследование ASRP по обратному инжинирингу НЛО — на ту же тему. Текстовой связи на этих страницах не показано.
   - target: hyperbolic-blood-plasma:p-direct-measurement-absent
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
-    relation: disputed_by
+    relation: qualifies
     strength: direct
     finding: f-reinc-asrp-experimental-correlates
   - target: hyperbolic-agricultural:p-no-rct-data
@@ -194,7 +194,7 @@ document:
     finding: f-reinc-asrp-experimental-correlates
   - target: hyperbolic-blood-plasma:p-direct-measurement-absent
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
-    relation: disputed_by
+    relation: qualifies
     strength: direct
     finding: f-reinc-asrp-rate-not-perception
   links_other_hubs:

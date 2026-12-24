@@ -196,7 +196,7 @@ document:
     finding: f-chrono-plasma-gemini-blinded
   - target: hyperbolic-saccharomyces:p-status-preliminary
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
-    relation: qualifies
+    relation: disputed_by
     strength: direct
     finding: f-chrono-cross-signal-not-proof
   - target: hyperbolic-saccharomyces:p-ch19-division-not-supported

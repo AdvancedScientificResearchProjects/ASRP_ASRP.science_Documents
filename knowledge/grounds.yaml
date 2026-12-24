@@ -609,7 +609,7 @@ edges:
     target: memory:hyperbolic-blood-plasma.comparative-llm-2026-03-12
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6cfa6d49064389d513050c271b87d52ec3f39484e51232d9ce4df025a016ddc8', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: p = 0.027, 7 donors, the 512 px run (47.4 %).'
+    note_en: 'Not covered: p = 0.027, 7 donors, full resolution, the 512 px run (47.4 %).'
   - rel: contradicts
     target: memory:hyperbolic-blood-plasma.comparative-llm-p-exact
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9ed61254d0c9e68459c5c06a7af8b2c32fd84092e7a228039312bee9f21135ec', ru: null}}
@@ -630,7 +630,7 @@ edges:
     target: hyperbolic-saccharomyces:p-density-order
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:0b1a47d15d371641143e57e571a6f94c39583350b7a260d0067431ce28d0f99b', ru: 'h1:d775285cc0561c2424cc4a8ef90d03ea1a946b98c6a95e97a17e7ca2d6e46346'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: independence of the three methods.'
+    note_en: 'Not covered: the means 205 and 112, independence of the three methods.'
   - rel: relies_on
     target: memory:hyperbolic-saccharomyces.c20-n2
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fb5ea8f6c82c792758b80d2579df2203dbaea0b34ead84cd98c98993bec25d61', ru: null}}
@@ -731,7 +731,7 @@ edges:
     target: memory:hyperbolic-blood-plasma.s-blp-4
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9f96412ceb7e543cf204324673362899c337f4e40d6516d81ded0188eee815a6', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: the -37 % and -42 % clot metrics; the target covers lysis only.'
+    note_en: 'Not covered: the -37 % and -42 % clot metrics, GLCM contrast +28 % and the SigLIP2 score +20 %; the target covers lysis and rejects the clot detector.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.c19-detector
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:83486a2d162e8c6b769841a8dea4367c980dde270fe34a2ced7f7a269e731455', ru: null}}
@@ -832,12 +832,12 @@ edges:
     target: memory:hyperbolic-agricultural.photo-set-labelled-pair
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:23601d37bf9fb5dd0ef45016916464423f045f2eeda310f714d70755ec1506d3', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: the dates; that no protocols or randomisation records were kept.'
+    note_en: 'Not covered: the dates; that no measurements, protocols or randomisation records were kept.'
   - rel: relies_on
     target: memory:hyperbolic-agricultural.photo-window-2026
     pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ccb865c08519d1e81425a9484586801db6208e0d787833ea53a4191dcf4261a4', ru: null}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: the count and the subjects; that no protocols or randomisation records were kept.'
+    note_en: 'Not covered: the count and the subjects; that no measurements, protocols or randomisation records were kept.'
 - id: f-chrono-plant-microscopy-set
   grounds:
   - rel: relies_on
@@ -893,7 +893,7 @@ edges:
     target: hyperbolic-saccharomyces:p-ch19-division-not-supported
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: 'h1:fb196e359c96f67a3cc5a3b83a5c51824c9934b966276e23997119a1d2ef9edb'}}
     checked: {by: 'agent:evidence-check', at: '2026-12-24', verdict: holds}
-    note_en: 'Not covered: the plasma side, the unchanged cell number in yeast.'
+    note_en: 'Not covered: the plasma side, CH21 below control, the unchanged cell number in yeast.'
 - id: f-chrono-limit-small-samples-and-no-reference
   grounds:
   - rel: relies_on
