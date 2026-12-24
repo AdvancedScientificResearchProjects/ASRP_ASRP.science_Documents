@@ -24,6 +24,7 @@ Entry point for any agent or person who opens this repository. It holds the arti
 pip install -r tools/requirements.txt
 python3 tools/build_visuals.py && python3 tools/build_pages.py
 python3 -m unittest discover -s tests
+python3 tools/grounds.py check .   # what the statements rest on; needs network access to the public ASRP repositories
 ```
 
 ## What must not enter
