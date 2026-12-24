@@ -18,7 +18,7 @@ To read a claim, open `claims.yaml` and take its `members`. Members of the form 
 | Chrono-regulatory effects of the hyperbolic field (plasma, yeast, plants) | research report | "Experimental Report, Issue No. 3", June 2026, DOI 10.66082/asrp-2026-003 | 316 (12) | 18 |
 | Reincarnation as an object of interdisciplinary research | hypothesis essay | "Theoretical Article, Issue No. 2, May 2026", DOI 10.66082/asrp-2026-002 | 369 (12) | 6 |
 
-- **Findings:** 730 in total, of which 33 are core. Record status: 323 proven, 386 stated, 21 open. Basis: 392 study-text, 304 own-text, 34 own-data. No finding is above E1, and 12 of the 33 core findings are E0.
+- **Findings:** 730 in total, of which 33 are core. Record status: 323 documented, 386 stated, 21 open. Basis: 392 study-text, 304 own-text, 34 own-data. No finding is above E1, and 12 of the 33 core findings are E0.
 - **Sources:** 456, merged from 676 written. Resolution: 265 resolved, 141 probable, 50 unresolved. Attribution: 389 explicit, 57 named, 10 implicit. Kinds: 187 articles, 57 books, 22 ASRP studies, and 130 other items, mostly legal instruments and web pages in the reincarnation list.
 - **Who writes:** all three articles share an ASRP author group. Three names stand on all three bylines. Every DOI uses 10.66082, ASRP's own prefix.
 - **Weight:** the reincarnation article (34 PDF pages, about 216 references) and the chrono report (11 pages) carry most of the text. Inspira-X is 4 pages.

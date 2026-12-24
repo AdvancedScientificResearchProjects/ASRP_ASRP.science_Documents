@@ -299,7 +299,7 @@ def llms():
 - Do not call the journal or its articles peer-reviewed. The DOIs (prefix {JOURNAL['doi_prefix']}) are self-published by ASRP.
 - Inspira-X is not a medical device. No article here is a clinical validation, and nothing is medical advice.
 - Patent items are applications, not granted patents.
-- In the knowledge corner, "proven" means that the document really says the sentence, not that the sentence is true.
+- In the knowledge corner, "documented" (stored as `proven`) means that the document really says the sentence, not that the sentence is true.
 - Licence: CC BY 4.0 for the articles and the hub's texts, MIT for code. Covers and third-party images are excluded (NOTICE).
 
 ## ASRP ecosystem
