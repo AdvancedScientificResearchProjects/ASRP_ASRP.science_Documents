@@ -10,10 +10,10 @@ ASRP.science — собственный журнал Advanced Scientific Researc
 
 | Вопрос | Ответ | Откуда |
 |---|---|---|
-| Издатель | Advanced Scientific Research Projects LLC, префикс DOI <!--n:doi_prefix-->10.66082<!--/n--> | Crossref, сверено 2026-12-22 |
+| <!-- claim:s-jrn-doi-prefix -->Издатель | Advanced Scientific Research Projects LLC, префикс DOI <!--n:doi_prefix-->10.66082<!--/n--> | Crossref, сверено 2026-12-22<!-- /claim:s-jrn-doi-prefix --> |
 | Другие организации | если в статье названа другая организация, это слова статьи; они не устанавливают корпоративный контроль или принадлежность патентных прав | заметка хаба |
-| Тип записи в Crossref | `dataset`, контейнер «ASRP Science» | Crossref, сверено 2026-12-22 |
-| ISSN | не записан | Crossref, сверено 2026-12-22 |
+| <!-- claim:s-jrn-crossref-dataset -->Тип записи в Crossref | `dataset`, контейнер «ASRP Science» | Crossref, сверено 2026-12-22<!-- /claim:s-jrn-crossref-dataset --> |
+| <!-- claim:s-jrn-no-issn -->ISSN | не записан | Crossref, сверено 2026-12-22<!-- /claim:s-jrn-no-issn --> |
 | Рецензирование | не задокументировано | в репозитории нет записей |
 | Название на страницах статей | ASRP Journal of Ontology & Complex Systems | asrp.science, сверено 2026-07-19 |
 

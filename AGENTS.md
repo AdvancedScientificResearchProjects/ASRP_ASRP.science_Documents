@@ -15,7 +15,7 @@ Entry point for any agent or person who opens this repository. It holds the arti
 
 1. Edit `metadata.yaml` or the prose in `guide/`. README files, `documents/**/README*`, `llms.txt`, `CITATION.cff` and
    `data/journal.jsonld` are generated: never edit them by hand.
-2. Do not change the article texts, PDFs or figures. One hub note above the abstract, marked as such, is allowed. Record an error in `guide/OPEN.md` and `guide/OPEN.ru.md` instead.
+2. Do not change the article texts, PDFs or figures. One hub note above the abstract, marked as such, is allowed, and so are invisible claim marks (`<!-- claim:id -->`): keep them around their sentence; `knowledge/grounds.yaml` holds the hash of the marked text. Record an error in `guide/OPEN.md` and `guide/OPEN.ru.md` instead.
 3. Change the English and the Russian page together.
 4. Compare a DOI with Crossref before writing it.
 5. Run the checks:

@@ -4,6 +4,14 @@
 
 # Changelog
 
+## [Unreleased]
+
+### Added
+- `knowledge/grounds.yaml` and invisible claim marks in the texts: what the statements of the articles and guides rest on, what limits them and what contradicts them. The wording of the articles is unchanged.
+
+### Changed
+- Links from the knowledge corner to other public ASRP repositories are pinned to the version that was read; links to closed material read `closed`.
+
 ## [2026.12] - 2026-12-22
 
 ### Added

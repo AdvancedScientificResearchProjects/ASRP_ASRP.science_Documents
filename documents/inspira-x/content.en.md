@@ -1,12 +1,12 @@
-# Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback
+# Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback<!-- /claim:s-inx-title-clinical-validation -->
 
 **Authors:** Valeria Ovseannicova (0009-0005-5038-465X), Alexandr Ovseannicov (0009-0004-9842-2566), Galina Ovseannicova (0009-0000-8555-427X), Denis Banchenko (0000-0002-1286-2981), Ivan Savelev (0000-0002-7863-1377), Mykhailo Kapustin (0009-0004-6680-7349)
 
-Clinical Study | Issue No. 1 | Sept. 13, 2025 | DOI: [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)
+Clinical Study | Issue No. 1 | Sept. 13, 2025 | DOI: [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)<!-- /claim:s-inx-header-date -->
 > **Hub note, not part of the article.** Inspira-X is not a medical device, and this article is not a clinical validation. It is a self-published 4-week pilot; peer review is not documented. It describes no comparison group and no statistical test, and contains no ethics, consent or safety statement, although children and elderly people took part. The breathing protocol below is not medical advice. [Article card](README.md)
 ## Abstract
 
-Dysfunctional breathing patterns represent one of the key issues leading to chronic health conditions and hindering recovery from comorbid pathological states. Relatively little is known about effective methods for correcting incorrect breathing patterns. In this article, we present the results of the clinical validation of the Inspira-X biofeedback system. The obtained results indicate high effectiveness of the device's corrective impact, which is most likely associated with the active biofeedback system and the recipient's conscious engagement.
+Dysfunctional breathing patterns represent one of the key issues leading to chronic health conditions and hindering recovery from comorbid pathological states. Relatively little is known about effective methods for correcting incorrect breathing patterns. <!-- claim:s-inx-abstract-present-clinical-validation -->In this article, we present the results of the clinical validation of the Inspira-X biofeedback system.<!-- /claim:s-inx-abstract-present-clinical-validation --> <!-- claim:f-inx-abstract-high-effectiveness -->The obtained results indicate high effectiveness of the device's corrective impact, which is most likely associated with the active biofeedback system and the recipient's conscious engagement.<!-- /claim:f-inx-abstract-high-effectiveness -->
 
 **Keywords:** breathing exercise, diaphragmatic breathing, biofeedback, belly breathing, Inspira-X.
 
@@ -24,21 +24,21 @@ Given the leading role that innovative technologies can play in future mental he
 
 ### 2.1 Study Design and Participants
 
-The present study was conducted as a pilot observational research aimed at evaluating the functional effects of breathing training using the dual-channel biofeedback system Inspira-X. Recruitment of participants was carried out outside of clinical settings. The total sample (N=77) included:
+The present study was conducted as a pilot observational research aimed at evaluating the functional effects of breathing training using the dual-channel biofeedback system Inspira-X.<!-- /claim:f-inx-pilot-observational-design --> Recruitment of participants was carried out outside of clinical settings. <!-- claim:f-inx-sample-77 -->The total sample (N=77) included:<!-- /claim:f-inx-sample-77 -->
 
 - Adults: n=44 (18–64 years old);
 - Elderly: n=28 (65–82 years old);
 - Children (limited group): n=5 (10–14 years old).
 
-The proportion of participants with chronic or past respiratory conditions was ≈ 48%.
+The proportion of participants with chronic or past respiratory conditions was ≈ 48%.<!-- /claim:f-inx-chronic-conditions-48 -->
 
 ### 2.2 Device Description
 
-The Inspira-X system is a dual-channel pneumograph designed for the simultaneous registration of thoracic (chest) and abdominal breathing using external elastic belts. The device provides real-time visualization of respiratory signals, allowing the participant to observe the contribution of thoracic and diaphragmatic components. This approach forms objective biofeedback.
+The Inspira-X system is a dual-channel pneumograph designed for the simultaneous registration of thoracic (chest) and abdominal breathing using external elastic belts.<!-- /claim:f-inx-device-description --> The device provides real-time visualization of respiratory signals, allowing the participant to observe the contribution of thoracic and diaphragmatic components. This approach forms objective biofeedback.
 
 ### 2.3 Training Protocol
 
-The primary objective was to establish a stable diaphragmatic breathing pattern. The study duration was 4 weeks (6–7 sessions per week, lasting 10–20 minutes). The following modes were used:
+The primary objective was to establish a stable diaphragmatic breathing pattern. <!-- claim:f-inx-protocol -->The study duration was 4 weeks (6–7 sessions per week, lasting 10–20 minutes).<!-- /claim:f-inx-protocol --> The following modes were used:
 
 1. Static diaphragmatic breathing under visual control;
 2. Slow diaphragmatic inhalation and exhalation (pacing);
@@ -50,7 +50,7 @@ Before the start and after the completion of the period, the following were asse
 
 ## 3. Results
 
-Significant improvement in parameters was noted across all indicators when using Inspira-X.
+Significant improvement in parameters was noted across all indicators when using Inspira-X.<!-- /claim:f-inx-results-significant-improvement -->
 
 ### 3.1 General Indicators
 
@@ -60,7 +60,7 @@ Table 1 presents the summary data for all subjects over 4 weeks.
 
 | Parameter | Pre (M±SD) | Post (M±SD) | Change % |
 | --- | --- | --- | --- |
-| SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03 |
+| <!-- claim:f-inx-table1-values -->SpO₂, % | 94.2 ± 1.9 | 98.0 ± 1.4 | +4.03<!-- /claim:f-inx-table1-values --> |
 | RR, breaths/min | 16.6 ± 3.2 | 12.5 ± 2.6 | -24.70 |
 | HR, bpm | 78.4 ± 9.8 | 71.6 ± 8.9 | -8.67 |
 | FEV1, % | 81.1 ± 14.7 | 86.8 ± 13.9 | +7.03 |
@@ -69,7 +69,7 @@ Table 1 presents the summary data for all subjects over 4 weeks.
 
 *Figure 1: Changes in physiological parameters (absolute change in %).*
 
-A decrease in Respiratory Rate (RR) by more than 25% and an increase in SpO₂ >2 percentage points indicate a qualitative restructuring of ventilation and a reduction in ineffective thoracic breathing.
+A decrease in Respiratory Rate (RR) by more than 25% and an increase in SpO₂ >2 percentage points indicate a qualitative restructuring of ventilation and a reduction in ineffective thoracic breathing.<!-- /claim:f-inx-interpretation-restructuring -->
 
 ### 3.2 Clinically Significant Scales
 
@@ -79,23 +79,23 @@ Changes in dyspnea severity and quality of life are presented in Table 2.
 
 | Parameter | Pre | Post | ∆ | % Change |
 | --- | --- | --- | --- | --- |
-| mMRC (median) | 2 | 0–1 | -1.3 | 14.6% |
-| QoL (0–100) | 58.7 | 74.9 | +16.2 | 19.11% |
+| <!-- claim:s-inx-mmrc-table2 -->mMRC (median) | 2 | 0–1 | -1.3 | 14.6%<!-- /claim:s-inx-mmrc-table2 --> |
+| <!-- claim:s-inx-qol-table2 -->QoL (0–100) | 58.7 | 74.9 | +16.2 | 19.11%<!-- /claim:s-inx-qol-table2 --> |
 
 *Figure 2: Changes in mMRC and QoL indicators in %.*
 
-In 71% of patients with baseline dyspnea, a clinically significant reduction in symptoms was recorded.
+In 71% of patients with baseline dyspnea, a clinically significant reduction in symptoms was recorded.<!-- /claim:f-inx-dyspnea-71-percent -->
 
 ### 3.3 Results in the Age Group
 
-In the group of elderly patients (65–82 years old), the maximum effect was achieved, which is practically unattainable with other correction methods (Table 3).
+In the group of elderly patients (65–82 years old), the maximum effect was achieved, which is practically unattainable with other correction methods (Table 3).<!-- /claim:f-inx-elderly-unattainable -->
 
 **Table 3: Changes in parameters in elderly patients (n=28)**
 
 | Parameter | Pre | Post | ∆ | % Change |
 | --- | --- | --- | --- | --- |
 | SpO₂, % | 93.8 | 97.0 | +3.2 | 3.35% |
-| RR, breaths/min | 17.4 | 12.6 | -4.8 | 32.00% |
+| <!-- claim:s-inx-elderly-rr-32 -->RR, breaths/min | 17.4 | 12.6 | -4.8 | 32.00%<!-- /claim:s-inx-elderly-rr-32 --> |
 | HR, bpm | 82.3 | 73.8 | -8.5 | 10.89% |
 | FEV1, % | 74.2 | 82.1 | +7.9 | 10.11% |
 | QoL | 55.1 | 73.4 | +18.3 | 28.48% |
@@ -104,7 +104,7 @@ In the group of elderly patients (65–82 years old), the maximum effect was ach
 
 ### 3.4 Comparative Analysis
 
-The system utilizing Inspira-X showed a qualitatively better result among analogs (Table 4).
+The system utilizing Inspira-X showed a qualitatively better result among analogs (Table 4).<!-- /claim:f-inx-comparison-better -->
 
 **Table 4: Comparison of correction systems (difference ∆)**
 
@@ -120,13 +120,13 @@ The system utilizing Inspira-X showed a qualitatively better result among analog
 
 ## 4. Discussion
 
-The magnitude of the effects is explained by the fact that Inspira-X eliminates the main source of errors in respiratory therapy — the subjective sensation of "I am breathing with my belly." Dual-channel biofeedback translates breathing from intuitive to objectively controlled, which leads to a rapid restructuring of the breathing pattern even in elderly patients and individuals with chronic respiratory disorders.
+The magnitude of the effects is explained by the fact that Inspira-X eliminates the main source of errors in respiratory therapy — the subjective sensation of "I am breathing with my belly."<!-- /claim:f-inx-discussion-main-source-of-errors --> Dual-channel biofeedback translates breathing from intuitive to objectively controlled, which leads to a rapid restructuring of the breathing pattern even in elderly patients and individuals with chronic respiratory disorders.
 
 As possible explanations for the effect, one can hypothesize a high interconnection of breathing movements with the autonomic nervous system. Restructuring with the participation of conscious influence on the nervous system likely accelerates and increases the effectiveness of the corrective impact.
 
 ## 5. Conclusion
 
-The objective of this work was to verify the comparative effectiveness of the Inspira-X system using statistically reliable methods. The presence of a statistically significant positive impact on objectively evaluated breathing parameters was demonstrated. For certain cohorts of participants (particularly the elderly), the improvement reached high values unattainable when using systems without integrative biofeedback. The application of the Inspira-X system shows the most expressively positive result out of all breathing pattern correction systems with which comparisons were made.
+The objective of this work was to verify the comparative effectiveness of the Inspira-X system using statistically reliable methods.<!-- /claim:s-inx-statistically-reliable-methods --> <!-- claim:f-inx-conclusion-significant-impact -->The presence of a statistically significant positive impact on objectively evaluated breathing parameters was demonstrated.<!-- /claim:f-inx-conclusion-significant-impact --> <!-- claim:f-inx-conclusion-best-of-all -->For certain cohorts of participants (particularly the elderly), the improvement reached high values unattainable when using systems without integrative biofeedback.<!-- /claim:f-inx-conclusion-best-of-all --> The application of the Inspira-X system shows the most expressively positive result out of all breathing pattern correction systems with which comparisons were made.
 
 ## References
 

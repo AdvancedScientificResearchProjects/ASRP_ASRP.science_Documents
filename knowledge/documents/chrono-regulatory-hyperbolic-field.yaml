@@ -71,25 +71,30 @@ document:
     note_ru: Другая статья журнала ASRP.science (выпуск № 1) пересекающейся группы авторов; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(private finding)
+  - target: closed
+    key: g-67979d30316b
     relation: explains
     strength: unknown
-  - target: research-hub:(private finding)
+  - target: closed
+    key: g-189225f67c59
     relation: qualifies
     strength: unknown
   - target: research-hub:c-unblinded-llm-image-analysis-label-primed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e5b5c45d2f0bad684b55aea3e0158e249d5373a8c0f7b08400575b2a38e2a839', ru: 'h1:0689e9ee9ba9a922f193e2b21e223445e8d1e70a7decd52031b68b0ef5132bbc'}}
     relation: explains
     strength: direct
     note_en: The report shows and names label priming in unblinded language-model readings.
     note_ru: Отчёт показывает и называет прайминг метками в неслепых чтениях языковыми моделями.
     finding: f-chrono-plasma-priming
   - target: research-hub:c-blind-llm-panels-near-chance-on-field-images
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:76ddaaaf092fb3218a53ba29d7c23d45672cb20dd01983c8b0d0c3214903aa13', ru: 'h1:33d474bf3822d37be88f8669cf3417dcad364d6a74a697062b067e7084a79f78'}}
     relation: explains
     strength: direct
     note_en: Most blinded runs (GPT-5, CLIP models) stayed at or below chance, as the report says.
     note_ru: Большинство слепых прогонов (GPT-5, модели CLIP) остались на уровне случайного или ниже, как говорит отчёт.
     finding: f-chrono-plasma-gpt5-not-stable
   - target: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:fcc98441ec4d00990786128fac441459d173c136c13bff11c2605479a2277799', ru: 'h1:1017bac4e3ec639ec67e8736f6931d12cc073b4408c25faba28aadc5a51a3928'}}
     relation: disputed_by
     strength: direct
     note_en: The report calls the order robust to blinding while using a fixed A/B/C mapping (B = CH19), which the research
@@ -98,55 +103,66 @@ document:
       по клейму исследований, может имитировать выбор канала.
     finding: f-chrono-plasma-order-robust-claim
   - target: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:2c54703a50e2ea5d01a9760775a3030f23229b8d45bfed3df4b9a96fa59e646e', ru: 'h1:d2ee68471ee64755662e5e13f1ceab285c502de24a515e80a03569f8b93e2aa8'}}
     relation: explains
     strength: direct
     note_en: The report says p = 0.027 is uncorrected and per-field yeast p-values are descriptive.
     note_ru: Отчёт говорит, что p = 0.027 не скорректировано, а p по полям дрожжей описательные.
     finding: f-chrono-plasma-multiplicity
   - target: research-hub:c-percipient-sessions-lack-blinding-and-baseline
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:9a93f3745198883b59ef0e76d196ff802d27e4cecaccd4b0c6cee25222fb1ce5', ru: 'h1:faa8b9cd70250ee0feef0042006a0cd39575b92cc2dae3ba1fe7db4bb8f0fbc3'}}
     relation: explains
     strength: direct
     note_en: The percipient layer gave chance results with n = 1 and is presented as hypothesis generation only.
     note_ru: Слой перципиента дал случайные результаты при n = 1 и подан лишь как порождение гипотез.
     finding: f-chrono-plant-percipient-chance
-  - target: research-hub:(private finding)
+  - target: closed
+    key: g-dbc1c1089401
     relation: disputed_by
     strength: unknown
   - target: research-hub:c-smartphone-photo-capture-not-standardised
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0b4e7d54e70e17b6166badac50b131720c5d6d01b5d9cb7ac53ad2a61d08d0c2', ru: 'h1:44e4aa67f6efed5f5c4a98209e490330f1f2a650a44a5ceebd711f0be4884e47'}}
     relation: same_topic
     strength: thematic
     note_en: Plasma and microscopy data are smartphone or phone-through-eyepiece photographs; the report names uncontrolled
       imaging as a confound.
     note_ru: Данные по плазме и микроскопии — снимки смартфоном или телефоном через окуляр; отчёт называет неконтролируемую
       съёмку смешивающим фактором.
-  - target: research-hub:(private finding)
+  - target: closed
+    key: g-934b19bf73ed
     relation: same_topic
     strength: unknown
   - target: hyperbolic-blood-plasma:t-main
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: 'h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32'}}
     relation: explains
     strength: thematic
     note_en: The plasma line of the report retells this study's exploratory pilot.
     note_ru: Линия плазмы в отчёте пересказывает исследовательский пилот этого исследования.
   - target: hyperbolic-saccharomyces:t-main
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa', ru: 'h1:a686d1846c78fc01cfe765fb1b5780c2e9c3067ede3e7f8b7b6db05e16704eeb'}}
     relation: explains
     strength: thematic
     note_en: The yeast line of the report retells this study's analysed batch.
     note_ru: Линия дрожжей в отчёте пересказывает проанализированную партию этого исследования.
   - target: hyperbolic-agricultural:t-main
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
     relation: explains
     strength: thematic
     note_en: The plant part of the report touches the planned trial and pilot layer of this study.
     note_ru: Часть о растениях в отчёте касается планового испытания и пилотного слоя этого исследования.
   - target: research-hub:c-smartphone-photo-capture-not-standardised
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:0b4e7d54e70e17b6166badac50b131720c5d6d01b5d9cb7ac53ad2a61d08d0c2', ru: 'h1:44e4aa67f6efed5f5c4a98209e490330f1f2a650a44a5ceebd711f0be4884e47'}}
     relation: explains
     strength: direct
     finding: f-chrono-ru-micro-dataset
     note_en: Epidermis frames were phone photos through an eyepiece without scale calibration; plasma was smartphone photography.
     note_ru: Кадры эпидермиса — снимки телефоном через окуляр без калибровки масштаба; плазма снималась смартфоном.
-  - target: research-hub:(private finding)
+  - target: closed
+    key: g-cbbd35ae885d
     relation: supports
     strength: unknown
   - target: hyperbolic-blood-plasma:p-best-llm-run-confounded
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: 'h1:d3fea9a5bfd1b538da9978b14d8c41c631422989ff630a4181beb786ffcff82a'}}
     relation: disputed_by
     strength: thematic
     finding: f-chrono4-plasma-robust-claim
@@ -155,12 +171,14 @@ document:
     note_ru: Исследование плазмы в исследовательском хабе читает лучший слепой прогон как искажённый фиксированной схемой
       букв; отчёт называет порядок устойчивым к ослеплению.
   - target: hyperbolic-saccharomyces:p-ch19-division-not-supported
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3c224527b16d7aa1dcce30c3b5247dcb5bd7641c2a45757775f56d6e1edbeac1', ru: 'h1:fb196e359c96f67a3cc5a3b83a5c51824c9934b966276e23997119a1d2ef9edb'}}
     relation: explains
     strength: direct
     finding: f-chrono4-yeast-ch19-morphology-null
     note_en: Both the report and the yeast study say the CH19 division-rate hypothesis is not supported.
     note_ru: И отчёт, и исследование дрожжей говорят, что гипотеза о скорости деления CH19 не подтверждена.
   - target: hyperbolic-agricultural:p-no-rct-data
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
     relation: supports
     strength: direct
     finding: f-chrono4-plants-rct-empty

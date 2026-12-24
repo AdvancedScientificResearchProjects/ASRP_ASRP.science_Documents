@@ -10,10 +10,10 @@ ASRP.science is the own journal of Advanced Scientific Research Projects LLC (AS
 
 | Question | Answer | Where it comes from |
 |---|---|---|
-| Publisher | Advanced Scientific Research Projects LLC, DOI prefix <!--n:doi_prefix-->10.66082<!--/n--> | Crossref, checked 2026-12-22 |
+| <!-- claim:s-jrn-doi-prefix -->Publisher | Advanced Scientific Research Projects LLC, DOI prefix <!--n:doi_prefix-->10.66082<!--/n--> | Crossref, checked 2026-12-22<!-- /claim:s-jrn-doi-prefix --> |
 | Other organisations | an organisation named in an article is that article's statement; it does not establish corporate control or ownership of patent rights | hub note |
-| Record type in Crossref | `dataset`, container "ASRP Science" | Crossref, checked 2026-12-22 |
-| ISSN | none recorded | Crossref, checked 2026-12-22 |
+| <!-- claim:s-jrn-crossref-dataset -->Record type in Crossref | `dataset`, container "ASRP Science" | Crossref, checked 2026-12-22<!-- /claim:s-jrn-crossref-dataset --> |
+| <!-- claim:s-jrn-no-issn -->ISSN | none recorded | Crossref, checked 2026-12-22<!-- /claim:s-jrn-no-issn --> |
 | Peer review | not documented | no record in this repository |
 | Name on the article pages | ASRP Journal of Ontology & Complex Systems | asrp.science, checked 2026-07-19 |
 
