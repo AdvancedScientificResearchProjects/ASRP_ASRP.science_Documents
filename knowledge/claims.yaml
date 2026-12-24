@@ -182,6 +182,7 @@ claims:
     note_en: P1 is a preliminary example; no data.
     note_ru: P1 — предварительный пример; данных нет.
   - finding: research-hub:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:2c54703a50e2ea5d01a9760775a3030f23229b8d45bfed3df4b9a96fa59e646e', ru: 'h1:d2ee68471ee64755662e5e13f1ceab285c502de24a515e80a03569f8b93e2aa8'}}
     relation: supports
     note_en: 'Research hub: nominal p-values in ASRP pilots are uncorrected or descriptive.'
     note_ru: 'Исследовательский хаб: номинальные p в пилотах ASRP без поправки или описательны.'
@@ -228,10 +229,12 @@ claims:
     note_en: Abstract calls the unblinded 78/65/41 blinded.
     note_ru: Аннотация называет неслепые 78/65/41 слепыми.
   - finding: research-hub:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:fcc98441ec4d00990786128fac441459d173c136c13bff11c2605479a2277799', ru: 'h1:1017bac4e3ec639ec67e8736f6931d12cc073b4408c25faba28aadc5a51a3928'}}
     relation: undermines
     note_en: 'Research hub: above-chance blinded LLM picks are not evidence while label position can carry the answer.'
     note_ru: 'Исследовательский хаб: выбор LLM выше случайного не доказательство, пока позиция метки может подсказывать ответ.'
   - finding: hyperbolic-blood-plasma:t-main
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: 'h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32'}}
     relation: undermines
     note_en: 'The plasma study''s thesis: its own reports do not show an effect.'
     note_ru: 'Тезис исследования плазмы: его собственные отчёты эффекта не показывают.'

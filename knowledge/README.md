@@ -14,6 +14,7 @@ Inspira-X is not a medical device. No article here is a clinical validation, and
 | Basis | 392 study-text, 304 own-text, 34 own-data |
 | Sources (`sources.yaml`) | 456, merged from 676 written. Resolution: 265 resolved, 141 probable, 50 unresolved |
 | Hub claims (`claims.yaml`) | 8: 7 hold as worded, 1 awaits its check |
+| Grounds (`grounds.yaml`) | What the statements rest on, with pins to the version read (standard 1.4, §15). `missing` means that no ground was found |
 | Runs (`runs/`) | 10 extract, 11 semantic, 1 mechanical |
 | Text extracts (`files/`) | Russian PDF text of the reincarnation article, pp. 1-34, with page markers |
 
@@ -44,5 +45,5 @@ There are two axes. `record_status` says whether the **record** is right. `evide
 - `guide/` (the hub's own pages about the journal, ethics and evidence) was not extracted. See `manifest.yaml`.
 - Patent items are recorded as what a document says, for example "an application under examination, no patent granted". They are never a registry fact.
 - Personal data: authors of published works appear as printed bylines. ORCID identifiers were removed from the text extract. There are no e-mails, phone numbers, addresses, prices or contract terms.
-- Links to studies that are not public show only that a link exists, as `<study>:(closed ASRP materials)`.
+- Links to closed ASRP material show only that a link exists, as `target: closed` with a random key.
 - On 2026-12-22 the corner was revised for a public hub: findings that quoted only rewritten hub pages were removed (`runs/run-science-documents-hub-public.yaml`).

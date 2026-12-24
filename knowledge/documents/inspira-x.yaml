@@ -64,13 +64,16 @@ document:
       нет.
     evidence: thematic
   links_research:
-  - target: inspira-x:(closed ASRP materials)
+  - target: closed
+    key: g-c09cdcc97306
     relation: disputed_by
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e5e4c2c9807d
     relation: disputed_by
     strength: unknown
-  - target: inspira-x:(closed ASRP materials)
+  - target: closed
+    key: g-446c9dc74abc
     relation: qualifies
     strength: unknown
   links_other_hubs:

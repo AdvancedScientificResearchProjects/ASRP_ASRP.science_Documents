@@ -49,7 +49,7 @@ Inspira-X is not a medical device, and nothing here is medical advice.
 
 ## Article 001: numbers and tables
 
-`tools/facts.py` recomputes the percentage column of the three change tables of article 001 from each row's own pre and post values (tolerance 0.5 percentage points; the mMRC row, whose post value is a range, is skipped). The table below uses the value before as the base, as Table 1 of the article does. Of **<!--n:tables_checked-->12<!--/n-->** rows checked, **<!--n:tables_bad-->5<!--/n-->** do not recompute:
+`tools/facts.py` recomputes the percentage column of the three change tables of article 001 from each row's own pre and post values (tolerance 0.5 percentage points; the mMRC row, whose post value is a range, is skipped). The table below uses the value before as the base, as Table 1 of the article does. <!-- claim:s-jrn-001-five-of-twelve -->Of **<!--n:tables_checked-->12<!--/n-->** rows checked, **<!--n:tables_bad-->5<!--/n-->** do not recompute:<!-- /claim:s-jrn-001-five-of-twelve -->
 
 | Table | Row | Stated % change | Recomputed from the row's own values |
 |---|---|---:|---:|
@@ -63,7 +63,7 @@ All <!--n:t1_checked-->6<!--/n--> rows of Table 1 recompute. The Table 3 values 
 
 ## Article 003: the headline and the weakest evidence
 
-The abstract of 003 opens with the plasma clotting frequencies 78%, 65% and 41% and calls the analysis blinded. In the article's own method section these come from an *unblinded* pass, and the article names the risk: “label priming: a model that sees the channel designation tends to "confirm" the expected hypothesis” (`documents/chrono-regulatory-hyperbolic-field/content.en.md`, section 3.1). The blinded analysis is described as the decisive protocol, but each channel always had the same letter in it. The best blinded detector, 57.9% against a chance level of 33.3%, is the one with p = 0.027 that loses significance after correction. The yeast result rests on two of three cycles, and cycle 1 inverts the order. The plant part is called preliminary and non-confirmatory by the article itself.
+The abstract of 003 opens with the plasma clotting frequencies 78%, 65% and 41% and calls the analysis blinded. <!-- claim:f-chrono-abstract-unblinded-as-blinded -->In the article's own method section these come from an *unblinded* pass, and the article names the risk: “label priming: a model that sees the channel designation tends to "confirm" the expected hypothesis” (`documents/chrono-regulatory-hyperbolic-field/content.en.md`, section 3.1).<!-- /claim:f-chrono-abstract-unblinded-as-blinded --> The blinded analysis is described as the decisive protocol, but each channel always had the same letter in it. The best blinded detector, 57.9% against a chance level of 33.3%, is the one with p = 0.027 that loses significance after correction. The yeast result rests on two of three cycles, and cycle 1 inverts the order. The plant part is called preliminary and non-confirmatory by the article itself.
 
 ## What the authors themselves flag
 

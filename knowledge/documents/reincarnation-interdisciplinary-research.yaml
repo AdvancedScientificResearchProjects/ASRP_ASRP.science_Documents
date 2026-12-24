@@ -153,22 +153,28 @@ document:
     note_ru: Тот же журнал и пересекающаяся группа авторов ASRP; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-6cb111adb772
     relation: explains
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-6960ab7a1e14
     relation: same_topic
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e2369ce08c16
     relation: qualifies
     strength: unknown
-  - target: hyperbolic-daat-crystal:(closed ASRP materials)
+  - target: closed
+    key: g-fc04066a1081
     relation: same_topic
     strength: unknown
-  - target: hyperbolic-emitter-programs:(closed ASRP materials)
+  - target: closed
+    key: g-20601af567fa
     relation: same_topic
     strength: unknown
   - target: uap-reverse-engineering:t-main
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: 'h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989'}}
     relation: same_topic
     strength: thematic
     finding: f-reinc-refs-bordo-2026
@@ -176,6 +182,21 @@ document:
       UAP reverse-engineering study is on the same topic. No textual link is shown on these pages.
     note_ru: Список приводит выпуск YouTube о программах обратного инжиниринга НЛО и законодательство о материалах по НЛО;
       исследование ASRP по обратному инжинирингу НЛО — на ту же тему. Текстовой связи на этих страницах не показано.
+  - target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
+    relation: qualifies
+    strength: direct
+    finding: f-reinc-asrp-experimental-correlates
+  - target: hyperbolic-agricultural:p-no-rct-data
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
+    relation: disputed_by
+    strength: direct
+    finding: f-reinc-asrp-experimental-correlates
+  - target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
+    relation: qualifies
+    strength: direct
+    finding: f-reinc-asrp-rate-not-perception
   links_other_hubs:
   - target: 'podcast: The Telepathy Tapes (2024)'
     relation: mentions

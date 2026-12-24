@@ -56,7 +56,8 @@ articles:
       валидацией. В ней не описаны группа сравнения и статистический тест, нет заявлений об этике, согласии и конфликте
       интересов, хотя участвовали дети и пожилые. Это не медицинский совет.
   editorial_notes:   # hub notes; the published version is not changed
-  - en: >-
+  - id: note-no-efficacy
+    en: >-
       This pilot does not establish therapeutic efficacy or superiority of the device.
     ru: >-
       Этот пилот не устанавливает лечебную эффективность или превосходство устройства.
@@ -132,7 +133,8 @@ articles:
       The cited number (KZ 2025/1095.1) identifies a patent application. This publication does not establish that a patent has been granted.
     ru: >-
       Указанный номер (KZ 2025/1095.1) относится к патентной заявке. Публикация не устанавливает факт выдачи патента.
-  - en: >-
+  - id: note-registration-order
+    en: >-
       Registration of the protocol followed the first plasma session; for that session it was not prospective. This says nothing about later stages.
     ru: >-
       Регистрация протокола последовала после первого сеанса с плазмой; для него она не была проспективной. О последующих этапах это ничего не говорит.

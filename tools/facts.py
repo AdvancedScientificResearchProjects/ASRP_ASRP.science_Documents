@@ -22,7 +22,8 @@ def p(*a):
 
 
 def read(rel):
-    return open(p(rel), encoding="utf-8").read()
+    """File text without the invisible claim marks (`<!-- claim:id -->`, knowledge/grounds.yaml): they are not content."""
+    return re.sub(r"<!-- /?claim:[^\s>]+ -->", "", open(p(rel), encoding="utf-8").read())
 
 
 def must(pattern, text, what, flags=0):
