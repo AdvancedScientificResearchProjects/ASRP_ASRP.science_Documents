@@ -64,13 +64,13 @@ document:
       нет.
     evidence: thematic
   links_research:
-  - target: inspira-x:(private finding)
+  - target: inspira-x:(closed ASRP materials)
     relation: disputed_by
     strength: unknown
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
     strength: unknown
-  - target: inspira-x:(private finding)
+  - target: inspira-x:(closed ASRP materials)
     relation: qualifies
     strength: unknown
   links_other_hubs:

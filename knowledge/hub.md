@@ -7,7 +7,7 @@ This map covers the whole body of the journal hub: three articles. For each, it 
 
 The claims were written by one run (`agent:2026-12-13:run-science-documents-hub`). As the task asked, the same run checked each claim against its members. That is a self-check, not an independent verification: 7 claims hold as worded, and 1 was reworded on 2026-12-22 and awaits its check. Five earlier claims are not here: four needed a member from a non-public study, and one did not hold. For every claim, `verification.notes` in `claims.yaml` says what was checked and, where needed, the narrower wording that holds.
 
-To read a claim, open `claims.yaml` and take its `members`. Members of the form `science-documents:f-…` are findings of this corner: find each in `findings/<document>-bNN.yaml` and read its `quote` at its `locator`. Members such as `research-hub:c-…` and `hyperbolic-blood-plasma:t-main` live in the research corners. A link to something that is not public shows only that it exists: `<corner>:(private finding)`.
+To read a claim, open `claims.yaml` and take its `members`. Members of the form `science-documents:f-…` are findings of this corner: find each in `findings/<document>-bNN.yaml` and read its `quote` at its `locator`. Members such as `research-hub:c-…` and `hyperbolic-blood-plasma:t-main` live in the research corners. A link to something that is not public shows only that it exists: `<corner>:(closed ASRP materials)`.
 
 ## 1. The corpus at a glance
 ## 1. Корпус в целом

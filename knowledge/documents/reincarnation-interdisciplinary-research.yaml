@@ -153,19 +153,19 @@ document:
     note_ru: Тот же журнал и пересекающаяся группа авторов ASRP; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: explains
     strength: unknown
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
     strength: unknown
-  - target: research-hub:(private finding)
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
     strength: unknown
-  - target: hyperbolic-daat-crystal:(private finding)
+  - target: hyperbolic-daat-crystal:(closed ASRP materials)
     relation: same_topic
     strength: unknown
-  - target: hyperbolic-emitter-programs:(private finding)
+  - target: hyperbolic-emitter-programs:(closed ASRP materials)
     relation: same_topic
     strength: unknown
   - target: uap-reverse-engineering:t-main
