@@ -5,7 +5,7 @@ Inspira-X is not a medical device. No article here is a clinical validation, and
 
 This map covers the whole body of the journal hub: three articles. For each, it says what the document claims, what it shows solidly, what it leaves open, and how it meets ASRP research. The claims are in `claims.yaml` (8 claims, 50 members). Every number below was counted from the files of this corner on 2026-12-22.
 
-The claims were written by one run (`agent:2026-12-13:run-science-documents-hub`). As the task asked, the same run checked each claim against its members. That is a self-check, not an independent verification: 7 claims hold as worded, and 1 was reworded on 2026-12-22 and awaits its check. Five earlier claims are not here: four needed a member from a non-public study, and one did not hold. For every claim, `verification.notes` in `claims.yaml` says what was checked and, where needed, the narrower wording that holds.
+The claims were written by one run (`agent:2026-12-13:run-science-documents-hub`). As the task asked, the same run checked each claim against its members. That is a self-check, not an independent verification: 6 claims hold as worded, and 2 were reworded (on 2026-12-22 and 2026-12-26) and await a check. Five earlier claims are not here: four needed a member from a non-public study, and one did not hold. For every claim, `verification.notes` in `claims.yaml` says what was checked and, where needed, the narrower wording that holds.
 
 To read a claim, open `claims.yaml` and take its `members`. Members of the form `science-documents:f-…` are findings of this corner: find each in `findings/<document>-bNN.yaml` and read its `quote` at its `locator`. Members such as `research-hub:c-…` and `hyperbolic-blood-plasma:t-main` live in the research corners. A link to something that is not public shows only that it exists: `target: closed` with a random key.
 
@@ -102,7 +102,7 @@ A legal-futurology section adds what the article would mean for law. The article
 - `c-no-review-process-stated` (check pending): the hub holds no statement of a review process. The Crossref check covers identifiers only.
 - `c-statistical-reporting-uneven`: the chrono report prints the caveats of its p-values, while Inspira-X claims significance without any test.
 - `c-plasma-ch19-result-and-its-limits`: the plasma headline and the caveats the report prints beside it. The research hub reads the same data as not showing a field effect.
-- `c-reincarnation-leans-on-asrp-field-programme`: the reincarnation article uses ASRP field work as an empirical correlate and bounds that use itself. The chrono report defines the effect as process tempo, not physical time.
+- `c-reincarnation-leans-on-asrp-field-programme` (check pending): the reincarnation article uses ASRP field work as an empirical correlate and bounds that use itself. The chrono report defines the effect as process tempo, not physical time.
 - `c-publication-labels-disagree`: issue numbers and dates differ between headers and metadata.
 - `c-reference-lists-wider-than-their-use`: the reference lists are long and used unevenly. The reincarnation list labels its own non-academic entries.
 

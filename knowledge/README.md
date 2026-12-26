@@ -13,7 +13,7 @@ Inspira-X is not a medical device. No article here is a clinical validation, and
 | Record status | 323 documented, 386 stated, 21 open |
 | Basis | 392 study-text, 304 own-text, 34 own-data |
 | Sources (`sources.yaml`) | 456, merged from 676 written. Resolution: 265 resolved, 141 probable, 50 unresolved |
-| Hub claims (`claims.yaml`) | 8: 7 hold as worded, 1 awaits its check |
+| Hub claims (`claims.yaml`) | 8: 6 hold as worded, 2 await a check |
 | Grounds (`grounds.yaml`) | What the statements rest on, with pins to the version read (standard 1.4, §15). `missing` means that no ground was found |
 | Runs (`runs/`) | 10 extract, 11 semantic, 1 mechanical |
 | Text extracts (`files/`) | Russian PDF text of the reincarnation article, pp. 1-34, with page markers |
