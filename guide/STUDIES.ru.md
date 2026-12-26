@@ -16,7 +16,7 @@
 |---|---|---|---|
 | 001 | Устройство биологической обратной связи по дыханию Inspira-X | сообщает о его пилотном исследовании | `documents/inspira-x/content.en.md`, раздел 2.2 “The Inspira-X system is a dual-channel pneumograph” |
 | 002 | Предрегистрация рамки на OSF, `osf.io/gwa9e` | ссылается как на план предрегистрированного исследования, результаты которого, по её словам, будут опубликованы | `documents/reincarnation-interdisciplinary-research/pdf/*.ru.pdf`, источник [47] |
-| <!-- claim:s-jrn-002-cites-own-papers -->002 | Более ранние статьи ASRP: осознанные сны (DOI 10.15761/JBN.1000134), синхронизация снов (DOI 10.17605/OSF.IO/BKFHX), прогнозирование с «Banchenko-Technology» (DOI 10.33425/2690-8077.1119) | ссылается как на гипотезы ASRP, на которых строится | тот же PDF, источники [44], [45], [46]<!-- /claim:s-jrn-002-cites-own-papers --> |
+| <!-- claim:s-jrn-002-cites-own-papers -->002 | Более ранние статьи ASRP: осознанные сны (DOI 10.15761/JBN.1000134), синхронизация снов (DOI 10.17605/OSF.IO/BKFHX), прогнозирование с «Banchenko-Technology» (DOI 10.33425/2690-8077.1119) | ссылается как на гипотезы ASRP, на которых строится | тот же PDF, источники [44], [45], [46]<!-- /claim:s-jrn-002-cites-own-papers -->. DOI, напечатанный в [45], — это регистрация OSF; DOI самой статьи — 10.33140/IIMJ.02.01.06 |
 | 002 | Платформа Arcanum12th | ссылается | тот же PDF, источник [99] |
 | 003 | Исследование плазмы крови | сообщает о нём (7 доноров) | `documents/chrono-regulatory-hyperbolic-field/content.en.md`, источники [4]–[6] “GitHub: Blood Plasma Study” |
 | 003 | Исследование дрожжей *Saccharomyces cerevisiae* | сообщает о нём (три цикла: 2 и 3 согласуются, цикл 1 меняет порядок на обратный) | тот же файл, источник [7] “GitHub: S. cerevisiae Study” |

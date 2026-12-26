@@ -259,13 +259,13 @@ claims:
 - id: c-reincarnation-leans-on-asrp-field-programme
   claim_en: The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as
     observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this
-    does not confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive.
+    does not confirm the ontology; it also reports that the cited ASRP work [46], which stated a hyperbolic-field hypothesis before its statistical study, rates its empirical results as inconclusive.
     The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical
     time, and calls its result a preliminary signal.
   claim_ru: Статья о реинкарнации ссылается на экспериментальную программу ASRP (прорастание растений, скорость реакций в
     плазме) как на наблюдение изменения темпа процессов — эмпирический коррелят её модели 'канала 13' с остановкой времени
-    — и говорит, что онтологию это не подтверждает; она же сообщает, что цитируемая работа ASRP [46] сама оценила свои результаты
-    по гиперболическому полю как неубедительные. Хроно-отчёт, который несёт эту программу, определяет хронорегуляцию как изменение
+    — и говорит, что онтологию это не подтверждает; она же сообщает, что цитируемая работа ASRP [46], где гипотеза
+    о гиперболических полях выдвинута до статистического исследования, сама оценивает свои эмпирические результаты как неубедительные. Хроно-отчёт, который несёт эту программу, определяет хронорегуляцию как изменение
     темпа процессов, а не физического времени, и называет результат предварительным сигналом.
   members:
   - finding: science-documents:f-reinc-asrp-experimental-correlates
@@ -293,19 +293,19 @@ claims:
     note_en: 'Chrono: preliminary signal, not proof.'
     note_ru: 'Хроно: предварительный сигнал, не доказательство.'
   notes_en: 'kind: chain · documents: 2 · basis: study-text retellings of ASRP works (stated) and the chrono report''s own
-    definitions (proven) · counter: the reincarnation article itself bounds the link (no ontology confirmation; [46] inconclusive) · record_status: stated (self-check, pass) · evidence_level: E1'
+    definitions (proven) · counter: the reincarnation article itself bounds the link (no ontology confirmation; [46] inconclusive) · record_status: stated (check pending) · evidence_level: E1'
   notes_ru: 'вид: chain · документов: 2 · основание: пересказы работ ASRP (stated) и собственные определения хроно-отчёта
-    (proven) · против: статья о реинкарнации сама ограничивает связь (онтология не подтверждена; [46] неубедительна) · record_status: stated (самопроверка, pass) · evidence_level: E1'
+    (proven) · против: статья о реинкарнации сама ограничивает связь (онтология не подтверждена; [46] неубедительна) · record_status: stated (ждёт проверки) · evidence_level: E1'
   same_as: null
   verification:
-    semantic: pass
-    verified_by: agent:2026-12-13:run-science-documents-hub (self-check by the writer of the claims, as the task asked; not
-      an independent verifier)
-    verified_at: '2026-12-13'
-    notes: Members carry each part. The reincarnation members cite a 2024 paper and the plasma preregistration, not the chrono
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: The sentence on [46] was reworded on 2026-12-26 and confirmed by agent:opus:hub-review-2026-12-26; the rest awaits
+      an independent check. Self-check of the earlier wording (2026-12-13). Members carry each part. The reincarnation members cite a 2024 paper and the plasma preregistration, not the chrono
       report itself; the claim says "the chrono report, which carries that programme", which is a hub reading, not a textual
       link (no links_internal citation). Holds as a hub reading.
-    notes_ru: Члены несут каждую часть. Члены о реинкарнации ссылаются на работу 2024 года и предрегистрацию плазмы, а не
+    notes_ru: Фраза о [46] переформулирована 2026-12-26 и подтверждена agent:opus:hub-review-2026-12-26; остальное ждёт независимой проверки. Самопроверка прежней формулировки (2026-12-13). Члены несут каждую часть. Члены о реинкарнации ссылаются на работу 2024 года и предрегистрацию плазмы, а не
       на сам хроно-отчёт; слова "хроно-отчёт, который несёт эту программу" — прочтение хаба, не текстовая ссылка. Держится
       как прочтение хаба.
   as_of: '2026-12-13'

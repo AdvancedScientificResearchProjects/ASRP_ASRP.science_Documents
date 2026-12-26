@@ -970,7 +970,7 @@ sources:
   year: 2023
   venue: International Internal Medicine Journal 2(1), 1-18
   ids:
-    doi: 10.17605/OSF.IO/BKFHX
+    doi: 10.33140/IIMJ.02.01.06
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
@@ -982,8 +982,8 @@ sources:
   - documents/reincarnation-interdisciplinary-research/../../knowledge/files/reincarnation-interdisciplinary-research/ru-pp21-28.txt:866
   attribution: explicit
   resolution: resolved
-  resolution_note_en: Identified from the full reference printed in the article's list (reference [45]); work not opened.
-  resolution_note_ru: Определено по полной ссылке в списке статьи (ссылка [45]); работа не открывалась.
+  resolution_note_en: Identified from the full reference printed in the article's list (reference [45]), checked with Crossref; the list prints DOI 10.17605/OSF.IO/BKFHX, an OSF registration of 2023-09-01. Work not opened.
+  resolution_note_ru: Определено по полной ссылке в списке статьи (ссылка [45]), сверено с Crossref; в списке напечатан DOI 10.17605/OSF.IO/BKFHX — это регистрация OSF от 2023-09-01. Работа не открывалась.
   asrp_ref: null
   as_of: '2026-12-13'
   checked: '2026-12-13'
