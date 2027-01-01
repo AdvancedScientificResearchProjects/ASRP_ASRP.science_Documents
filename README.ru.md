@@ -10,12 +10,7 @@
 
 > Журнал выпускает сама ASRP. **Рецензирование не задокументировано**. Результаты предварительные. Публикации не содержат медицинских рекомендаций для читателя.
 
-<picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.ru.svg">
-<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.ru.svg">
-<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.ru.svg">
-<img src="guide/assets/banner-dark.ru.svg" width="100%" alt="Документы журнала ASRP.science: три статьи с DOI; самоиздание, рецензирование не задокументировано">
-</picture>
+<a href="guide/EVIDENCE.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Три иллюстрации на странице журнала. Дыхание, реинкарнация и гиперболическое поле изображены символически."></picture></a>
 
 ## Статьи
 
@@ -24,6 +19,17 @@
 | 001 | **[Пилот дыхательной биологической обратной связи Inspira-X](documents/inspira-x/README.ru.md)**<br>Четырёхнедельный пилот «до и после» в одной группе с двухканальным датчиком дыхания Inspira-X, 77 участников. | [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001) | Inspira-X — не медицинское изделие, и, несмотря на заголовок, статья не является клинической апробацией или валидацией. В ней не описаны группа сравнения и статистический тест, нет заявлений об этике, согласии и конфликте интересов, хотя участвовали дети и пожилые. Это не медицинский совет. |
 | 002 | **[Реинкарнация как объект междисциплинарного исследования](documents/reincarnation-interdisciplinary-research/README.ru.md)**<br>Теоретическое эссе в пяти аспектах с правовым и социальным разделом. Экспериментов в нём нет. | [10.66082/asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) | Статья сама говорит, что однозначных эмпирических доказательств нет, и называет пятый аспект спекулятивным. Она не свидетельствует о существовании реинкарнации. |
 | 003 | **[Гиперболическое поле: плазма, дрожжи, растения](documents/chrono-regulatory-hyperbolic-field/README.ru.md)**<br>Объединённый отчёт о трёх исследованиях ASRP по гиперболическому полю на плазме крови, дрожжах и растениях. | [10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | Отчёт называет свой результат воспроизводимым, но предварительным межсистемным сигналом, а не доказательством. Единственный значимый ослеплённый детектор (p = 0,027) не выдерживает поправки, а внешнее воспроизведение по опубликованным данным отчёт называет исключённым. Он сообщает, что для плазменной линии нет записей об одобрении этического комитета и согласии доноров, и ссылается на патентную заявку, а не на выданный патент. Это не свидетельство какого-либо эффекта у пациентов. |
+
+<details><summary>Виды публикаций</summary>
+
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.ru.svg">
+<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.ru.svg">
+<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.ru.svg">
+<img src="guide/assets/banner-dark.ru.svg" width="100%" alt="Документы журнала ASRP.science: три статьи с DOI; самоиздание, рецензирование не задокументировано">
+</picture>
+
+</details>
 
 Все карточки: [documents/README.ru.md](documents/README.ru.md).
 

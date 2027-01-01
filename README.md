@@ -10,12 +10,7 @@
 
 > The journal is **self-published** by ASRP, and **peer review is not documented**. The results are preliminary. Nothing here is medical advice.
 
-<picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.en.svg">
-<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.en.svg">
-<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.en.svg">
-<img src="guide/assets/banner-dark.en.svg" width="100%" alt="ASRP.science journal documents: three articles with DOI; self-published, peer review not documented">
-</picture>
+<a href="guide/EVIDENCE.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="Three illustrations appear on a journal page. Breathing, reincarnation and the hyperbolic field are represented symbolically."></picture></a>
 
 ## Articles
 
@@ -24,6 +19,17 @@
 | 001 | **[Inspira-X breathing biofeedback pilot](documents/inspira-x/README.md)**<br>A 4-week, single-group before/after pilot of the two-belt breathing sensor Inspira-X with 77 participants. | [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001) | Inspira-X is not a medical device, and despite its title the article is not a clinical validation. It describes no comparison group and no statistical test, and contains no ethics, consent or conflict-of-interest statement, although children and elderly people took part. Not medical advice. |
 | 002 | **[Reincarnation as an object of interdisciplinary research](documents/reincarnation-interdisciplinary-research/README.md)**<br>A theoretical essay in five aspects plus a legal and social section. It reports no experiment. | [10.66082/asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) | The article itself says unambiguous empirical proof is absent and marks its fifth aspect as speculative. It is not evidence that reincarnation occurs. |
 | 003 | **[Hyperbolic field: plasma, yeast and plants](documents/chrono-regulatory-hyperbolic-field/README.md)**<br>A combined report on three ASRP studies of the hyperbolic field, on blood plasma, yeast and plants. | [10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | The report calls its result "a reproducible but preliminary cross-system signal, not proof". Its one significant blinded detector (p = 0.027) does not survive correction, and it says outside reproduction from the published data is precluded. It states that no ethics approval or donor consent is on record for the plasma line, and cites a patent application, not a granted patent. It is not evidence of any effect in patients. |
+
+<details><summary>Publication types</summary>
+
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.en.svg">
+<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.en.svg">
+<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.en.svg">
+<img src="guide/assets/banner-dark.en.svg" width="100%" alt="ASRP.science journal documents: three articles with DOI; self-published, peer review not documented">
+</picture>
+
+</details>
 
 All cards: [documents/README.md](documents/README.md).
 

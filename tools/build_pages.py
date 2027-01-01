@@ -82,13 +82,19 @@ def readme(lang):
 
 > The journal is **self-published** by ASRP, and **peer review is not documented**. The results are preliminary. Nothing here is medical advice.
 
-{visual('banner', lang)}
+<a href="guide/EVIDENCE.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="Three illustrations appear on a journal page. Breathing, reincarnation and the hyperbolic field are represented symbolically."></picture></a>
 
 ## Articles
 
 | No. | Article | DOI (self-published by ASRP) | Read with this in mind |
 |---|---|---|---|
 {rows}
+
+<details><summary>Publication types</summary>
+
+{visual('banner', lang)}
+
+</details>
 
 All cards: [documents/README.md](documents/README.md).
 
@@ -142,13 +148,19 @@ The articles and the texts of the hub: CC BY 4.0 ([LICENSE](LICENSE)). To reuse 
 
 > Журнал выпускает сама ASRP. **Рецензирование не задокументировано**. Результаты предварительные. Публикации не содержат медицинских рекомендаций для читателя.
 
-{visual('banner', lang)}
+<a href="guide/EVIDENCE.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Три иллюстрации на странице журнала. Дыхание, реинкарнация и гиперболическое поле изображены символически."></picture></a>
 
 ## Статьи
 
 | № | Статья | DOI (самопубликация ASRP) | Что учитывать при чтении |
 |---|---|---|---|
 {rows}
+
+<details><summary>Виды публикаций</summary>
+
+{visual('banner', lang)}
+
+</details>
 
 Все карточки: [documents/README.ru.md](documents/README.ru.md).
 
