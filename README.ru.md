@@ -4,16 +4,13 @@
 
 # Документы журнала ASRP.science
 
-**Здесь хранятся статьи ASRP.science, журнала Advanced Scientific Research Projects LLC (ASRP): тексты, PDF статей 001 и 002 и источники. Статей 3.** Рядом с каждой статьёй записано, что она утверждает и на чём это держится.
+**В ASRP.science мы публикуем исследования Advanced Scientific Research Projects LLC.** В архиве три работы. В первой авторы описывают пилотное исследование дыхания, во второй рассматривают концепцию реинкарнации, в третьей сопоставляют результаты трёх экспериментов. У каждой публикации есть полный текст, источники и разбор ограничений. Для статей 001 и 002 доступны PDF.
 
-> Журнал **самоиздаваемый**: его выпускает сама ASRP, **рецензирование не задокументировано**. Результаты предварительные. Ничто здесь не является медицинским советом.
+[Дыхание и Inspira-X](documents/inspira-x/README.ru.md) · [Реинкарнация](documents/reincarnation-interdisciplinary-research/README.ru.md) · [Гиперболическое поле](documents/chrono-regulatory-hyperbolic-field/README.ru.md)
 
-<picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.ru.svg">
-<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.ru.svg">
-<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.ru.svg">
-<img src="guide/assets/banner-dark.ru.svg" width="100%" alt="Документы журнала ASRP.science: три статьи с DOI; самоиздание, рецензирование не задокументировано">
-</picture>
+> Журнал выпускает сама ASRP. **Рецензирование не задокументировано**. Результаты предварительные. Публикации не содержат медицинских рекомендаций для читателя.
+
+<a href="guide/EVIDENCE.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Три иллюстрации на странице журнала. Дыхание, реинкарнация и гиперболическое поле изображены символически."></picture></a>
 
 ## Статьи
 
@@ -23,7 +20,20 @@
 | 002 | **[Реинкарнация как объект междисциплинарного исследования](documents/reincarnation-interdisciplinary-research/README.ru.md)**<br>Теоретическое эссе в пяти аспектах с правовым и социальным разделом. Экспериментов в нём нет. | [10.66082/asrp-2026-002](https://doi.org/10.66082/asrp-2026-002) | Статья сама говорит, что однозначных эмпирических доказательств нет, и называет пятый аспект спекулятивным. Она не свидетельствует о существовании реинкарнации. |
 | 003 | **[Гиперболическое поле: плазма, дрожжи, растения](documents/chrono-regulatory-hyperbolic-field/README.ru.md)**<br>Объединённый отчёт о трёх исследованиях ASRP по гиперболическому полю на плазме крови, дрожжах и растениях. | [10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | Отчёт называет свой результат воспроизводимым, но предварительным межсистемным сигналом, а не доказательством. Единственный значимый ослеплённый детектор (p = 0,027) не выдерживает поправки, а внешнее воспроизведение по опубликованным данным отчёт называет исключённым. Он сообщает, что для плазменной линии нет записей об одобрении этического комитета и согласии доноров, и ссылается на патентную заявку, а не на выданный патент. Это не свидетельство какого-либо эффекта у пациентов. |
 
+<details><summary>Виды публикаций</summary>
+
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="guide/assets/banner-mobile-light.ru.svg">
+<source media="(max-width: 600px)" srcset="guide/assets/banner-mobile-dark.ru.svg">
+<source media="(prefers-color-scheme: light)" srcset="guide/assets/banner-light.ru.svg">
+<img src="guide/assets/banner-dark.ru.svg" width="100%" alt="Документы журнала ASRP.science: три статьи с DOI; самоиздание, рецензирование не задокументировано">
+</picture>
+
+</details>
+
 Все карточки: [documents/README.ru.md](documents/README.ru.md).
+
+<a href="guide/EVIDENCE.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Как читать результаты? Пилотное исследование, теоретическое эссе и отчёт требуют разных критериев. Сопоставить выводы и данные."></picture></a>
 
 ## Что заявлено и что показано
 
