@@ -4,7 +4,9 @@
 
 # ASRP.science journal documents
 
-**This repository keeps the 3 articles of ASRP.science, the journal of Advanced Scientific Research Projects LLC (ASRP): their texts, the PDFs of articles 001 and 002, and sources.** Next to each article it records what the article claims and what stands behind the claim.
+**ASRP.science publishes research by Advanced Scientific Research Projects LLC.** The archive contains 3 works. A respiratory feedback pilot, a theoretical essay on reincarnation and a report on three experiments use different kinds of evidence. Each entry links to the article, its sources and the limitations of its conclusions. PDFs are available for articles 001 and 002.
+
+[Respiratory feedback](documents/inspira-x/README.md) · [Reincarnation](documents/reincarnation-interdisciplinary-research/README.md) · [Hyperbolic field](documents/chrono-regulatory-hyperbolic-field/README.md)
 
 > The journal is **self-published** by ASRP, and **peer review is not documented**. The results are preliminary. Nothing here is medical advice.
 
@@ -24,6 +26,8 @@
 | 003 | **[Hyperbolic field: plasma, yeast and plants](documents/chrono-regulatory-hyperbolic-field/README.md)**<br>A combined report on three ASRP studies of the hyperbolic field, on blood plasma, yeast and plants. | [10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | The report calls its result "a reproducible but preliminary cross-system signal, not proof". Its one significant blinded detector (p = 0.027) does not survive correction, and it says outside reproduction from the published data is precluded. It states that no ethics approval or donor consent is on record for the plasma line, and cites a patent application, not a granted patent. It is not evidence of any effect in patients. |
 
 All cards: [documents/README.md](documents/README.md).
+
+<a href="guide/EVIDENCE.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Reading the evidence. A pilot study, a theoretical essay and a lab report call for different kinds of scrutiny. Compare claims and evidence."></picture></a>
 
 ## What is claimed and what is shown
 

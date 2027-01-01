@@ -76,7 +76,9 @@ def readme(lang):
 
 # {HUB['title']['en']}
 
-**This repository keeps the {F['articles']} articles of ASRP.science, the journal of Advanced Scientific Research Projects LLC (ASRP): their texts, the PDFs of articles 001 and 002, and sources.** Next to each article it records what the article claims and what stands behind the claim.
+**ASRP.science publishes research by Advanced Scientific Research Projects LLC.** The archive contains {F['articles']} works. A respiratory feedback pilot, a theoretical essay on reincarnation and a report on three experiments use different kinds of evidence. Each entry links to the article, its sources and the limitations of its conclusions. PDFs are available for articles 001 and 002.
+
+[Respiratory feedback](documents/inspira-x/README.md) · [Reincarnation](documents/reincarnation-interdisciplinary-research/README.md) · [Hyperbolic field](documents/chrono-regulatory-hyperbolic-field/README.md)
 
 > The journal is **self-published** by ASRP, and **peer review is not documented**. The results are preliminary. Nothing here is medical advice.
 
@@ -89,6 +91,8 @@ def readme(lang):
 {rows}
 
 All cards: [documents/README.md](documents/README.md).
+
+<a href="guide/EVIDENCE.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Reading the evidence. A pilot study, a theoretical essay and a lab report call for different kinds of scrutiny. Compare claims and evidence."></picture></a>
 
 ## What is claimed and what is shown
 
@@ -132,9 +136,11 @@ The articles and the texts of the hub: CC BY 4.0 ([LICENSE](LICENSE)). To reuse 
 
 # {HUB['title']['ru']}
 
-**Здесь хранятся статьи ASRP.science, журнала Advanced Scientific Research Projects LLC (ASRP): тексты, PDF статей 001 и 002 и источники. Статей {F['articles']}.** Рядом с каждой статьёй записано, что она утверждает и на чём это держится.
+**В ASRP.science мы публикуем исследования Advanced Scientific Research Projects LLC.** В архиве три работы. В первой авторы описывают пилотное исследование дыхания, во второй рассматривают концепцию реинкарнации, в третьей сопоставляют результаты трёх экспериментов. У каждой публикации есть полный текст, источники и разбор ограничений. Для статей 001 и 002 доступны PDF.
 
-> Журнал **самоиздаваемый**: его выпускает сама ASRP, **рецензирование не задокументировано**. Результаты предварительные. Ничто здесь не является медицинским советом.
+[Дыхание и Inspira-X](documents/inspira-x/README.ru.md) · [Реинкарнация](documents/reincarnation-interdisciplinary-research/README.ru.md) · [Гиперболическое поле](documents/chrono-regulatory-hyperbolic-field/README.ru.md)
+
+> Журнал выпускает сама ASRP. **Рецензирование не задокументировано**. Результаты предварительные. Публикации не содержат медицинских рекомендаций для читателя.
 
 {visual('banner', lang)}
 
@@ -145,6 +151,8 @@ The articles and the texts of the hub: CC BY 4.0 ([LICENSE](LICENSE)). To reuse 
 {rows}
 
 Все карточки: [documents/README.ru.md](documents/README.ru.md).
+
+<a href="guide/EVIDENCE.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Как читать результаты? Пилотное исследование, теоретическое эссе и отчёт требуют разных критериев. Сопоставить выводы и данные."></picture></a>
 
 ## Что заявлено и что показано
 
